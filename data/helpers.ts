@@ -2,7 +2,8 @@ import { Question } from '../types';
 
 export interface JSONQuestion {
   question: string;
-  options: string[];
+  options?: string[];
+  choices?: string[];
   correctIndex?: number;
   correct_index?: number;
   answer?: string;
@@ -10,25 +11,27 @@ export interface JSONQuestion {
 }
 
 export function convertJSONQuestions(
-  json: JSONQuestion[],
+  json: any[],
   difficultyLabel: string,
   startId: number = 1
 ): Question[] {
-  return json.map((q, idx) => {
+  const flatJson: JSONQuestion[] = json.flat(Infinity);
+  return flatJson.map((q, idx) => {
+    const opts = q.options || q.choices || [];
     let answer = "";
     if (typeof q.answer === "string") {
       answer = q.answer;
     } else {
       const correctIdx = q.correctIndex !== undefined ? q.correctIndex : q.correct_index;
-      if (correctIdx !== undefined && q.options && q.options[correctIdx] !== undefined) {
-        answer = q.options[correctIdx];
+      if (correctIdx !== undefined && opts && opts[correctIdx] !== undefined) {
+        answer = opts[correctIdx];
       }
     }
     return {
       id: startId + idx,
       difficulty_label: difficultyLabel,
       question: q.question,
-      options: q.options,
+      options: opts,
       answer: answer,
       explanation: q.explanation
     };

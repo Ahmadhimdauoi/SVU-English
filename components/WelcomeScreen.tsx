@@ -10,11 +10,12 @@ const WelcomeScreen: React.FC<WelcomeScreenProps> = ({ onStart, levelCounts }) =
   const [showLevels, setShowLevels] = useState(false);
 
   const levels = [
-    { id: 1, label: "Level 1", desc: "Elementary" },
-    { id: 2, label: "Level 2", desc: "Pre-Intermediate" },
-    { id: 3, label: "Level 3", desc: "Intermediate" },
-    { id: 4, label: "Level 4", desc: "Upper-Intermediate" },
-    { id: 5, label: "Level 5", desc: "Advanced" },
+    { id: 1, label: "Level 1", desc: "Elementary", isPt: false },
+    { id: 2, label: "Level 2", desc: "Pre-Intermediate", isPt: false },
+    { id: 3, label: "Level 3", desc: "Intermediate", isPt: false },
+    { id: 4, label: "Level 4", desc: "Upper-Intermediate", isPt: false },
+    { id: 5, label: "Level 5", desc: "Advanced", isPt: false },
+    { id: 6, label: "Placement Test", desc: "تحديد مستوى (PT)", isPt: true },
   ];
 
   return (
@@ -30,7 +31,7 @@ const WelcomeScreen: React.FC<WelcomeScreenProps> = ({ onStart, levelCounts }) =
         SVU English Placement Test Simulator
       </h1>
       <p className="text-sm sm:text-base md:text-lg text-slate-600 max-w-2xl mb-6 sm:mb-10 leading-relaxed px-2">
-        Select a specific level to start your placement test. Each level covers unique grammar and vocabulary tailored to your proficiency.
+        Select a specific level or Placement Test course to start your practice. Each section covers targeted grammar and vocabulary.
       </p>
 
       {!showLevels ? (
@@ -48,11 +49,22 @@ const WelcomeScreen: React.FC<WelcomeScreenProps> = ({ onStart, levelCounts }) =
               <button
                 key={lvl.id}
                 onClick={() => onStart(lvl.id)}
-                className="flex flex-col items-center p-6 bg-white border-2 border-slate-100 rounded-xl hover:border-blue-900 hover:bg-blue-50 transition-all group shadow-sm text-center"
+                className={`flex flex-col items-center p-6 bg-white border-2 rounded-xl transition-all group shadow-sm text-center relative overflow-hidden ${
+                  lvl.isPt
+                    ? "border-amber-400 hover:border-amber-500 hover:bg-amber-50/50"
+                    : "border-slate-100 hover:border-blue-900 hover:bg-blue-50"
+                }`}
               >
+                {lvl.isPt && (
+                  <span className="absolute top-2 right-2 bg-amber-400 text-blue-950 text-[10px] font-black px-2 py-0.5 rounded shadow-sm">
+                    PT Course
+                  </span>
+                )}
                 <span className="text-blue-900 font-black text-xl mb-1 group-hover:scale-110 transition-transform">{lvl.label}</span>
                 <span className="text-slate-500 font-semibold text-sm uppercase tracking-wider mb-2">{lvl.desc}</span>
-                <span className="text-xs px-2 py-0.5 bg-blue-50 text-blue-800 rounded-full font-bold">
+                <span className={`text-xs px-2 py-0.5 rounded-full font-bold ${
+                  lvl.isPt ? "bg-amber-100 text-amber-900" : "bg-blue-50 text-blue-800"
+                }`}>
                   {count} {count === 1 ? 'اختبار' : 'اختبارات'}
                 </span>
               </button>

@@ -11,6 +11,7 @@ import { level2Tests } from "./data/level2/level2";
 import { level3Tests } from "./data/level3/level3";
 import { level4Tests } from "./data/level4/level4";
 import { level5Tests } from "./data/level5/level5";
+import { ptTests } from "./data/PT/pt";
 
 const App: React.FC = () => {
   const [appState, setAppState] = useState<TestState>("WELCOME");
@@ -25,6 +26,7 @@ const App: React.FC = () => {
     3: { id: 3, title: "Level 3", desc: "Intermediate", tests: level3Tests },
     4: { id: 4, title: "Level 4", desc: "Upper-Intermediate", tests: level4Tests },
     5: { id: 5, title: "Level 5", desc: "Advanced", tests: level5Tests },
+    6: { id: 6, title: "Placement Test (PT)", desc: "كورس تحديد المستوى", tests: ptTests },
   }), []);
 
   const levelCounts: Record<number, number> = useMemo(() => {
@@ -34,6 +36,7 @@ const App: React.FC = () => {
       3: level3Tests.length,
       4: level4Tests.length,
       5: level5Tests.length,
+      6: ptTests.length,
     };
   }, []);
 
@@ -96,8 +99,11 @@ const App: React.FC = () => {
       const testId = params.get("test");
 
       if (levelStr) {
-        const levelId = parseInt(levelStr, 10);
-        if (levelId >= 1 && levelId <= 5) {
+        let levelId = parseInt(levelStr, 10);
+        if (isNaN(levelId) && levelStr.toLowerCase() === "pt") {
+          levelId = 6;
+        }
+        if (levelId >= 1 && levelId <= 6) {
           setSelectedLevelId(levelId);
           const levelData = levelsData[levelId];
           

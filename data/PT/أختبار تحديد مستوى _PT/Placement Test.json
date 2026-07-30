@@ -1,0 +1,1264 @@
+[
+  {
+    "id": 1,
+    "question": "What about six o'clock. Will that time _ you?",
+    "choices": ["match", "suit", "approve", "agree"],
+    "correct_index": 1,
+    "explanation": "الفعل 'suit' يترجم بـ 'يلائم' أو 'يناسب' عند الحديث عن الأوقات والمواعيد."
+  },
+  {
+    "id": 2,
+    "question": "The film was a great __. It made 75 million dollars.",
+    "choices": ["hope", "money", "success", "bank"],
+    "correct_index": 2,
+    "explanation": "الكلمة المناسبة هي 'success' (نجاح) لكون الفيلم حقق أرباحاً عالية."
+  },
+  {
+    "id": 3,
+    "question": "How long is it? The _ must be very exact.",
+    "choices": ["side", "longing", "area", "measurement"],
+    "correct_index": 3,
+    "explanation": "تستخدم 'measurement' (القياس) للسؤال والتعبير عن طول الأبعاد بدقة."
+  },
+  {
+    "id": 4,
+    "question": "There are pictures of _ in the newspapers everyday.",
+    "choices": ["peace", "freedom", "people", "violence"],
+    "correct_index": 3,
+    "explanation": "كلمة 'violence' (العنف) تناسب سياق صور الصحف والأخبار الحوادث."
+  },
+  {
+    "id": 5,
+    "question": "You will find all the _ you want here.",
+    "choices": ["law", "peace", "war", "argument"],
+    "correct_index": 1,
+    "explanation": "كلمة 'peace' (الهدوء/السلام) هي الكلمة الوحيدة المناسبة للمعنى في هذا السياق."
+  },
+  {
+    "id": 6,
+    "question": "I am worried about the children's __ on the street.",
+    "choices": ["freedom", "sanction", "safety", "noise"],
+    "correct_index": 2,
+    "explanation": "التركيب المعنوي الصحيح هو 'children's safety' وتعني 'سلامة الأطفال'."
+  },
+  {
+    "id": 7,
+    "question": "My brother _ 65 kilos.",
+    "choices": ["weighs", "masses", "makes", "pulls"],
+    "correct_index": 0,
+    "explanation": "الفعل 'weighs' يعني 'يَزِن' ويستخدم للإشارة إلى الوزن بالكيلوغرامات."
+  },
+  {
+    "id": 8,
+    "question": "The people demonstrated for more __.",
+    "choices": ["government", "freedom", "oppression", "life"],
+    "correct_index": 1,
+    "explanation": "كلمة 'freedom' تعني 'الحرية'، وهي المطلب المتناسق مع فعل التظاهر."
+  },
+  {
+    "id": 9,
+    "question": "My kitchen is very old. I am going to _ it.",
+    "choices": ["new", "clean", "paint", "modernize"],
+    "correct_index": 3,
+    "explanation": "الفعل 'modernize' يعني 'يعصرن' أو 'يحدث'، وهو المناسب مع شيء قديم جداً."
+  },
+  {
+    "id": 10,
+    "question": "This documentation is not __. You might be arrested.",
+    "choices": ["criminal", "legal", "formal", "incorrect"],
+    "correct_index": 1,
+    "explanation": "الصفة 'legal' تعني 'قانوني'، وعدم قانونية الوثائق تؤدي للاعتقال."
+  },
+  {
+    "id": 11,
+    "question": "I do not know which one to __.",
+    "choices": ["choice", "choose", "chose", "choosy"],
+    "correct_index": 1,
+    "explanation": "نحتاج بعد 'to' إلى مصدر الفعل المباشر مجرداً وهو 'choose'."
+  },
+  {
+    "id": 12,
+    "question": "My boss needs my __ on that paper.",
+    "choices": ["mark", "signature", "acceptation", "refuse"],
+    "correct_index": 1,
+    "explanation": "كلمة 'signature' تعني 'التوقيع' على الأوراق والمستندات الرسمية."
+  },
+  {
+    "id": 13,
+    "question": "He gave the police the _ of the stolen goods.",
+    "choices": ["shape", "shadow", "description", "explanation"],
+    "correct_index": 2,
+    "explanation": "كلمة 'description' تعني 'وصف'، حيث يطلب الشرطة وصف البضائع المسروقة."
+  },
+  {
+    "id": 14,
+    "question": "I don't like the _ of the furniture in this room.",
+    "choices": ["way", "staying", "compliment", "arrangement"],
+    "correct_index": 3,
+    "explanation": "كلمة 'arrangement' تعني 'ترتيب' الأثاث والديكور."
+  },
+  {
+    "id": 15,
+    "question": "It doesn't matter. It is of no __.",
+    "choices": ["learning", "importance", "significant", "work"],
+    "correct_index": 1,
+    "explanation": "التركيب الأصلي هو 'of no importance' وتترجم 'بلا أهمية'."
+  },
+  {
+    "id": 16,
+    "question": "It is very difficult to _ this machine.",
+    "choices": ["make", "do", "operate", "work"],
+    "correct_index": 2,
+    "explanation": "الفعل 'operate' يعني 'يشغّل' الماكينات والآلات."
+  },
+  {
+    "id": 17,
+    "question": "They don't get on well. They are having an __ now.",
+    "choices": ["talking", "war", "fighting", "argument"],
+    "correct_index": 3,
+    "explanation": "التركيب 'have an argument' يعني 'يتجادلان' أو 'يخوضان جدالاً'."
+  },
+  {
+    "id": 18,
+    "question": "I think I will _ about this bad service.",
+    "choices": ["complain", "think", "consider", "explain"],
+    "correct_index": 0,
+    "explanation": "الفعل 'complain' يأتي معه حرف الجر 'about' ويعني 'يشكو من الخدمة السيئة'."
+  },
+  {
+    "id": 19,
+    "question": "The _ of train will be 15 minutes late.",
+    "choices": ["coming", "use", "departure", "time"],
+    "correct_index": 2,
+    "explanation": "كلمة 'departure' تعني 'موعد مغادرة' القطار."
+  },
+  {
+    "id": 20,
+    "question": "We cannot _ children under 14 to go alone.",
+    "choices": ["let", "make", "have", "permit"],
+    "correct_index": 3,
+    "explanation": "الفعل 'permit' هو الوحيد من الخيارات الذي يتبعه مفعول ثم (to + المصدر)."
+  },
+  {
+    "id": 21,
+    "question": "I'd like to _ you on passing your exam.",
+    "choices": ["congratulate", "thank", "excuse", "let"],
+    "correct_index": 0,
+    "explanation": "الفعل 'congratulate' يُتبع بحرف الجر 'on' ويعني 'يهنئ على النجاح'."
+  },
+  {
+    "id": 22,
+    "question": "Will you take the job? We must have a quick __.",
+    "choices": ["mind", "decision", "deciding", "manner"],
+    "correct_index": 1,
+    "explanation": "الاسم 'decision' يعني 'قرار'، وهو المناسب مع الفعل 'make/have a decision'."
+  },
+  {
+    "id": 23,
+    "question": "You look rather __. Why don't you see a doctor?",
+    "choices": ["unhealthy", "tired", "unpleasant", "fair"],
+    "correct_index": 0,
+    "explanation": "الصفة 'unhealthy' تعني 'غير بصحة جيدة/مريض' لذا تحتاج لزيارة الطبيب."
+  },
+  {
+    "id": 24,
+    "question": "It was a (an) __ film. I nearly fell asleep.",
+    "choices": ["interesting", "boring", "exciting", "relaxing"],
+    "correct_index": 1,
+    "explanation": "الصفة 'boring' تعني 'ممل'، وتُفسّر النوم أثناء مشاهدته."
+  },
+  {
+    "id": 25,
+    "question": "We felt very __ on holiday.",
+    "choices": ["relaxed", "relaxing", "rest", "unrest"],
+    "correct_index": 0,
+    "explanation": "تستخدم 'relaxed' بـ (ed) لوصف شعور الأشخاص بالاسترخاء."
+  },
+  {
+    "id": 26,
+    "question": "It was a very __ football match.",
+    "choices": ["silly", "exciting", "bored", "deep"],
+    "correct_index": 1,
+    "explanation": "تستخدمالصفة 'exciting' بـ (ing) لوصف مباراة كرة القدم بالمثيرة."
+  },
+  {
+    "id": 27,
+    "question": "Thanks to modern technology, a visit to dentist is now __.",
+    "choices": ["harmless", "helpful", "painless", "tasty"],
+    "correct_index": 2,
+    "explanation": "الصفة 'painless' تعني 'بدون ألم' بفضل التكنولوجيا الطبية الحديثة."
+  },
+  {
+    "id": 28,
+    "question": "The government is trying to help __ families.",
+    "choices": ["rich", "social", "small", "homeless"],
+    "correct_index": 3,
+    "explanation": "كلمة 'homeless' تعني 'المشردين/بدون مأوى' وهم الفئة المستهدفة للمساعدة."
+  },
+  {
+    "id": 29,
+    "question": "Thank you for the books. They will be very __ for my studies.",
+    "choices": ["harmful", "useful", "tasteful", "hopeful"],
+    "correct_index": 1,
+    "explanation": "الصفة 'useful' تعني 'مفيدة للدراسة'."
+  },
+  {
+    "id": 30,
+    "question": "The Sahara is a __.",
+    "choices": ["river", "continent", "desert", "canal"],
+    "correct_index": 2,
+    "explanation": "كلمة 'desert' تعني 'صحراء' (صحراء الصحاري الكبرى)."
+  },
+  {
+    "id": 31,
+    "question": "Shoes are usually made of __.",
+    "choices": ["leather", "wool", "paper", "iron"],
+    "correct_index": 0,
+    "explanation": "كلمة 'leather' تعني 'الجلد' وهو المادة الأساسية للأحذية."
+  },
+  {
+    "id": 32,
+    "question": "His father always says “please” and “thank you”. He is __.",
+    "choices": ["impolite", "polite", "rude", "talkative"],
+    "correct_index": 1,
+    "explanation": "الصفة 'polite' تعني 'مهذب' لكونه يعبر عن الشكر واللطف."
+  },
+  {
+    "id": 33,
+    "question": "My sister is very careful about her appearance. She is __.",
+    "choices": ["tidy", "silly", "unsociable", "cautious"],
+    "correct_index": 0,
+    "explanation": "الصفة 'tidy' تعني 'مرتبة/أنيقة' في المظهر."
+  },
+  {
+    "id": 34,
+    "question": "He always hopes for the best. He is an __.",
+    "choices": ["rude", "pessimist", "optimist", "quiet"],
+    "correct_index": 2,
+    "explanation": "الاسم 'optimist' يعني 'متفائل' (الذي يتأمل الأفضل دائماً)."
+  },
+  {
+    "id": 35,
+    "question": "Jake has common sense. He is __.",
+    "choices": ["sensitive", "sensual", "sensible", "nonsense"],
+    "correct_index": 2,
+    "explanation": "الصفة 'sensible' تعني 'عاقل/حكيم' ويمتلك المهارات الأساسية للتفكير."
+  },
+  {
+    "id": 36,
+    "question": "Lora only thinks about herself. She is __.",
+    "choices": ["naughty", "selfish", "patient", "genius"],
+    "correct_index": 1,
+    "explanation": "الصفة 'selfish' تعني 'أناني' (يفكر بنفسه فقط)."
+  },
+  {
+    "id": 37,
+    "question": "He is always happy and smiling. He is __.",
+    "choices": ["cheerful", "hard-headed", "funny", "intelligent"],
+    "correct_index": 0,
+    "explanation": "الصفة 'cheerful' تعني 'مبتهج/بشوش'."
+  },
+  {
+    "id": 38,
+    "question": "Madison doesn't like work. He is __.",
+    "choices": ["happy", "poor", "rich", "lazy"],
+    "correct_index": 3,
+    "explanation": "الصفة 'lazy' تعني 'كسول' (لا يحب العمل)."
+  },
+  {
+    "id": 39,
+    "question": "My brother wants a high position. She is __.",
+    "choices": ["stubborn", "learned", "ambitious", "talkative"],
+    "correct_index": 2,
+    "explanation": "الصفة 'ambitious' تعني 'طموح' (يريد مناصب عالية)."
+  },
+  {
+    "id": 40,
+    "question": "My friend loves to talk. He is __.",
+    "choices": ["ugly", "talkative", "strong", "sad"],
+    "correct_index": 1,
+    "explanation": "الصفة 'talkative' تعني 'ثرثار/كثير الكلام'."
+  },
+  {
+    "id": 41,
+    "question": "This math problem is __. I can’t solve it.",
+    "choices": ["easy", "quick", "hard", "clear"],
+    "correct_index": 2,
+    "explanation": "الصفة 'hard' تعني 'صعب'."
+  },
+  {
+    "id": 42,
+    "question": "You are __! Please give me the book.",
+    "choices": ["lazy", "rude", "polite", "tired"],
+    "correct_index": 2,
+    "explanation": "الصفة 'polite' تعني 'مهذب' عند طلب شيء من شخص آخر."
+  },
+  {
+    "id": 43,
+    "question": "The news was __. I was very happy.",
+    "choices": ["bad", "sad", "wonderful", "boring"],
+    "correct_index": 2,
+    "explanation": "الصفة 'wonderful' تعني 'رائع/مذهل'."
+  },
+  {
+    "id": 44,
+    "question": "I don't have enough money. I’m __.",
+    "choices": ["full", "hungry", "thirsty", "poor"],
+    "correct_index": 3,
+    "explanation": "الصفة 'poor' تعني 'فقير' (ليس لديه مال كافٍ)."
+  },
+  {
+    "id": 45,
+    "question": "This is a __ decision. Think carefully.",
+    "choices": ["light", "heavy", "funny", "easy"],
+    "correct_index": 1,
+    "explanation": "كلمة 'heavy' تأتي مجازياً بمعنى 'ثقيل/مصيري/هام'."
+  },
+  {
+    "id": 46,
+    "question": "Don’t run in the house. It’s __.",
+    "choices": ["nice", "good", "safe", "dangerous"],
+    "correct_index": 3,
+    "explanation": "كلمة 'dangerous' تعني 'خطر'."
+  },
+  {
+    "id": 47,
+    "question": "The party was __. Everyone had fun.",
+    "choices": ["boring", "terrible", "great", "slow"],
+    "correct_index": 2,
+    "explanation": "كلمة 'great' تعني 'رائع/ممتاز'."
+  },
+  {
+    "id": 48,
+    "question": "Tom doesn’t work hard. He is __.",
+    "choices": ["clever", "smart", "lazy", "honest"],
+    "correct_index": 2,
+    "explanation": "الصفة 'lazy' تعني 'كسول'."
+  },
+  {
+    "id": 49,
+    "question": "It’s cold outside. Wear a warm __.",
+    "choices": ["bag", "skirt", "coat", "glass"],
+    "correct_index": 2,
+    "explanation": "كلمة 'coat' تعني 'معطف' لارتدائه في البرد."
+  },
+  {
+    "id": 50,
+    "question": "I need to __ my hair. It’s messy.",
+    "choices": ["wash", "cut", "clean", "wear"],
+    "correct_index": 0,
+    "explanation": "الفعل 'wash' يأتي مع 'hair' بمعنى 'يغسل شعره'."
+  },
+  {
+    "id": 51,
+    "question": "Ahmed is __ to his friends. He never lies.",
+    "choices": ["loyal", "rude", "foolish", "sad"],
+    "correct_index": 0,
+    "explanation": "الصفة 'loyal' تعني 'مخلص/وفي'."
+  },
+  {
+    "id": 52,
+    "question": "The test was __. I finished in 10 minutes.",
+    "choices": ["huge", "difficult", "fast", "short"],
+    "correct_index": 3,
+    "explanation": "كلمة 'short' تعني 'قصير'. قد يكون الاختبار سريعاً أو قصيراً في محتواه."
+  },
+  {
+    "id": 53,
+    "question": "My shoes are old. I need to buy __ ones.",
+    "choices": ["more", "new", "old", "other"],
+    "correct_index": 1,
+    "explanation": "كلمة 'new' تعني 'جديدة'."
+  },
+  {
+    "id": 54,
+    "question": "He looks __. His shirt is wet.",
+    "choices": ["dry", "happy", "wet", "sick"],
+    "correct_index": 2,
+    "explanation": "الصفة 'wet' تعني 'مبلل'."
+  },
+  {
+    "id": 55,
+    "question": "Don’t worry. Everything will be __.",
+    "choices": ["easy", "hard", "bad", "slow"],
+    "correct_index": 0,
+    "explanation": "الصفة 'easy' تعني 'سهل' (هادئ/سهل)."
+  },
+  {
+    "id": 56,
+    "question": "This apple is __. I don’t want it.",
+    "choices": ["sweet", "fresh", "rotten", "big"],
+    "correct_index": 2,
+    "explanation": "كلمة 'rotten' تعني 'فاسد/متعفن'."
+  },
+  {
+    "id": 57,
+    "question": "This tea is too __. I can’t drink it.",
+    "choices": ["cold", "hot", "warm", "cool"],
+    "correct_index": 1,
+    "explanation": "كلمة 'hot' تعني 'ساخن جداً'."
+  },
+  {
+    "id": 58,
+    "question": "The bag is __. I can’t lift it.",
+    "choices": ["light", "heavy", "small", "empty"],
+    "correct_index": 1,
+    "explanation": "كلمة 'heavy' تعني 'ثقيل'."
+  },
+  {
+    "id": 59,
+    "question": "He is a __ teacher. All students like him.",
+    "choices": ["lazy", "poor", "friendly", "busy"],
+    "correct_index": 2,
+    "explanation": "الصفة 'friendly' تعني 'ودود/لطيف'."
+  },
+  {
+    "id": 60,
+    "question": "I want to __ milk from the fridge.",
+    "choices": ["give", "take", "make", "sell"],
+    "correct_index": 1,
+    "explanation": "الفعل 'take' يأتي مع 'from' بمعنى 'يأخذ من'."
+  },
+  {
+    "id": 81,
+    "question": "Carol speaks so fast that it's __ to understand her.",
+    "choices": ["difficult", "easy", "slow", "wrong"],
+    "correct_index": 0,
+    "explanation": "الصفة 'difficult' تعني 'صعب'، وتفسر صعوبة فهم الشخص عندما يتحدث بسرعة كبيرة."
+  },
+  {
+    "id": 82,
+    "question": "The mechanic hopes to __ our car by this evening.",
+    "choices": ["make", "renew", "repair", "wander"],
+    "correct_index": 2,
+    "explanation": "الفعل 'repair' يعني 'يصلح'، وهو العمل المناسب للميكانيكي تجاه السيارة."
+  },
+  {
+    "id": 83,
+    "question": "My __ says I need stronger glasses.",
+    "choices": ["chemist", "conductor", "keeper", "optician"],
+    "correct_index": 3,
+    "explanation": "كلمة 'optician' تعني 'فحص النظارات / طبيب العيون'، وهو المختص الذي يحدد قوة النظارات."
+  },
+  {
+    "id": 84,
+    "question": "Are you ready to go? — Not __. Give me 10 minutes.",
+    "choices": ["for me", "very much", "very many", "yet"],
+    "correct_index": 3,
+    "explanation": "التركيب 'Not yet' يعني 'ليس بعد'، وتستخدم في الإجابات عند عدم الاكتمال."
+  },
+  {
+    "id": 85,
+    "question": "How much does she earn? — That's none of your __!",
+    "choices": ["business", "decision", "information", "role"],
+    "correct_index": 0,
+    "explanation": "التعبير الاصطلاحي 'none of your business' يعني 'ليس من شأنك'."
+  },
+  {
+    "id": 86,
+    "question": "The police are looking for the __ of a red Ford.",
+    "choices": ["detective", "instructor", "owner", "rider"],
+    "correct_index": 2,
+    "explanation": "كلمة 'owner' تعني 'مالك' أو 'صاحب' السيارة."
+  },
+  {
+    "id": 87,
+    "question": "I've already got a __ at a hotel in the town centre.",
+    "choices": ["prescription", "property", "reserve", "reservation"],
+    "correct_index": 3,
+    "explanation": "الاسم 'reservation' يعني 'حجز' في الفندق."
+  },
+  {
+    "id": 88,
+    "question": "The next __ of the show is at seven thirty.",
+    "choices": ["event", "performance", "stall", "game"],
+    "correct_index": 1,
+    "explanation": "كلمة 'performance' تعني 'عرض مسرحي / أداء'، وتناسب عروض الحفلات والمسرح."
+  },
+  {
+    "id": 89,
+    "question": "You can't eat that pear. It isn't __ yet.",
+    "choices": ["best", "pale", "ripe", "mature"],
+    "correct_index": 2,
+    "explanation": "الصفة 'ripe' تعني 'ناضج'، وتطلق على الفواكه الجاهزة للأكل."
+  },
+  {
+    "id": 90,
+    "question": "Can you __ the coffee and I'll get the biscuits?",
+    "choices": ["depart", "disturb", "feed", "pour"],
+    "correct_index": 3,
+    "explanation": "الفعل 'pour' يعني 'يسكب / يصب' السوائل مثل القهوة."
+  },
+  {
+    "id": 91,
+    "question": "Should I wear my sandals or my __?",
+    "choices": ["cardigan", "shorts", "trainers", "scarves"],
+    "correct_index": 2,
+    "explanation": "كلمة 'trainers' تعني 'أحذية رياضية'، وهي نوع من الأحذية يُقارن مع الصنادل."
+  },
+  {
+    "id": 92,
+    "question": "Shirley tried to stop the car but the __ didn't work.",
+    "choices": ["brakes", "crossroads", "tires", "controls"],
+    "correct_index": 0,
+    "explanation": "كلمة 'brakes' تعني 'المكابح / الفرامل'، التي تُستخدم لإيقاف السيارة."
+  },
+  {
+    "id": 93,
+    "question": "The referee and the two teams ran out onto the __.",
+    "choices": ["circus", "course", "observatory", "pitch"],
+    "correct_index": 3,
+    "explanation": "كلمة 'pitch' تعني 'ملعب' كرة القدم المخصص للمباريات."
+  },
+  {
+    "id": 94,
+    "question": "You need some __ coffee to wake you up.",
+    "choices": ["awake", "hard", "brown", "strong"],
+    "correct_index": 3,
+    "explanation": "الصفة 'strong' مع القهوة تعني 'قهوة ثقيلة / مركزة' للمساعدة على الاستيقاظ."
+  },
+  {
+    "id": 95,
+    "question": "His suitcase was quite __ so I could easily carry it.",
+    "choices": ["cheap", "heavy", "light", "short"],
+    "correct_index": 2,
+    "explanation": "الصفة 'light' تعني 'خفيفة الوزن'، مما يسهل حمل الحقيبة."
+  },
+  {
+    "id": 96,
+    "question": "When did you __ smoking?",
+    "choices": ["cut off", "give up", "make up", "throw away"],
+    "correct_index": 1,
+    "explanation": "الفعل المركب 'give up' يعني 'يتوقف عن / يقلع عن' عادة مثل التدخين."
+  },
+  {
+    "id": 97,
+    "question": "The plane __ late because of the terrible weather.",
+    "choices": ["blew up", "grew up", "went on", "took off"],
+    "correct_index": 3,
+    "explanation": "الفعل المركب 'took off' يعني 'قلعت' للطائرة."
+  },
+  {
+    "id": 98,
+    "question": "The __ at the hospital told me not to worry about my leg.",
+    "choices": ["accountant", "director", "lodger", "specialist"],
+    "correct_index": 3,
+    "explanation": "كلمة 'specialist' تعني 'الطبيب المختص' في المستشفى."
+  },
+  {
+    "id": 99,
+    "question": "The President is a very __ man. Everyone does what he says.",
+    "choices": ["circular", "direct", "painful", "powerful"],
+    "correct_index": 3,
+    "explanation": "الصفة 'powerful' تعني 'ذو نفوذ / قوي'، مما يفسر التزام الجميع بأوامره."
+  },
+  {
+    "id": 100,
+    "question": "We had to __ the match because of the bad weather.",
+    "choices": ["call back", "call off", "think over", "find out"],
+    "correct_index": 1,
+    "explanation": "الفعل المركب 'call off' يعني 'يلغي' فعالية أو مباراة."
+  },
+  {
+    "id": 101,
+    "question": "Pat was surprised when her boss didn't __ the meal.",
+    "choices": ["buy", "pay", "pay for", "spend"],
+    "correct_index": 2,
+    "explanation": "التركيب 'pay for' يأتي بعده الشيء المدفوع ثمنه مثل الوجبة الغذائية."
+  },
+  {
+    "id": 102,
+    "question": "All Michael ate was two thin __ of bread.",
+    "choices": ["rolls", "loaves", "slices", "snacks"],
+    "correct_index": 2,
+    "explanation": "كلمة 'slices' تعني 'شرائح' من الخبز."
+  },
+  {
+    "id": 103,
+    "question": "With this __ I can get to the windows on the first floor.",
+    "choices": ["index", "ladder", "lager", "step"],
+    "correct_index": 1,
+    "explanation": "كلمة 'ladder' تعني 'سلّم خشبي / متحرك' للوصول إلى الأماكن المرتفعة."
+  },
+  {
+    "id": 104,
+    "question": "You can __ a bus just outside the station.",
+    "choices": ["beat", "catch", "keep", "meet"],
+    "correct_index": 1,
+    "explanation": "الفعل الاصطلاحي 'catch a bus' يعني 'يلحق بالحافلة / يركب الحافلة'."
+  },
+  {
+    "id": 105,
+    "question": "Take your overcoat with you __ it gets cold.",
+    "choices": ["although", "in case", "unless", "until"],
+    "correct_index": 1,
+    "explanation": "التركيب 'in case' يعني 'تحسباً لـ / في حال'، ويستخدم للاحتياط."
+  },
+  {
+    "id": 106,
+    "question": "I'd like to __ this cheque, please.",
+    "choices": ["cash", "change", "pay for", "spend"],
+    "correct_index": 0,
+    "explanation": "الفعل 'cash' يعني 'صرف / تحويل الشيك إلى نقود'."
+  },
+  {
+    "id": 107,
+    "question": "The police put __ on the robbers to stop them getting away.",
+    "choices": ["handcuffs", "make‑up", "saddling", "stretchers"],
+    "correct_index": 0,
+    "explanation": "كلمة 'handcuffs' تعني 'أغلال / أصفاد اليدين' وتقوم الشرطة بتقييد اللصوص بها."
+  },
+  {
+    "id": 108,
+    "question": "Jimmy sent his mother a __ of flowers for her birthday.",
+    "choices": ["bar", "bunch", "pack", "packet"],
+    "correct_index": 1,
+    "explanation": "تُستخدم كلمة 'bunch' مع الزهور لتشكل معنى 'باقة زهور'."
+  },
+  {
+    "id": 109,
+    "question": "It's raining. __ take your umbrella with you.",
+    "choices": ["Are you going", "Let's", "You'd better", "Would you like"],
+    "correct_index": 2,
+    "explanation": "التركيب 'You'd better' يتبعه المصدر ويُستخدم تقديم النصيحة المباشرة."
+  },
+  {
+    "id": 110,
+    "question": "There's nothing good on television. Let's __ a video.",
+    "choices": ["carry", "hire", "invite", "phone"],
+    "correct_index": 1,
+    "explanation": "الفعل 'hire' يعني 'استئجار' شريط فيديو لمشاهدته."
+  },
+  {
+    "id": 111,
+    "question": "Make sure the knife is really __ before you cut the meat.",
+    "choices": ["flat", "sharp", "sliced", "thick"],
+    "correct_index": 1,
+    "explanation": "الصفة 'sharp' تعني 'حادة' للسكين لتقطيع اللحم بفعالية."
+  },
+  {
+    "id": 112,
+    "question": "Thanks very much! I'm very __ for your help.",
+    "choices": ["generous", "grateful", "full", "sorry"],
+    "correct_index": 1,
+    "explanation": "الصفة 'grateful' تعني 'ممتن / شاكر' لمساعدة الآخرين."
+  },
+  {
+    "id": 113,
+    "question": "I like the color of the jacket but the __ are too short.",
+    "choices": ["buttons", "heels", "collars", "sleeves"],
+    "correct_index": 3,
+    "explanation": "كلمة 'sleeves' تعني 'أكمام' السترة."
+  },
+  {
+    "id": 114,
+    "question": "Can you just __ that all the windows are shut?",
+    "choices": ["catch", "check", "control", "reclaim"],
+    "correct_index": 1,
+    "explanation": "الفعل 'check' يعني 'يتأكد / يفحص'."
+  },
+  {
+    "id": 115,
+    "question": "Which __ does our flight leave from?",
+    "choices": ["carriageway", "exit", "gate", "ground"],
+    "correct_index": 2,
+    "explanation": "كلمة 'gate' تعني 'بوابة المغادرة' في المطارات."
+  },
+  {
+    "id": 116,
+    "question": "Wear a __ to protect your head in case there's an accident.",
+    "choices": ["brooch", "crash helmet", "glove", "cap"],
+    "correct_index": 1,
+    "explanation": "التركيب 'crash helmet' يعني 'خوذة أمان' لحماية الرأس."
+  },
+  {
+    "id": 117,
+    "question": "Could you __ your name at the bottom of the letter?",
+    "choices": ["answer", "cross", "lay", "sign"],
+    "correct_index": 3,
+    "explanation": "الفعل 'sign' يعني 'يوقع / يضع التوقيع' أسفل الخطاب."
+  },
+  {
+    "id": 118,
+    "question": "James is a terrible cook. He can't even __ an egg!",
+    "choices": ["blow", "boil", "lay", "smoke"],
+    "correct_index": 1,
+    "explanation": "الفعل 'boil' يعني 'يسلق' البيض."
+  },
+  {
+    "id": 119,
+    "question": "Surely they aren't __ enough to buy such a large car!",
+    "choices": ["cautious", "well", "poor", "wealthy"],
+    "correct_index": 3,
+    "explanation": "الصفة 'wealthy' تعني 'أثرياء / أغنياء' لشراء سيارة كبيرة."
+  },
+  {
+    "id": 120,
+    "question": "There isn't any water coming out of this __.",
+    "choices": ["heel", "lock", "shelf", "tap"],
+    "correct_index": 3,
+    "explanation": "كلمة 'tap' تعني 'صنبور المياه / الحنفية'."
+  },
+  {
+    "id": 121,
+    "question": "I've put on __. I eat too many cakes.",
+    "choices": ["gloves", "mixture", "waist", "weight"],
+    "correct_index": 3,
+    "explanation": "التعبير 'put on weight' يعني 'ازداد وزني' بسبب كثرة تناول الحلويات."
+  },
+  {
+    "id": 122,
+    "question": "Put your suitcase up on the luggage __.",
+    "choices": ["lounge", "park", "rack", "store"],
+    "correct_index": 2,
+    "explanation": "التركيب 'luggage rack' يعني 'رف الأمتعة' في وسائل النقل."
+  },
+  {
+    "id": 123,
+    "question": "You could hear the crowd shouting in the local football __.",
+    "choices": ["ground", "park", "pool", "station"],
+    "correct_index": 0,
+    "explanation": "التركيب 'football ground' يعني 'ملعب كرة القدم'."
+  },
+  {
+    "id": 124,
+    "question": "That'll __ children! Stop shouting!",
+    "choices": ["do", "fit", "help", "make"],
+    "correct_index": 0,
+    "explanation": "التعبير الاصطلاحي 'That'll do' يعني 'هذا يكفي!' لتنبيه الأطفال على التوقف."
+  },
+  {
+    "id": 125,
+    "question": "I can't tell you now. I'll __ you know later.",
+    "choices": ["get", "let", "make", "tell"],
+    "correct_index": 1,
+    "explanation": "التركيب الاصطلاحي 'let you know' يعني 'سأعلمك / سأخبرك لاحقاً'."
+  },
+  {
+    "id": 126,
+    "question": "Give me a __ some time. You know my phone number.",
+    "choices": ["date", "line", "post", "ring"],
+    "correct_index": 3,
+    "explanation": "التعبير 'give me a ring' يعني 'اتصل بي بالهاتف'."
+  },
+  {
+    "id": 127,
+    "question": "The bus was so __ that we couldn't all get on.",
+    "choices": ["crowded", "deep", "thick", "various"],
+    "correct_index": 0,
+    "explanation": "الصفة 'crowded' تعني 'مزدحماً'، وتفسر عدم قدرة الجميع على الصعود."
+  },
+  {
+    "id": 128,
+    "question": "We have a __ climate so the winters are never very cold.",
+    "choices": ["bright", "fair", "high", "mild"],
+    "correct_index": 3,
+    "explanation": "الصفة 'mild' تعني 'معتدل'، وتوصف بها الأجواء التي لا تعاني من برودة شديدة."
+  },
+  {
+    "id": 129,
+    "question": "It's so __ in here. Don't you ever clean this room?",
+    "choices": ["cloudy", "dark", "dusty", "misty"],
+    "correct_index": 2,
+    "explanation": "الصفة 'dusty' تعني 'مليء بالتراب/الغبار' لعدم تنظيف الغرفة."
+  },
+  {
+    "id": 130,
+    "question": "If you ask a __ price for your car, I'm sure you'll sell it.",
+    "choices": ["helpful", "mild", "reasonable", "shiny"],
+    "correct_index": 2,
+    "explanation": "الصفة 'reasonable' تعني 'معقول / منطقي' للسعر لتسهيل البيع."
+  },
+  {
+    "id": 131,
+    "question": "No, don't wear blue. It doesn't __ you.",
+    "choices": ["fit", "notice", "suit", "talk"],
+    "correct_index": 2,
+    "explanation": "الفعل 'suit' يترجم بـ 'يناسب / يلائم' عند الحديث عن الألوان والملابس على الشخص."
+  },
+  {
+    "id": 132,
+    "question": "The __ climbed up the tree and we couldn't see it anymore.",
+    "choices": ["deer", "rabbit", "squirrel", "tortoise"],
+    "correct_index": 2,
+    "explanation": "اسم الحيوان 'squirrel' (السنجاب) هو الوحيد بين الخيارات المعروف بتسلق الأشجار."
+  },
+  {
+    "id": 133,
+    "question": "Do you know how __ it is from Ashgabat to Mary?",
+    "choices": ["many", "much", "far", "often"],
+    "correct_index": 2,
+    "explanation": "التركيب 'how far' يُستخدم للسؤال عن المسافات الجغرافية."
+  },
+  {
+    "id": 134,
+    "question": "Can I __ your phone, please? I must call my parents.",
+    "choices": ["borrow", "use", "take", "lend"],
+    "correct_index": 1,
+    "explanation": "الفعل 'use' هو الأكثر دقة واستخداماً للاستئذان في استخدام الهاتف."
+  },
+  {
+    "id": 135,
+    "question": "Don't go. I'm going to __ some coffee.",
+    "choices": ["make", "cook", "boil", "prepare"],
+    "correct_index": 0,
+    "explanation": "التلازم اللفظي الشائع مع القهوة هو 'make coffee' (يصنع القهوة)."
+  },
+  {
+    "id": 136,
+    "question": "I am __ my wife to drive a car.",
+    "choices": ["learning", "showing", "practicing", "teaching"],
+    "correct_index": 3,
+    "explanation": "الفعل 'teaching' يعني 'أعلّم / أدرّب' لشخص آخر قيادة السيارة."
+  },
+  {
+    "id": 137,
+    "question": "I had to keep my son home because he had a __ of 38.",
+    "choices": ["fever", "headache", "temperature", "heat"],
+    "correct_index": 2,
+    "explanation": "التعبير الأصلي 'have a temperature' يعني 'ارتفاع درجة الحرارة' المحددة بالدرجات."
+  },
+  {
+    "id": 138,
+    "question": "When we were in Spain last year we __ at a wonderful hotel.",
+    "choices": ["stayed", "stopped", "lived", "left"],
+    "correct_index": 0,
+    "explanation": "الفعل 'stayed' يعني 'أقمنا / نزلنا' في الفندق أثناء الرحلة."
+  },
+  {
+    "id": 139,
+    "question": "Is there anything __ you'd like me to get you?",
+    "choices": ["else", "more", "extra", "much"],
+    "correct_index": 0,
+    "explanation": "الكلمة 'else' تأتي بعد 'anything' لتعطي معنى 'أي شيء آخر'."
+  },
+  {
+    "id": 140,
+    "question": "Most banks will __ people money to buy a house.",
+    "choices": ["lend", "borrow", "give", "take"],
+    "correct_index": 0,
+    "explanation": "الفعل 'lend' يعني 'يقرض / يقدم سلفة'، وهو عمل البنوك للعملاء."
+  },
+  {
+    "id": 141,
+    "question": "My friend has a __ job at a chemist's.",
+    "choices": ["half‑time", "spare‑time", "empty‑time", "part‑time"],
+    "correct_index": 3,
+    "explanation": "مصطلح 'part-time job' يعني 'عمل بدوام جزئي'."
+  },
+  {
+    "id": 142,
+    "question": "__ have you been learning English?",
+    "choices": ["For how long time", "How long", "How long time", "How many time"],
+    "correct_index": 1,
+    "explanation": "التركيب 'How long' يُستخدم للسؤال عن المدة الزمنية مع الزمن التام."
+  },
+  {
+    "id": 143,
+    "question": "I hate doing the __ especially cleaning the windows.",
+    "choices": ["homework", "housework", "jobs", "house‑jobs"],
+    "correct_index": 1,
+    "explanation": "كلمة 'housework' تعني 'الأعمال المنزلية' مثل تنظيف النوافذ."
+  },
+  {
+    "id": 144,
+    "question": "You mustn't be angry with her. It wasn't her __ that she was late.",
+    "choices": ["blame", "error", "mistake", "fault"],
+    "correct_index": 3,
+    "explanation": "كلمة 'fault' تعني 'خطأها / ذنبها' في التسبب بالتأخير."
+  },
+  {
+    "id": 145,
+    "question": "She __ to take her neighbor to court if he didn't stop making noise.",
+    "choices": ["promised", "threatened", "offered", "suggested"],
+    "correct_index": 1,
+    "explanation": "الفعل 'threatened' يعني 'هددت' برفع دعوى قضائية."
+  },
+  {
+    "id": 146,
+    "question": "You can count __ me if you ever want any help.",
+    "choices": ["in", "on", "up", "by"],
+    "correct_index": 1,
+    "explanation": "التعبير الاصطلاحي 'count on' يعني 'يعتمد على / يعوّل على'."
+  },
+  {
+    "id": 147,
+    "question": "Each __ of the family had to take turns washing up.",
+    "choices": ["individual", "character", "member", "person"],
+    "correct_index": 2,
+    "explanation": "كلمة 'member' تعني 'فرد / عضو' من أفراد العائلة."
+  },
+  {
+    "id": 148,
+    "question": "Don't __ my speech when I am talking.",
+    "choices": ["cut", "interrupt", "divide", "separate"],
+    "correct_index": 1,
+    "explanation": "الفعل 'interrupt' يعني 'تقاطع' الحديث أثناء الكلام."
+  },
+  {
+    "id": 149,
+    "question": "You can borrow money this time but don't make __ of it.",
+    "choices": ["habit", "feeling", "help", "learning"],
+    "correct_index": 0,
+    "explanation": "التعبير الاصطلاحي 'make a habit of' يعني 'يتخذ من الأمر عادة'."
+  },
+  {
+    "id": 150,
+    "question": "James and Jim are twins. They were __ at birth.",
+    "choices": ["left", "deserted", "separated", "abandoned"],
+    "correct_index": 2,
+    "explanation": "الفعل 'separated' يعني 'تم تفريقهما / فصلهما' عند الولادة."
+  },
+  {
+    "id": 151,
+    "question": "Someone whose job is to repair taps and baths is a __.",
+    "choices": ["tailor", "carpenter", "bricklayer", "plumber"],
+    "correct_index": 3,
+    "explanation": "كلمة 'plumber' تعني 'سباك' (المختص بإصلاح الحنفيات والتمديدات)."
+  },
+  {
+    "id": 152,
+    "question": "My neighbors looked after my home. “Looked after” means __.",
+    "choices": ["pick out", "give up", "take care of", "settle down"],
+    "correct_index": 2,
+    "explanation": "الفعل المركب 'looked after' يرادف تماماً 'take care of' (يعتني بـ / يرعى)."
+  },
+  {
+    "id": 153,
+    "question": "__ it was difficult, they managed to find somewhere they liked.",
+    "choices": ["Although", "Before", "Since", "As soon as"],
+    "correct_index": 0,
+    "explanation": "رابط التناقض 'Although' يعني 'بالرغم من' أن الأمر كان صعباً."
+  },
+  {
+    "id": 154,
+    "question": "Anyone who gets free rides in cars is called a __.",
+    "choices": ["passenger", "traveler", "goner", "hitchhiker"],
+    "correct_index": 3,
+    "explanation": "مصطلح 'hitchhiker' يطلق على الشخص الذي يطلب الركوب المجاني على الطرقات."
+  },
+  {
+    "id": 155,
+    "question": "When you pay no attention to someone, you __ him/her.",
+    "choices": ["ignore", "view", "notice", "watch"],
+    "correct_index": 0,
+    "explanation": "الفعل 'ignore' يعني 'يتجاهل / لا يعير انتباهاً'."
+  },
+  {
+    "id": 156,
+    "question": "He made things worse by __ the mosquito bite.",
+    "choices": ["stoking", "scratching", "rubbing", "scraping"],
+    "correct_index": 1,
+    "explanation": "الفعل 'scratching' يعني 'حك / خدش' لدغة البعوض."
+  },
+  {
+    "id": 157,
+    "question": "__ is a white and black striped horse.",
+    "choices": ["zebra", "donkey", "horse", "tiger"],
+    "correct_index": 0,
+    "explanation": "كلمة 'zebra' تعني 'الحمار الوحشي' المخطط بالأسود والأبيض."
+  },
+  {
+    "id": 158,
+    "question": "__ is a male cow.",
+    "choices": ["sheep", "bull", "hippopotamus", "cow"],
+    "correct_index": 1,
+    "explanation": "كلمة 'bull' تعني 'الثور' وهو ذكر البقرة."
+  },
+  {
+    "id": 159,
+    "question": "The young of a kangaroo grows in its mother's __.",
+    "choices": ["sack", "bag", "pocket", "pouch"],
+    "correct_index": 3,
+    "explanation": "كلمة 'pouch' تعني 'الكيس / الجراب' الخاص بأنثى الكنغر."
+  },
+  {
+    "id": 160,
+    "question": "A camel has a __ on its back.",
+    "choices": ["trunk", "horn", "pouch", "lump"],
+    "correct_index": 3,
+    "explanation": "كلمة 'lump' (أو hump) تصف 'السنام / البروز' فوق ظهر الجمل."
+  },
+  {
+    "id": 161,
+    "question": "A elephant has a very long nose called a __.",
+    "choices": ["horn", "trunk", "pouch", "tail"],
+    "correct_index": 1,
+    "explanation": "كلمة 'trunk' تعني 'خرطوم' الفيل."
+  },
+  {
+    "id": 162,
+    "question": "The zebra has black and white __.",
+    "choices": ["stripes", "spots", "lines", "dots"],
+    "correct_index": 0,
+    "explanation": "كلمة 'stripes' تعني 'خطوط' ملونة في جسم الحمار الوحشي."
+  },
+  {
+    "id": 163,
+    "question": "The giraffe has a very long __.",
+    "choices": ["tail", "neck", "beak", "leg"],
+    "correct_index": 1,
+    "explanation": "كلمة 'neck' تعني 'رقبة'، والمشهور عن الزرافة طول رقبتها."
+  },
+  {
+    "id": 164,
+    "question": "A lion is a very __ animal.",
+    "choices": ["tame", "wild", "small", "tiny"],
+    "correct_index": 1,
+    "explanation": "الصفة 'wild' تعني 'مفترس / بري'، وتصف طبيعة الأسد."
+  },
+  {
+    "id": 165,
+    "question": "Birds use their __ to fly.",
+    "choices": ["beaks", "tails", "wings", "feathers"],
+    "correct_index": 2,
+    "explanation": "كلمة 'wings' تعني 'أجنحة'، وتستخدمها الطيور للطيران."
+  },
+  {
+    "id": 166,
+    "question": "Fish use their __ to breathe underwater.",
+    "choices": ["gills", "fins", "tails", "scales"],
+    "correct_index": 0,
+    "explanation": "كلمة 'gills' تعني 'خياشيم'، العضو الذي تنفس به الأسماك تحت الماء."
+  },
+  {
+    "id": 167,
+    "question": "Can you __ the salt, please?",
+    "choices": ["pass", "past", "path", "pack"],
+    "correct_index": 0,
+    "explanation": "الفعل 'pass' يعني 'يناول / يمرر' الطعام على المائدة."
+  },
+  {
+    "id": 168,
+    "question": "He was very __ when he lost his wallet.",
+    "choices": ["happy", "upset", "glad", "pleased"],
+    "correct_index": 1,
+    "explanation": "الصفة 'upset' تعني 'انزعج / كدِر'، وتصف الشعور عند فقدان المحفظة."
+  },
+  {
+    "id": 169,
+    "question": "She works as a __ in a big hospital.",
+    "choices": ["nurse", "pilot", "carpenter", "baker"],
+    "correct_index": 0,
+    "explanation": "كلمة 'nurse' تعني 'ممرضة'، وهي المهنة المناسبة للعمل في المستشفى."
+  },
+  {
+    "id": 170,
+    "question": "Don't forget to __ off the light before you sleep.",
+    "choices": ["turn", "take", "put", "get"],
+    "correct_index": 0,
+    "explanation": "التركيب 'turn off' يعني 'يطفئ' الإضاءة أو الأجهزة."
+  },
+  {
+    "id": 171,
+    "question": "The sun __ in the east.",
+    "choices": ["rises", "sets", "falls", "drops"],
+    "correct_index": 0,
+    "explanation": "الفعل 'rises' يعني 'تشرق'، حيث تشرق الشمس من الشرق."
+  },
+  {
+    "id": 172,
+    "question": "He doesn't have __ money left.",
+    "choices": ["many", "much", "few", "some"],
+    "correct_index": 1,
+    "explanation": "كلمة 'much' تُستخدم مع الأسماء غير المعدودة مثل 'money' في الجمل المنفية."
+  },
+  {
+    "id": 173,
+    "question": "She is __ than her sister.",
+    "choices": ["tall", "taller", "tallest", "more tall"],
+    "correct_index": 1,
+    "explanation": "الصفة المقارنة 'taller' وتأتي متبوعة بـ 'than'."
+  },
+  {
+    "id": 174,
+    "question": "This is the __ book I have ever read.",
+    "choices": ["good", "better", "best", "most good"],
+    "correct_index": 2,
+    "explanation": "صيغة التفضيل العليا من 'good' هي 'the best'."
+  },
+  {
+    "id": 175,
+    "question": "We usually go to school __ bus.",
+    "choices": ["by", "on", "in", "with"],
+    "correct_index": 0,
+    "explanation": "حرف الجر 'by' يُستخدم مع وسائل النقل مثل 'by bus'."
+  },
+  {
+    "id": 176,
+    "question": "Listen! Someone is __ at the door.",
+    "choices": ["knocking", "hitting", "pushing", "pulling"],
+    "correct_index": 0,
+    "explanation": "الفعل 'knocking' يعني 'يطرق' الباب."
+  },
+  {
+    "id": 177,
+    "question": "I am looking __ my lost keys.",
+    "choices": ["at", "for", "after", "into"],
+    "correct_index": 1,
+    "explanation": "التركيب 'look for' يعني 'يبحث عن'."
+  },
+  {
+    "id": 178,
+    "question": "He arrived __ the station just in time.",
+    "choices": ["at", "in", "to", "on"],
+    "correct_index": 0,
+    "explanation": "حرف الجر 'at' يُستخدم للوصول إلى الأماكن المحددة الصغيرة كالمرآب والمحطة."
+  },
+  {
+    "id": 179,
+    "question": "She has been living here __ 2010.",
+    "choices": ["for", "since", "from", "in"],
+    "correct_index": 1,
+    "explanation": "كلمة 'since' تُستخدم للتعيين الزمني لبداية النقطة الزمنية (سنة أو تاريخ محدد)."
+  },
+  {
+    "id": 180,
+    "question": "I haven't seen him __ three years.",
+    "choices": ["for", "since", "from", "during"],
+    "correct_index": 0,
+    "explanation": "كلمة 'for' تُستخدم للتعبير عن طول المدة الزمنية المستغرقة."
+  },
+  {
+    "id": 181,
+    "question": "Would you like a __ of tea?",
+    "choices": ["glass", "cup", "bottle", "bowl"],
+    "correct_index": 1,
+    "explanation": "كلمة 'cup' (فنجان) هي التلازم الشائع مع الشاي (cup of tea)."
+  },
+  {
+    "id": 182,
+    "question": "He was driving too __ so the police stopped him.",
+    "choices": ["fast", "fastly", "slow", "hardly"],
+    "correct_index": 0,
+    "explanation": "الظرف 'fast' يُستخدم بنفس الشكل كالظرف والصفة دون إضافة 'ly'."
+  },
+  {
+    "id": 183,
+    "question": "Could you __ me a favor?",
+    "choices": ["do", "make", "give", "perform"],
+    "correct_index": 0,
+    "explanation": "التلازم اللفظي الصحيح هو 'do me a favor' (تصنع لي معروفاً)."
+  },
+  {
+    "id": 184,
+    "question": "She made a big __ on her test.",
+    "choices": ["fault", "mistake", "error", "blame"],
+    "correct_index": 1,
+    "explanation": "التلازم اللفظي القياسي هو 'make a mistake' (يرتكب خطأ)."
+  },
+  {
+    "id": 185,
+    "question": "It's starting to rain. Put __ your coat.",
+    "choices": ["on", "in", "off", "up"],
+    "correct_index": 0,
+    "explanation": "الفعل المركب 'put on' يعني 'يرتدي' ملابسه."
+  },
+  {
+    "id": 186,
+    "question": "We need to __ a decision right now.",
+    "choices": ["do", "make", "take", "give"],
+    "correct_index": 1,
+    "explanation": "التلازم اللفظي الأكثر شيوعاً هو 'make a decision' (يتخذ قراراً)."
+  },
+  {
+    "id": 187,
+    "question": "He is very __ in history.",
+    "choices": ["interesting", "interested", "interest", "interests"],
+    "correct_index": 1,
+    "explanation": "الصفة المنتهية بـ '-ed' مثل 'interested' تصف شعور الشخص، وتأتي مع حرف الجر 'in'."
+  },
+  {
+    "id": 188,
+    "question": "This film is very __.",
+    "choices": ["boring", "bored", "bore", "boredom"],
+    "correct_index": 0,
+    "explanation": "الصفة المنتهية بـ '-ing' مثل 'boring' تصف الشيء المسبب للشعور بالملل."
+  },
+  {
+    "id": 189,
+    "question": "If it rains tomorrow, we __ at home.",
+    "choices": ["stay", "will stay", "stayed", "would stay"],
+    "correct_index": 1,
+    "explanation": "الجملة الشرطية الأولى (First Conditional): حالة المضارع البسيط تكتمل بـ 'will + المصدر'."
+  },
+  {
+    "id": 190,
+    "question": "She asked me where I __.",
+    "choices": ["live", "lived", "am living", "have lived"],
+    "correct_index": 1,
+    "explanation": "في الكلام المنقول (Reported Speech)، يتم تحويل زمن المضارع إلى الماضي 'lived'."
+  },
+  {
+    "id": 191,
+    "question": "The car was __ by a skilled mechanic.",
+    "choices": ["repaired", "repairing", "repair", "repairs"],
+    "correct_index": 0,
+    "explanation": "صيغة المبني للمجهول (Passive Voice) تستخدم التصريف الثالث 'repaired'."
+  },
+  {
+    "id": 192,
+    "question": "He is old enough to __ care of himself.",
+    "choices": ["make", "take", "do", "get"],
+    "correct_index": 1,
+    "explanation": "التركيب 'take care of' يعني 'يعتني بـ'."
+  },
+  {
+    "id": 193,
+    "question": "I am looking forward to __ you again.",
+    "choices": ["see", "seeing", "seen", "saw"],
+    "correct_index": 1,
+    "explanation": "التركيب 'look forward to' يتبعه الاسم الفعلي (Gerund - ing)."
+  },
+  {
+    "id": 194,
+    "question": "You __ fast. Slow down!",
+    "choices": ["drive", "are driving", "drove", "have driven"],
+    "correct_index": 1,
+    "explanation": "الزمن المستمر 'are driving' يصف الحدث الذيقع الآن في لحظة التحدث."
+  },
+  {
+    "id": 195,
+    "question": "She didn't __ to the party yesterday.",
+    "choices": ["go", "went", "gone", "going"],
+    "correct_index": 0,
+    "explanation": "بعد الفعل المساعد النفي 'didn't' يوضع الفعل في المصدر المجرد 'go'."
+  },
+  {
+    "id": 196,
+    "question": "How __ sugar do you want in your tea?",
+    "choices": ["many", "much", "few", "any"],
+    "correct_index": 1,
+    "explanation": "التركيب 'How much' يُستخدم للسؤال عن كمية الأسماء غير المعدودة كالسكر."
+  },
+  {
+    "id": 197,
+    "question": "There aren't __ apples left in the basket.",
+    "choices": ["much", "many", "some", "little"],
+    "correct_index": 1,
+    "explanation": "الكلمة 'many' تُستخدم مع الأسماء المعدودة بالجمع في حالة النفي."
+  },
+  {
+    "id": 198,
+    "question": "He enjoys __ books in his free time.",
+    "choices": ["read", "to read", "reading", "reads"],
+    "correct_index": 2,
+    "explanation": "الفعل 'enjoy' يتبعه دائماً الاسم الفعلي بصيغة الـ '-ing'."
+  },
+  {
+    "id": 199,
+    "question": "They __ to London three times this year.",
+    "choices": ["went", "have been", "were going", "go"],
+    "correct_index": 1,
+    "explanation": "زمن المضارع التام 'have been' يُستخدم للتعبير عن التجارب والزيارات خلال فترة لم تنتهِ بعد."
+  },
+  {
+    "id": 200,
+    "question": "That house is very old. It __ in 1920.",
+    "choices": ["built", "was built", "is built", "has built"],
+    "correct_index": 1,
+    "explanation": "صيغة المبني للمجهول في الماضي البسيط 'was built' (بُني في عام 1920)."
+  }
+]
+
+

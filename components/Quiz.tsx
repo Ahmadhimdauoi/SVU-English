@@ -42,6 +42,7 @@ const Quiz: React.FC<QuizProps> = ({ questions, onComplete }) => {
       case 'Intermediate': return { text: 'Intermediate', color: 'bg-indigo-100 text-indigo-700' };
       case 'Upper-Intermediate': return { text: 'Upper-Intermediate', color: 'bg-orange-100 text-orange-700' };
       case 'Advanced': return { text: 'Advanced', color: 'bg-purple-100 text-purple-700' };
+      case 'Placement Test': return { text: 'Placement Test', color: 'bg-amber-100 text-amber-800' };
       default: return { text: label, color: 'bg-slate-100 text-slate-700' };
     }
   };
