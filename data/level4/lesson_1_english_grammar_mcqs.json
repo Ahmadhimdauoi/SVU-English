@@ -1,0 +1,332 @@
+[
+  {
+    "question": "In the sentence 'How long they stay in the US depends on their visa,' what grammatical structure functions as the subject?",
+    "options": [
+      "A single pronoun",
+      "A noun clause",
+      "A prepositional phrase",
+      "A linking verb"
+    ],
+    "correct_index": 1,
+    "explanation": "الفاعل (Subject) في الجملة الإنجليزية قد يكون اسماً أو ضميراً أو عبارة (Phrase) أو جملة اسمية كاملة (Clause). هنا العبارة 'How long they stay in the US' هي جملة اسمية تعمل كفاعل رئيسي للفعل (depends)."
+  },
+  {
+    "question": "Which of the following sentences contains a Linking Verb followed by a Subject Complement rather than a Direct Object?",
+    "options": [
+      "The chef tasted the soup carefully.",
+      "The soup tasted delicious after adding spices.",
+      "She painted the wall blue.",
+      "Doctors consider smoking a danger."
+    ],
+    "correct_index": 1,
+    "explanation": "أفعال الربط (Linking Verbs مثل be, seem, look, appear, sound, taste) لا تأخذ مفعولاً به (Direct Object) يقع عليه الفعل، بل تأخذ تتمة (Complement) تصف الفاعل. في الخيار الصحيح، كلمة 'delicious' تصف الفاعل (The soup) ولا يقع عليها فعل التذوق."
+  },
+  {
+    "question": "What follows a Linking Verb in the basic sentence structure '[SUBJECT] + [LINKING VERB] = ...'?",
+    "options": [
+      "A Direct Object",
+      "A Complement",
+      "A Subordinator",
+      "A FANBOYS conjunction"
+    ],
+    "correct_index": 1,
+    "explanation": "حسب قاعدة هندسة الجملة: الفاعل + فعل الربط يتبعه دائماً 'تتمة' (Complement) تصف الفاعل أو تعرّفه، على عكس الأفعال المتعدية (Transitive Verbs) التي تأخذ مفعولاً به."
+  },
+  {
+    "question": "Identify the functional type of the sentence: 'How beautiful they are!'",
+    "options": [
+      "Statement",
+      "Command",
+      "Exclamation",
+      "Question"
+    ],
+    "correct_index": 2,
+    "explanation": "هذه جملة تعجبية (Exclamation)؛ لأنها تبدأ بأداة التعجب 'How' متبوعة بصفة (beautiful) ثم الفاعل والفعل، وتنتهي بعلامة تعجب (!)."
+  },
+  {
+    "question": "What is the functional type of the sentence: 'Tell me your last name.'?",
+    "options": [
+      "Command",
+      "Statement",
+      "Exclamation",
+      "Compound sentence"
+    ],
+    "correct_index": 0,
+    "explanation": "هذه جملة أمرية (Command / Imperative)؛ لأنها تبدأ مباشرة بفعل بصيغة المصدر (Tell) ويكون الفاعل فيها ضميراً مستتراً تقديره (You)."
+  },
+  {
+    "question": "Classify the sentence: 'If you really want to know, it's Box Rucker.'",
+    "options": [
+      "Question",
+      "Command",
+      "Exclamation",
+      "Statement"
+    ],
+    "correct_index": 3,
+    "explanation": "هذه جملة خبرية/مثبتة (Statement)؛ لأن هدفها الأساسي هو إعطاء معلومة وتنتهي بنقطة (.)، حتى لو بدأت بشرط تمهيدي."
+  },
+  {
+    "question": "Which of the following is an interrogative sentence (Question)?",
+    "options": [
+      "What a great idea that is!",
+      "Are you from Switzerland?",
+      "Please close the door.",
+      "Sonia arrived from Indonesia last week."
+    ],
+    "correct_index": 1,
+    "explanation": "الجملة الاستفهامية (Question) تبدأ عادةً بفعل مساعد (مثل Are) أو أداة استفهام لطلب معلومة، وتنتهي بعلامة استفهام (?)."
+  },
+  {
+    "question": "How is the sentence 'Sonia wanted to come, too, but couldn't.' classified structurally?",
+    "options": [
+      "Compound sentence, because it contains 'but'",
+      "Complex sentence, because it has two clauses",
+      "Simple sentence, because there is no new subject after 'but'",
+      "Compound-complex sentence"
+    ],
+    "correct_index": 2,
+    "explanation": "فخ امتحاني (The Fake Compound): هذه جملة بسيطة (Simple Sentence) وليست مركبة. الشرط الأساسي لتكون الجملة مركبة (Compound) هو وجود فاصلة + أداة ربط (FANBOYS) + فاعل جديد كامل بعد الأداة. هنا لا يوجد فاعل جديد بعد 'but'، بل هو فعل معطوف لنفس الفاعل (Sonia)."
+  },
+  {
+    "question": "Which sentence is a true Compound Sentence?",
+    "options": [
+      "Sonia and Maria arrived from Indonesia last week.",
+      "Sonia arrived last week and began her classes yesterday.",
+      "Sonia began her classes yesterday, and she likes them a lot.",
+      "Although Sonia arrived last week, she hasn't started classes yet."
+    ],
+    "correct_index": 2,
+    "explanation": "الجملة المركبة (Compound Sentence) تتكون من جملتين بسيطتين مستقلتين تربطهما أداة من (FANBOYS: for, and, nor, but, or, yet, so) مسبوقة بفاصلة، مع وجود فاعل جديد في الجملة الثانية (she). الخيار الأول به فاعلان معطوفان، والثاني به فعلان معطوفان، وكلاهما جمل بسيطة."
+  },
+  {
+    "question": "What does the acronym FANBOYS stand for in English sentence structure?",
+    "options": [
+      "Subordinating conjunctions used in complex sentences",
+      "Coordinating conjunctions: for, and, nor, but, or, yet, so",
+      "Linking verbs that require a complement",
+      "Verbs that take 'so' for clause substitution"
+    ],
+    "correct_index": 1,
+    "explanation": "كلمة FANBOYS هي اختصار لأدوات الربط التنسيقية السبعة (Coordinating Conjunctions) التي تُستخدم لربط الجمل المركبة (Compound Sentences): For, And, Nor, But, Or, Yet, So."
+  },
+  {
+    "question": "Choose the correctly punctuated Complex Sentence:",
+    "options": [
+      "Although their first album didn't sell well their second is doing very well.",
+      "Their second album is doing very well, although their first album didn't sell.",
+      "Although their first album didn't sell well, their second is doing very well.",
+      "Their second album is doing very well, because their fans supported them."
+    ],
+    "correct_index": 2,
+    "explanation": "القاعدة الذهبية للجملة المعقدة (Complex Sentence): الفاصلة (,) إلزامية فقط إذا بدأت الجملة بأداة الربط الفرعية (Subordinator مثل Although, because, while, after). أما إذا جاءت الجملة الرئيسية أولاً وأداة الربط في المنتصف، فلا نضع فاصلة."
+  },
+  {
+    "question": "Which punctuation rule applies when the Main Clause comes BEFORE the Subordinator in a Complex Sentence?",
+    "options": [
+      "A comma is mandatory before the subordinator.",
+      "A semicolon must be placed before the subordinator.",
+      "A comma is forbidden before the subordinator.",
+      "Two commas must surround the subordinator."
+    ],
+    "correct_index": 2,
+    "explanation": "في الجملة المعقدة، عندما نبدأ بالجملة الرئيسية (Main Clause) وتأتي بعدها أداة الربط الفرعية (Subordinator)، يُمنع وضع فاصلة قبل أداة الربط: [Main Sentence] + [Subordinator] + [Subj + Verb]."
+  },
+  {
+    "question": "In the sentence 'Doctors consider smoking a danger,' what is the grammatical role of 'a danger'?",
+    "options": [
+      "Indirect Object",
+      "Noun Complement (Object Complement)",
+      "Subject",
+      "Linking Verb"
+    ],
+    "correct_index": 1,
+    "explanation": "بعض الأفعال المتقدمة مثل (consider, make, nominate, elect, call) تتبع القالب: [Verb + Noun (Object) + Noun (Complement)]. هنا (smoking) هو المفعول به، و(a danger) هو اسم يعمل كـ 'تتمة' للمفعول به."
+  },
+  {
+    "question": "Transform into Passive Voice: 'The committee considered the project a failure.'",
+    "options": [
+      "A failure was considered the project by the committee.",
+      "The project was considered a failure.",
+      "The project considered a failure by the committee.",
+      "The committee was considered a failure by the project."
+    ],
+    "correct_index": 1,
+    "explanation": "عند تحويل قالب [Verb + Noun (Object) + Noun (Complement)] إلى المبني للمجهول (Passive)، يصبح المفعول به (the project) هو الفاعل الجديد، ويتبعه الفعل المبني للمجهول (was considered) ثم التتمة الاسمية (a failure) مباشرة."
+  },
+  {
+    "question": "Which sentence correctly uses the advanced verb pattern in the Passive Voice?",
+    "options": [
+      "He will be nominated headmaster.",
+      "Headmaster will be nominated him.",
+      "He will nominate headmaster.",
+      "He will be nominated to be as headmaster."
+    ],
+    "correct_index": 0,
+    "explanation": "الفعل (nominate) يتبع قالب [Verb + Object + Noun Complement] في المبني للمعلوم والمجهول. في المبني للمجهول، يأخذ الفاعل (He) الفعل (will be nominated) وتتبعه التتمة الاسمية (headmaster) مباشرة بدون أدوات ربط إضافية."
+  },
+  {
+    "question": "Apply Noun Deletion (Ellipsis) correctly to avoid repetition: 'I painted one wall and Jim painted the other wall.'",
+    "options": [
+      "I painted one wall and Jim painted the other.",
+      "I painted one and Jim painted the other wall.",
+      "I painted one wall and Jim the other wall.",
+      "I painted one wall and Jim painted one."
+    ],
+    "correct_index": 0,
+    "explanation": "في قاعدة حذف الأسماء (Noun Deletion)، نحذف الاسم المتكرر في الجزء الثاني (wall) عندما يكون المعنى مفهوماً ضمناً من السياق، فتصبح الجملة: '...and Jim painted the other.'"
+  },
+  {
+    "question": "Apply Verb Deletion (Ellipsis) correctly: 'Ben does the shopping, and Paula does the cooking.'",
+    "options": [
+      "Ben does the shopping, and Paula the cooking.",
+      "Ben does the shopping, and Paula does.",
+      "Ben the shopping, and Paula does the cooking.",
+      "Ben does the shopping, and Paula cooking."
+    ],
+    "correct_index": 0,
+    "explanation": "في قاعدة حذف الأفعال (Verb Deletion)، عندما يتطابق الفعل في الجملتين (does) مع اختلاف المفعول به، يمكن حذف الفعل المتكرر في الجملة الثانية لتجنب التكرار: 'Ben does the shopping, and Paula the cooking.'"
+  },
+  {
+    "question": "Can you apply Verb Deletion to 'Sarah cooked the meal, and John washed the dishes' to make it 'Sarah cooked the meal, and John the dishes'?",
+    "options": [
+      "Yes, because both clauses are in the past tense.",
+      "Yes, because it is a compound sentence.",
+      "No, because the two verbs (cooked vs. washed) have different meanings.",
+      "No, because 'dishes' is plural and 'meal' is singular."
+    ],
+    "correct_index": 2,
+    "explanation": "فخ امتحاني (The Blended Trap): لا يمكن حذف الفعل في الجملة الثانية هنا؛ لأن الفعلين مختلفان في المعنى (cooked بمعنى طبخ، و washed بمعنى غسل). الحذف يشترط تطابق الفعل المحذوف مع الفعل المذكور في الجملة الأولى حتى يُفهم المعنى."
+  },
+  {
+    "question": "In the sentence 'There is a large number of Andrew Marshalls, and quite a few are writers,' which phrase was omitted after 'quite a few' via Ellipsis?",
+    "options": [
+      "are writers",
+      "of the Andrew Marshalls",
+      "a large number",
+      "there is"
+    ],
+    "correct_index": 1,
+    "explanation": "تم تطبيق قاعدة الحذف (Ellipsis) بمسح العبارة المكررة (of the Andrew Marshalls) بعد (quite a few) لأنها مفهومة ضمناً من الجزء الأول من الجملة، مما يمنع التكرار المزعج."
+  },
+  {
+    "question": "Choose the correct substitution: 'Would you like a coffee?' — 'Yes, I'd like ______.'",
+    "options": [
+      "some",
+      "one",
+      "it",
+      "so"
+    ],
+    "correct_index": 1,
+    "explanation": "في سياق 'a coffee' (بمعنى فنجان قهوة - اسم مفرد معدود Countable)، نستخدم ضمير التعويض 'one' لتجنب تكرار الاسم."
+  },
+  {
+    "question": "Choose the correct substitution: 'Look at this Spanish wine. I'll buy ______.'",
+    "options": [
+      "one",
+      "ones",
+      "some",
+      "so"
+    ],
+    "correct_index": 2,
+    "explanation": "فخ امتحاني (Uncountable 'One'): كلمة (wine) اسم غير معدود (Uncountable)، ولا يجوز أبداً استخدام 'one' للتعويض عن الأسماء غير المعدودة؛ بل نستخدم 'some'."
+  },
+  {
+    "question": "What is used in Verb Substitution to replace full verb phrases in the simple tenses?",
+    "options": [
+      "so / not",
+      "one / some",
+      "do / does / did",
+      "be / been / being"
+    ],
+    "correct_index": 2,
+    "explanation": "في تعويض الأفعال (Verb Substitution)، نستبدل عبارة الفعل الكاملة بأحد الأفعال المساعدة (do / does / did) بحسب الزمن والفاعل، مثل: 'Do you go to the cinema?' — 'Yes, I do.'"
+  },
+  {
+    "question": "Substitute the bracketed clause correctly: 'Did she pass the complex grammar test? I expect (she passed it).'",
+    "options": [
+      "I expect it.",
+      "I expect so.",
+      "I expect one.",
+      "I expect do."
+    ],
+    "correct_index": 1,
+    "explanation": "فخ امتحاني (The 'It' Illusion): للتعويض عن جملة خبرية إيجابية كاملة بعد أفعال الظن والتوقع مثل (think, believe, expect, hope, suppose, imagine, guess)، نستخدم 'so' حصراً، ولا نستخدم 'it' أبداً."
+  },
+  {
+    "question": "Which of the following verbs is NOT among the target verbs that take 'so' for positive clause substitution?",
+    "options": [
+      "hope",
+      "suppose",
+      "imagine",
+      "know"
+    ],
+    "correct_index": 3,
+    "explanation": "الأفعال التي تأخذ 'so' للتعويض عن الجملة الإيجابية هي أفعال الظن والتمني والتوقع مثل: (hope, suppose, imagine, believe, think, guess, expect). أما الفعل (know) فلا يتبع هذه القاعدة (نقول I know / I know it ولا نقول I know so)."
+  },
+  {
+    "question": "How do we substitute a negative conditional clause like 'If you are not happy, let me know'?",
+    "options": [
+      "If so, let me know.",
+      "If no, let me know.",
+      "If not, let me know.",
+      "If it isn't, let me know."
+    ],
+    "correct_index": 2,
+    "explanation": "للتعويض عن جملة منفية (Negative Replacement) مثل 'If you are not happy'، نستخدم كلمة 'not' بعد أداة الشرط لتصبح باختصار: 'If not'."
+  },
+  {
+    "question": "Complete the sentence: 'We express ______ with ______ bodies as well as with our words.'",
+    "options": [
+      "us / ours",
+      "ourselves / our",
+      "ourself / our",
+      "ourselves / ours"
+    ],
+    "correct_index": 1,
+    "explanation": "بما أن الفاعل هو (We) والفعل يعود على الفاعل نفسه (نعبر عن أنفسنا)، نستخدم الضمير الانعكاسي للجمع 'ourselves'. وقبل الاسم (bodies) نستخدم صفة الملكية 'our'."
+  },
+  {
+    "question": "Which vocabulary word from the lesson means 'impressed / grand and impressive in appearance' (مبهر)?",
+    "options": [
+      "Inadequate",
+      "Imposing",
+      "Mortifying",
+      "Absentminded"
+    ],
+    "correct_index": 1,
+    "explanation": "كلمة 'Imposing' تعني (مبهر / مهيب / مثير للإعجاب)، بينما Inadequate تعني (غير كافٍ)، وMortifying تعني (محرج للغاية)، وAbsentminded تعني (شارد الذهن)."
+  },
+  {
+    "question": "Which pair of words from the Vocabulary Bank are synonyms meaning 'seeking revenge' (انتقامي)?",
+    "options": [
+      "Amicable / Effusive",
+      "Vindictive / Revengeful",
+      "Startled / Anticipated",
+      "Succulent / Imposing"
+    ],
+    "correct_index": 1,
+    "explanation": "كلمتا 'Vindictive' و 'Revengeful' مترادفتان وتعنيان (انتقامي / حقود). أما Amicable فتعني (ودود/لطيف)، وEffusive تعني (حماسي/متدفق المشاعر)."
+  },
+  {
+    "question": "What is the meaning of the adjective 'Mortifying' in the lesson's vocabulary bank?",
+    "options": [
+      "Delicious and juicy",
+      "Extremely embarrassing",
+      "Friendly and pleasant",
+      "Expected in advance"
+    ],
+    "correct_index": 1,
+    "explanation": "كلمة 'Mortifying' تعني (محرج للغاية / مخزٍ)، بينما 'Succulent' تعني (شهي / طري)، و'Amicable' تعني (لطيف / ودي)، و'Anticipated' تعني (متوقع)."
+  },
+  {
+    "question": "If someone is described as 'Absentminded', how are they behaving?",
+    "options": [
+      "Showing excessive enthusiasm",
+      "Forgetful or inattentive (شارد الذهن)",
+      "Suddenly shocked or surprised",
+      "Praising someone insincerely"
+    ],
+    "correct_index": 1,
+    "explanation": "كلمة 'Absentminded' تعني (شارد الذهن / كثير النسيان)، بينما 'Effusive' تعني (حماسي)، و'Startled' تعني (مصعوق / متفاجئ)، و'Flatter' تعني (يتملق / يجامل)."
+  }
+]

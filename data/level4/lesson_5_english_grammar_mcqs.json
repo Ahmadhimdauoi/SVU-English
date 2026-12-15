@@ -1,0 +1,222 @@
+[
+  {
+    "question": "What is the primary grammatical function of the Past Perfect tense (Subject + had + V3) in a past narrative?",
+    "options": [
+      "To describe a habit happening right now in the present",
+      "To indicate the earlier completed event that happened before another event or deadline in the past",
+      "To describe a spontaneous decision made in the future",
+      "To show two actions occurring simultaneously without completion"
+    ],
+    "correct_index": 1,
+    "explanation": "مبدأ الحدث الأقدم: الماضي التام (had + V3) لا يأتي وحيداً عادةً، بل وظيفته الأساسية ترتيب الأحداث في الماضي وتحديد الحدث الأقدم الذي اكتمل تماماً قبل وقوع حدث آخر أو حلول نقطة زمنية محددة في الماضي."
+  },
+  {
+    "question": "Complete the sentence from the lesson: 'By the end of 1932, they ______ their farm.'",
+    "options": [
+      "already lost",
+      "had already lost",
+      "have already lost",
+      "were already losing"
+    ],
+    "correct_index": 1,
+    "explanation": "وجود (by + تاريخ ماضي مثل By the end of 1932) يجبرنا على استخدام الماضي التام (had + V3) لأن الحدث كان قد اكتمل بحلول ذلك التاريخ الماضي: 'had already lost'."
+  },
+  {
+    "question": "Which set of time markers typically triggers the Past Perfect (had + V3) to emphasize completion and result?",
+    "options": [
+      "by the time, by + past date, before, until, already, just",
+      "at this time tomorrow, a year from now",
+      "now, at the moment, right now, these days",
+      "tomorrow, next week, in 2030"
+    ],
+    "correct_index": 0,
+    "explanation": "الكلمات المفتاحية للماضي التام التي تركز على اكتمال الحدث والنتيجة هي: (by the time, by + past date, before, until, already, just)."
+  },
+  {
+    "question": "Complete the sentence: 'Until 1932, the O'Keeffes ______ on a farm.'",
+    "options": [
+      "lived",
+      "had lived",
+      "are living",
+      "will have lived"
+    ],
+    "correct_index": 1,
+    "explanation": "وجود (Until + تاريخ ماضي مثل Until 1932) يُعد إشارة صريحة إلى الحدث الأقدم المكتمل قبل ذلك التاريخ في الماضي، لذا نستخدم الماضي التام: 'had lived'."
+  },
+  {
+    "question": "Complete the sentence: 'The children ______ school when their parents lost the farm.'",
+    "options": [
+      "had just begun",
+      "just begin",
+      "were just begin",
+      "have just begun"
+    ],
+    "correct_index": 0,
+    "explanation": "استخدام (just) مع الحدث الأقدم في الماضي التام يوضح أن بدء المدرسة اكتمل للتو قبل وقوع الحدث الأحدث (lost the farm): 'had just begun'."
+  },
+  {
+    "question": "What is the formula and primary focus of the Past Perfect Continuous tense?",
+    "options": [
+      "Subject + had + been + V-ing; focuses on duration and continuous effort before a past event",
+      "Subject + had + V3; focuses only on counting how many times an action occurred",
+      "Subject + will + have + V3; focuses on future completion",
+      "Subject + was/were + V-ing; focuses on present habits"
+    ],
+    "correct_index": 0,
+    "explanation": "الماضي التام المستمر صيغته [Subject + had + been + V-ing]، ويركز على المدة الزمنية التي استغرقها الحدث الأقدم والجهد المستمر قبل وقوع حدث آخر في الماضي، ومن مؤشراته: for, all, since."
+  },
+  {
+    "question": "Complete the sentence: 'Before they lost their farm, the O'Keeffes ______ a good living.'",
+    "options": [
+      "had been making",
+      "have been making",
+      "are making",
+      "had made continuously once"
+    ],
+    "correct_index": 0,
+    "explanation": "السياق يصف استمرارية جني الرزق وجدواه المستمرة قبل وقوع الحدث الثاني (lost their farm)، لذا يُستخدم الماضي التام المستمر: 'had been making'."
+  },
+  {
+    "question": "According to the lesson's Golden Rule, what must you use if a sentence mentions the exact number of times an action was performed?",
+    "options": [
+      "Past Perfect Continuous only, because counting requires '-ing'",
+      "Past Perfect Simple (had + V3) only, because continuous aspect does not accept counting",
+      "Future Continuous only",
+      "Present Continuous only"
+    ],
+    "correct_index": 1,
+    "explanation": "القاعدة الذهبية: إذا ذكرت الجملة عدد مرات القيام بالفعل (مثل مرتين أو ثلاث مرات)، نستخدم الماضي التام البسيط (had + V3) فقط؛ لأن الاستمرارية لا تقبل العد."
+  },
+  {
+    "question": "Complete the sentence: 'Women ______ to get the vote for years by the time the 19th Amendment was ratified in 1920.'",
+    "options": [
+      "had already been fighting",
+      "already fight",
+      "have already fought",
+      "were already fight"
+    ],
+    "correct_index": 0,
+    "explanation": "وجود الدليل الزمني (for years) الذي يدل على استمرار مدة وجهد سابق لحدث ماضٍ محدد (by the time... was ratified in 1920) يفرض استخدام الماضي التام المستمر: 'had already been fighting'."
+  },
+  {
+    "question": "Complete the sentence: 'Serious economic problems ______ world trade for several years by the time the stock market crashed.'",
+    "options": [
+      "had been disrupting",
+      "have been disrupting",
+      "are disrupting",
+      "had disrupt"
+    ],
+    "correct_index": 0,
+    "explanation": "عبارة 'for several years' تركز على المدة والجهد المستمر قبل الحدث القاطع في الماضي (crashed)، لذا نستخدم الماضي التام المستمر: 'had been disrupting'."
+  },
+  {
+    "question": "When reporting a past thought using a reporting frame like 'She thought that...', what happens to the verb tense?",
+    "options": [
+      "It shifts one step forward into the future.",
+      "It shifts one step back on the timeline into the past.",
+      "It stays in the Present Continuous regardless of context.",
+      "It is deleted completely from the sentence."
+    ],
+    "correct_index": 1,
+    "explanation": "عند نقل فكرة حدثت في الماضي باستخدام عبارة مثل (She thought that...)، فإننا نجبر الحدث على التراجع خطوة واحدة إلى الوراء على خط الزمن (Backshifting)، فمثلاً الحاضر البسيط 'I am in Turkey' يصبح ماضياً بسيطاً 'she was in Turkey'."
+  },
+  {
+    "question": "According to the Backshift Map ('All roads lead to Past Perfect'), which two tenses both shift back to Past Perfect when reported after a past reporting verb?",
+    "options": [
+      "Present Simple and Future Simple",
+      "Present Perfect and Past Simple",
+      "Present Continuous and Future Perfect",
+      "Imperatives and Exclamations"
+    ],
+    "correct_index": 1,
+    "explanation": "الماضي التام هو القاع الزمني؛ لذلك فإن كلاً من الحاضر التام (Present Perfect) والماضي البسيط (Past Simple) يتراجعان خطوة واحدة ليصبحا ماضياً تاماً (Past Perfect) عند النقل، بينما تتحول (will / can) إلى (would / could)."
+  },
+  {
+    "question": "Shift the direct thought into reported thought: 'We have waited for this train long enough.' -> 'They thought that ______ for that train long enough.'",
+    "options": [
+      "we have waited",
+      "they had waited",
+      "they were waiting",
+      "they will have waited"
+    ],
+    "correct_index": 1,
+    "explanation": "نُجري إزاحة زمنية للحاضر التام (have waited) ليصبح ماضياً تاماً (had waited)، مع تغيير الضمير (We) إلى (they) ليتوافق مع المنظور الجديد."
+  },
+  {
+    "question": "Shift the direct thought into reported thought: 'I lost the ticket on Friday.' -> 'He thought that ______ the ticket on Friday.'",
+    "options": [
+      "he lost",
+      "he had lost",
+      "I had lost",
+      "he was losing"
+    ],
+    "correct_index": 1,
+    "explanation": "الماضي البسيط (lost) يتراجع عند النقل بعد (thought that) ليصبح ماضياً تاماً (had lost)، مع تحويل الضمير (I) إلى (he)."
+  },
+  {
+    "question": "Which list correctly pairs time/place expressions with their shifted equivalents when reporting from a past perspective?",
+    "options": [
+      "here -> there; now -> then; today -> that day; yesterday -> the day before; tomorrow -> the day after",
+      "there -> here; then -> now; that day -> today; the day before -> yesterday",
+      "now -> tomorrow; here -> yesterday; today -> next week",
+      "Time and place expressions never change when shifting into the past."
+    ],
+    "correct_index": 0,
+    "explanation": "تتغير ظروف الزمان والمكان والضمائر لتلائم المنظور الجديد في الماضي: here -> there، now -> then، today -> that day، yesterday -> the day before، tomorrow -> the day after."
+  },
+  {
+    "question": "Which sentence shows the CORRECT word order after 'Verb + Wh-word' (e.g., know/care + where/what/who)?",
+    "options": [
+      "She didn't know where was she.",
+      "She didn't know where she was.",
+      "She didn't know where did she be.",
+      "She didn't know where is she."
+    ],
+    "correct_index": 1,
+    "explanation": "الفخ الامتحاني الأكبر: عندما تأتي كلمة استفهام (مثل where, what, who) بعد أفعال مثل (know أو care)، فإنها تصبح أداة ربط في جملة خبرية عادية وليست سؤالاً، لذا يجب أن يكون الترتيب مثبتاً (كلمة استفهام + فاعل + فعل: where she was) وليس سؤالياً (where was she)."
+  },
+  {
+    "question": "Why is 'She didn't know where was she' considered a major exam error?",
+    "options": [
+      "Because it uses a negative verb 'didn't'.",
+      "Because it inverts the auxiliary/verb before the subject (question order) inside a normal statement clause instead of using 'Subject + Verb' order.",
+      "Because 'where' cannot be used with 'she'.",
+      "Because 'know' requires a to-infinitive."
+    ],
+    "correct_index": 1,
+    "explanation": "بعد (Verb + Wh-word)، الترتيب إلزامي: فاعل ثم فعل (Subject + Verb). تقديم الفعل أو الفعل المساعد على الفاعل داخل الجملة العادية يُعد خطأً نحوياً فادحاً."
+  },
+  {
+    "question": "Choose the grammatically correct sentence containing an embedded Wh-clause after a verb:",
+    "options": [
+      "He didn't care what did they say.",
+      "He didn't care what they said.",
+      "He didn't care what were they saying.",
+      "He didn't care what say they."
+    ],
+    "correct_index": 1,
+    "explanation": "بعد الفعل (didn't care) وكلمة الربط (what)، نستخدم ترتيب الجملة العادية (فاعل + فعل: they said) دون قلب استفهامي."
+  },
+  {
+    "question": "Choose the correct verb form: 'By the time the police arrived, the thieves ______.'",
+    "options": [
+      "already escaped",
+      "had already escaped",
+      "have already escaped",
+      "were already escape"
+    ],
+    "correct_index": 1,
+    "explanation": "هروب اللصوص هو الحدث الأقدم الذي اكتمل قبل وصول الشرطة في الماضي (By the time the police arrived)، لذا نستخدم الماضي التام: 'had already escaped'."
+  },
+  {
+    "question": "Which option best completes the sentence: 'They ______ for hours before the storm finally stopped.'",
+    "options": [
+      "had been driving",
+      "have been driving",
+      "are driving",
+      "will have driven"
+    ],
+    "correct_index": 0,
+    "explanation": "وجود (for hours) مع حدث ماضٍ آخر (stopped) يبرز استمرارية القيادة والجهد السابق لتوقف العاصفة، مما يستوجب الماضي التام المستمر: 'had been driving'."
+  }
+]

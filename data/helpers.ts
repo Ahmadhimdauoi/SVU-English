@@ -1,4 +1,4 @@
-import { Question } from '../types';
+import { Question, QuizSettings, TestInfo } from '../types';
 
 export interface JSONQuestion {
   question: string;
@@ -13,7 +13,8 @@ export interface JSONQuestion {
 export function convertJSONQuestions(
   json: any[],
   difficultyLabel: string,
-  startId: number = 1
+  startId: number = 1,
+  topic?: string
 ): Question[] {
   const flatJson: JSONQuestion[] = json.flat(Infinity);
   return flatJson.map((q, idx) => {
@@ -33,7 +34,103 @@ export function convertJSONQuestions(
       question: q.question,
       options: opts,
       answer: answer,
-      explanation: q.explanation
+      explanation: q.explanation,
+      ...(topic ? { topic } : {}),
     };
   });
+}
+
+/**
+ * Combines lesson tests into a single comprehensive question bank with unique IDs
+ * and preserves each question's source lesson title as its topic.
+ */
+export function buildComprehensiveQuestions(lessonTests: TestInfo[]): Question[] {
+  let nextId = 1;
+  return lessonTests.flatMap((test) =>
+    test.questions.map((q) => ({
+      ...q,
+      id: nextId++,
+      topic: q.topic || test.title,
+    }))
+  );
+}
+
+function fisherYatesShuffle<T>(items: T[]): T[] {
+  const copy = [...items];
+  for (let i = copy.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [copy[i], copy[j]] = [copy[j], copy[i]];
+  }
+  return copy;
+}
+
+function hasPositionalOption(options: string[]): boolean {
+  return options.some((opt) =>
+    /\b(all of the above|none of the above|both [a-d] and [a-d])\b/i.test(opt)
+  );
+}
+
+/**
+ * Prepares questions for a quiz session with optional balanced sampling,
+ * question shuffling, and option shuffling.
+ */
+export function prepareQuizQuestions(
+  questions: Question[],
+  settings: Partial<QuizSettings> = {}
+): Question[] {
+  const {
+    shuffleQuestions = false,
+    shuffleOptions = true,
+    questionLimit,
+  } = settings;
+
+  let selected = [...questions];
+
+  // If limiting questions (e.g. quick comprehensive test), sample evenly across topics
+  if (questionLimit && questionLimit > 0 && questionLimit < selected.length) {
+    const groups = new Map<string, Question[]>();
+    for (const q of selected) {
+      const key = q.topic || '__default__';
+      const list = groups.get(key) || [];
+      list.push(q);
+      groups.set(key, list);
+    }
+
+    const buckets = Array.from(groups.values()).map((bucket) =>
+      fisherYatesShuffle(bucket)
+    );
+    const sampled: Question[] = [];
+    let round = 0;
+
+    while (sampled.length < questionLimit) {
+      let addedInRound = false;
+      for (const bucket of buckets) {
+        if (round < bucket.length && sampled.length < questionLimit) {
+          sampled.push(bucket[round]);
+          addedInRound = true;
+        }
+      }
+      if (!addedInRound) break;
+      round++;
+    }
+    selected = sampled;
+  }
+
+  if (shuffleQuestions) {
+    selected = fisherYatesShuffle(selected);
+  }
+
+  if (shuffleOptions) {
+    selected = selected.map((q) => {
+      if (q.options.length <= 1 || hasPositionalOption(q.options)) {
+        return q;
+      }
+      return {
+        ...q,
+        options: fisherYatesShuffle(q.options),
+      };
+    });
+  }
+
+  return selected;
 }

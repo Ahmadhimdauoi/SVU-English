@@ -1,0 +1,112 @@
+[
+  {
+    "question": "In the sentence 'Ramez arrived on Sunday', why is 'arrived' considered an intransitive verb?",
+    "options": [
+      "Because it takes a direct object ('Sunday').",
+      "Because it is complete on its own without a direct object, and 'on Sunday' answers 'When?' rather than acting as a receiver/object.",
+      "Because it is a linking verb followed by a predicate adjective.",
+      "Because it always requires 'to' before a noun."
+    ],
+    "correct_index": 1,
+    "explanation": "الفعل اللازم (Intransitive) مكتمل بذاته ولا ينتقل إلى مفعول به، وعبارة 'on Sunday' تجيب عن (متى؟ When) ولا تُعد مفعولاً به."
+  },
+  {
+    "question": "How do you diagnose whether a verb is Transitive or Intransitive according to Lesson 1 (Level 5)?",
+    "options": [
+      "Transitive verbs answer 'What?' or 'Whom?' (requiring a receiver/object); Intransitive verbs do not take an object and answer 'When?', 'Where?', or 'How?'.",
+      "Transitive verbs always end in '-ing'; Intransitive verbs always use passive voice.",
+      "Intransitive verbs always require two objects; Transitive verbs never take any.",
+      "There is no difference between them in business writing."
+    ],
+    "correct_index": 0,
+    "explanation": "الفعل المتعدي يحتاج إلى متلقٍ (مفعول به) ويجيب عن (ماذا؟ What أو مَن؟ Whom)، بينما الفعل اللازم يكتفي بالفاعل ويجيب غالباً عن (متى؟ When، أين؟ Where، كيف؟ How)."
+  },
+  {
+    "question": "Why is the business verb 'Expand' described as a hybrid ('Both') in Lesson 1 (Level 5)?",
+    "options": [
+      "It can be used both intransitively (e.g., 'We expanded globally') and transitively with an object (e.g., 'We expanded our boundaries').",
+      "It can only be used in the past tense.",
+      "It is a linking verb like 'seem'.",
+      "It never takes an object in any context."
+    ],
+    "correct_index": 0,
+    "explanation": "الفعل 'Expand' مرن/هجين؛ يمكن أن يأتي لازماً دون مفعول به ('We expanded globally') أو متعدياً مع مفعول به ('We expanded our boundaries')."
+  },
+  {
+    "question": "According to the Golden Rule on Linking Verbs & Complements in Lesson 1 (Level 5), what must you avoid in contracts and business messages?",
+    "options": [
+      "Treating an adjective or adverb complement after linking verbs (like 'is, seem, appear') as a direct object.",
+      "Using a subject before a verb in a statement.",
+      "Using business nouns like 'subsidiary'.",
+      "Writing clear information."
+    ],
+    "correct_index": 0,
+    "explanation": "لا يمكن اعتبار الصفة أو الظرف أو التتمة (Complement) بعد أفعال الربط (is, seem, appear) مفعولاً به (Object) في صياغة العقود والرسائل."
+  },
+  {
+    "question": "According to 'The Swap Rule' with double-object verbs, how does 'They gave the kids the candies' change when putting 'the candies' first?",
+    "options": [
+      "They gave the candies TO the kids.",
+      "They gave the candies the kids.",
+      "They to gave the candies the kids.",
+      "The candies gave they the kids."
+    ],
+    "correct_index": 0,
+    "explanation": "عند تبديل ترتيب المفعولين ووضع المفعول المباشر ('the candies') قبل المفعول غير المباشر ('the kids')، يظهر حرف الجر 'to' قبل المستلم: 'They gave the candies to the kids.'"
+  },
+  {
+    "question": "Which sentence illustrates Scenario 2 (Logistics & Deliveries with 'to') from Lesson 1 (Level 5)?",
+    "options": [
+      "The manufacturer shipped the defective merchandize back to the retailer.",
+      "We acquired the subsidiary on Sunday.",
+      "She appears quite lazy.",
+      "We expanded globally."
+    ],
+    "correct_index": 0,
+    "explanation": "في سيناريو إدارة التسليمات واللوجستيات، نستخدم: [فاعل] + [فعل متعدي] + [مفعول مباشر] + [to] + [مفعول غير مباشر] كما في: 'The manufacturer shipped the defective merchandize back to the retailer.'"
+  },
+  {
+    "question": "Which business verbs are listed under 'Transitive Only' (متعدية حصراً) in Lesson 1 (Level 5)?",
+    "options": [
+      "Acquire, Target, Control",
+      "Arrive, Seem, Appear",
+      "Expand, Relocate",
+      "Join, Link up with"
+    ],
+    "correct_index": 0,
+    "explanation": "الأفعال (Acquire يستحوذ على، Target يستهدف، Control يتحكم بـ) متعدية حصراً ولا يصح الاكتفاء بها دون مفعول به."
+  },
+  {
+    "question": "Which set of strategic business nouns appears in the 'Objects' vocabulary network of Lesson 1 (Level 5)?",
+    "options": [
+      "Subsidiaries, Profitability, Joint Ventures, Domestic Market, Infrastructure",
+      "Aisle seat, Jet lag, Overbooking, Terminal",
+      "Tariff, Quota, Dumping, Laissez-faire",
+      "Surcharge, Itinerary, Luggage, Gate"
+    ],
+    "correct_index": 0,
+    "explanation": "المصطلحات (Subsidiaries شركات تابعة، Profitability الربحية، Joint Ventures مشاريع مشتركة، Domestic Market السوق المحلي، Infrastructure بنية تحتية) هي من مصطلحات المفعول به الاستراتيجية في الوحدة الأولى."
+  },
+  {
+    "question": "Which Level 5 business upgrade improves the basic sentence 'We want to sell our generic goods everywhere'?",
+    "options": [
+      "We plan to target the global market with our generic merchandize.",
+      "We arrived on Sunday everywhere.",
+      "We are quite lazy to sell.",
+      "We acquired everywhere."
+    ],
+    "correct_index": 0,
+    "explanation": "الارتقاء بالصياغة يكون بتوظيف فعل متعدٍ دقيق ('target') ومفعول به مباشر ('the global market') ومفردات دقيقة ('merchandize') بدلاً من التعبير العام الركيك."
+  },
+  {
+    "question": "What do the terms 'defective', 'merchandize', and 'retailer' mean in Lesson 1 (Level 5)?",
+    "options": [
+      "معيوب — بضائع — تاجر تجزئة",
+      "شركة تابعة — ربحية — بنية تحتية",
+      "مشروع مشترك — سوق محلي — يستحوذ",
+      "يتوسع — ينتقل — يرتبط"
+    ],
+    "correct_index": 0,
+    "explanation": "حسب التحليل المعجمي في الدرس الأول: 'Defective' تعني (معيوب)، و'Merchandize' تعني (بضائع)، و'Retailer' تعني (تاجر تجزئة)."
+  }
+]

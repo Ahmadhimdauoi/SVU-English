@@ -1,0 +1,233 @@
+[
+  {
+    "question": "According to the Quantifier Algorithm in Lesson 10, how are uncountable nouns treated and which quantifiers pair with them?",
+    "options": [
+      "Always treated as singular, take no direct numbers, and pair with 'much' (large amount) and 'little / a little' (small amount).",
+      "Always treated as plural, take direct numbers, and pair with 'many' and 'few / a few'.",
+      "Always take 'many' in affirmative sentences and 'few' in negative sentences.",
+      "Can never be used with 'some', 'any', or 'a lot of'."
+    ],
+    "correct_index": 0,
+    "explanation": "الأسماء غير المعدودة تعامل دائماً معاملة المفرد ولا تقبل أرقاماً مباشرة، وتُستخدم معها (much) للكمية الكبيرة و(little / a little) للكمية القليلة، بينما تُستخدم (many) و(few / a few) مع الأسماء المعدودة الجمع."
+  },
+  {
+    "question": "Exam Lab 1 (Case 1): 'There are ______ good restaurants in town.'",
+    "options": [
+      "a few",
+      "little",
+      "much",
+      "an little"
+    ],
+    "correct_index": 0,
+    "explanation": "كلمة 'restaurants' اسم جمع معدود، لذلك نستبعد (much و little) المخصصتين لغير المعدود، ونختار 'a few'."
+  },
+  {
+    "question": "Exam Lab 1 (Case 2): 'I have ______ money with me. How about you?'",
+    "options": [
+      "a little",
+      "much",
+      "few",
+      "many"
+    ],
+    "correct_index": 0,
+    "explanation": "كلمة 'money' اسم غير معدود، والسياق يعبّر عن كمية قليلة إيجابية في جملة مثبتة، لذا نختار 'a little' ونستبعد 'few' لأنها للمعدود."
+  },
+  {
+    "question": "Exam Lab 1 (Case 3): 'I don't have ______ money this week.'",
+    "options": [
+      "much",
+      "few",
+      "a little",
+      "many"
+    ],
+    "correct_index": 0,
+    "explanation": "الجملة منفية ('don't') والاسم 'money' غير معدود، فتُعد 'much' الخيار المثالي والأكثر شيوعاً في حالات النفي مع غير المعدود."
+  },
+  {
+    "question": "Which quantifiers act as 'jokers' (مرنة جداً) because they can be used with BOTH countable and uncountable nouns?",
+    "options": [
+      "some, any, a lot of",
+      "many, few",
+      "much, little",
+      "a few, few"
+    ],
+    "correct_index": 0,
+    "explanation": "الكلمات (some, any, a lot of) مرنة جداً وتُستخدم مع كلا النوعين: الأسماء المعدودة والأسماء غير المعدودة."
+  },
+  {
+    "question": "According to the Articles Decision Tree, when do you use 'the'?",
+    "options": [
+      "When the noun is specific and mutually known/identified to both speaker and listener (works for singular, plural, and uncountable nouns).",
+      "Only before singular countable nouns starting with a vowel sound.",
+      "Whenever speaking about general uncountable substances like 'steel'.",
+      "Never before plural nouns."
+    ],
+    "correct_index": 0,
+    "explanation": "نستخدم أداة التعريف 'the' عندما يكون الاسم محدداً ومعروفاً حصراً للمتحدث والمستمع، وهي صالحة للمفرد والجمع وغير المعدود."
+  },
+  {
+    "question": "Exam Lab 2: '______ iron ore is used to make ______ steel.'",
+    "options": [
+      "an / no article",
+      "no article / no article",
+      "no article / the",
+      "a / no article"
+    ],
+    "correct_index": 1,
+    "explanation": "كل من 'iron ore' و'steel' اسم مادة غير معدود يُذكر بصفة عامة مطلقة دون تحديد أو تخصيص، والأسماء غير المعدودة العامة لا تأخذ أداة (No article / no article)."
+  },
+  {
+    "question": "According to the Articles Decision Tree, what determines whether a singular indefinite countable noun takes 'a' or 'an'?",
+    "options": [
+      "The first SOUND of the word that follows (vowel sound -> 'an', consonant sound -> 'a'), not just the spelling letter.",
+      "Whether the sentence is in the past tense.",
+      "Whether the noun is plural.",
+      "Whether the noun refers to a specific known object."
+    ],
+    "correct_index": 0,
+    "explanation": "نختار بين 'a' و'an' للاسم المفرد النكرة المعدود بناءً على الصوت الأول للكلمة التالية: صوت علة (vowel sound) يأخذ 'an' (مثل an hour, an apple)، وصوت ساكن (consonant sound) يأخذ 'a' (مثل a company)."
+  },
+  {
+    "question": "What is the core distinction between 'to + Verb (Infinitive)' and 'Verb + ing (Gerund)' in Lesson 10?",
+    "options": [
+      "Infinitive often expresses purpose, intention, or a future/unfulfilled action (and follows certain adjectives/verbs); Gerund acts like a noun, represents the activity/experience itself, and always follows prepositions.",
+      "Gerund always follows adjectives; Infinitive always follows prepositions.",
+      "Infinitive is used only after 'enjoy' and 'appreciate'; Gerund is used only after 'decide' and 'require'.",
+      "They are interchangeable after every verb in English with zero exceptions."
+    ],
+    "correct_index": 0,
+    "explanation": "المصدر (to + Verb) يعبر غالباً عن هدف أو نية أو فعل لم يتحقق بعد ويأتي بعد صفات معينة أو أفعال مثل (decide, require, guarantee)، بينما صيغة الفاعل/الاسم (Verb + ing) تعامل معاملة الاسم وتعبر عن النشاط بحد ذاته أو تجربة مستمرة وتأتي دائماً بعد حروف الجر وأفعال مثل (enjoy, appreciate, think about)."
+  },
+  {
+    "question": "How does the meaning of 'stop' change between 'stop + V-ing' and 'stop + to-infinitive'?",
+    "options": [
+      "'stop + V-ing' means quitting/stopping a habit permanently (e.g., 'He stopped smoking'); 'stop + to-infinitive' means pausing one activity in order to do another (e.g., 'He stopped to smoke').",
+      "'stop + to-infinitive' means quitting a habit forever; 'stop + V-ing' means pausing to eat.",
+      "Both always mean stopping a habit permanently.",
+      "Neither can be used with verbs."
+    ],
+    "correct_index": 0,
+    "explanation": "الفعل 'stop + ing' يعني التوقف عن عادة أو الإقلاع عنها نهائياً (He stopped smoking)، أما 'stop + to-inf' فيعني التوقف مؤقتاً عما يفعله للقيام بفعل آخر (He stopped to smoke)."
+  },
+  {
+    "question": "How does the meaning of 'remember' change between 'remember + V-ing' and 'remember + to-infinitive'?",
+    "options": [
+      "'remember + V-ing' means recalling a past event that already happened; 'remember + to-infinitive' means remembering to perform a task/duty.",
+      "'remember + to-infinitive' means remembering a past memory; 'remember + V-ing' means setting a reminder for the future.",
+      "Both mean forgetting to do a task.",
+      "'remember' can only take 'to-infinitive'."
+    ],
+    "correct_index": 0,
+    "explanation": "'remember + ing' تعني تذكر أمر حدث وانتهى في الماضي، بينما 'remember + to-inf' تعني تذكر القيام بمهمة أو واجب."
+  },
+  {
+    "question": "How does the meaning of 'mean' change between 'mean + V-ing' and 'mean + to-infinitive'?",
+    "options": [
+      "'mean + V-ing' means 'involve / entail / result in' (e.g., 'A trip meant spending money'); 'mean + to-infinitive' means 'intend / aim to' (e.g., 'I meant to visit Brazil').",
+      "'mean + to-infinitive' means 'involve spending money'; 'mean + V-ing' means 'intend to travel'.",
+      "Both mean 'to translate a word'.",
+      "'mean' cannot take 'V-ing'."
+    ],
+    "correct_index": 0,
+    "explanation": "'mean + ing' تعني يتضمن أو يستلزم أو يؤدي إلى (A trip meant spending money)، بينما 'mean + to-inf' تعني ينوي أو يقصد (I meant to visit Brazil)."
+  },
+  {
+    "question": "Exam Lab 3: 'Learning to appreciate the Beatles' music should be easy, but many people are so used to ______ about its message that it is difficult ______ the music.'",
+    "options": [
+      "thinking / to enjoy",
+      "think / enjoying",
+      "to think / enjoy",
+      "thinking / enjoy"
+    ],
+    "correct_index": 0,
+    "explanation": "العبارة 'used to' هنا متبوعة بحرف الجر 'to' لذا يأتي بعدها اسم أو (V-ing: thinking)، كما أن 'difficult' صفة فيتبعها مصدر مسبوق بـ to حسب قاعدة (adjective + to-infinitive: to enjoy)."
+  },
+  {
+    "question": "Which verb is highlighted in Lesson 10 as a flexible 'Bonus Case' that accepts both Infinitive and Gerund without changing meaning?",
+    "options": [
+      "begin",
+      "stop",
+      "remember",
+      "mean"
+    ],
+    "correct_index": 0,
+    "explanation": "الفعل 'begin' من الأفعال المرنة التي تقبل المصدر (to + verb) وصيغة الفاعل (V-ing) دون أي تغيير في المعنى."
+  },
+  {
+    "question": "What structure follows 'make' and 'let' when used as causative verbs?",
+    "options": [
+      "make / let + object + Base Form (bare infinitive without 'to') [or 'make + object + adjective']",
+      "make / let + object + to + Base Form",
+      "make / let + object + V3",
+      "make / let + to + V-ing"
+    ],
+    "correct_index": 0,
+    "explanation": "يتبع كل من (make و let) المفعول به متبوعاً بالمصدر المجرد بدون 'to' (مثل: I let him borrow my car / I made him wash my car)، كما يمكن أن تأتي صفة بعد 'make + مفعول به' (The bad weather made us late)."
+  },
+  {
+    "question": "What is the 'double face' (الوجه المزدوج) of the causative verb 'have' in Lesson 10?",
+    "options": [
+      "Active: Have + person (agent) + Base Form (e.g., 'I had the mechanic fix my car'); Passive: Have + thing/object + V3 (e.g., 'I had my car fixed').",
+      "Active: Have + thing + V3; Passive: Have + person + to-infinitive.",
+      "It only takes 'to + Base Form' in both cases.",
+      "It cannot be used with objects."
+    ],
+    "correct_index": 0,
+    "explanation": "إذا كان المتلقي للأمر شخصاً عاقلاً في الجملة نستخدم: Have + عاقل + مصدر مجرد (I had the mechanic fix my car)، وإذا ركزنا على الشيء/الجماد الذي تم إنجازه نستخدم: Have + جماد + V3 (I had my car fixed)."
+  },
+  {
+    "question": "How do perception verbs ('see, hear') differ between 'Base Form (without to)' and 'V-ing', and how does 'help' behave?",
+    "options": [
+      "With see/hear, Base Form indicates a complete event from start to finish, while V-ing indicates an ongoing part of the event; 'help' takes either Base Form or 'to + Base Form' with no change in meaning.",
+      "With see/hear, V-ing always means a completed event; 'help' only takes V-ing.",
+      "Perception verbs always require 'to' before the verb.",
+      "'help' never accepts 'to + Base Form'."
+    ],
+    "correct_index": 0,
+    "explanation": "مع أفعال الإدراك (see, hear)، يدل المصدر المجرد على مشاهدة/سماع الحدث كاملاً من بدايته لنهايته ('I saw him cross the street')، بينما يدل (V-ing) على إدراك جزء من الحدث أثناء وقوعه ('I saw him crossing the street'). أما الفعل 'help' فيقبل المصدر المجرد أو (to + مصدر) بنفس المعنى."
+  },
+  {
+    "question": "Which vocabulary words from Lesson 10 belong to the 'Nature & Climate' axis?",
+    "options": [
+      "Climate, Temperature, Continental, Humid, Continent, Moderate, Frosts",
+      "Prosperity, Affluence, Daily chores, Locals, Peasant, Elite",
+      "Blunt, Annoyed, Demanding, Bargaining, Restless",
+      "Brevity, Size, Impact, Extreme"
+    ],
+    "correct_index": 0,
+    "explanation": "الكلمات (Climate, Temperature, Continental, Humid, Continent, Moderate, Frosts) تندرج ضمن محور الطبيعة والمناخ في القاموس المرجعي للدرس العاشر."
+  },
+  {
+    "question": "Match the vocabulary words from Lesson 10 with their Arabic meanings: 'Bargaining', 'Blunt', and 'Affluence'.",
+    "options": [
+      "مساومة / تخفيض الأسعار — فظ — الوفرة",
+      "الازدهار — فلاح — مناخ",
+      "قارة — معتدل — يضجر بسرعة",
+      "مزعج — كثير المطالب — وصمة عيب"
+    ],
+    "correct_index": 0,
+    "explanation": "حسب القاموس المرجعي في الدرس العاشر: 'Bargaining' تعني (مساومة / تخفيض الأسعار)، و'Blunt' تعني (فظ)، و'Affluence' تعني (الوفرة)."
+  },
+  {
+    "question": "What do 'Brevity' and 'Restless' mean in Lesson 10's vocabulary lists?",
+    "options": [
+      "'Brevity': الاختصار; 'Restless': يضجر بسرعة.",
+      "'Brevity': الوفرة; 'Restless': فلاح.",
+      "'Brevity': مناخ; 'Restless': معتدل.",
+      "'Brevity': وصمة عيب; 'Restless': كثير المطالب."
+    ],
+    "correct_index": 0,
+    "explanation": "كلمة 'Brevity' تعني (الاختصار)، وكلمة 'Restless' تعني (يضجر بسرعة)."
+  },
+  {
+    "question": "Which words from Lesson 10 belong to 'Society & Life' (المجتمع والحياة)?",
+    "options": [
+      "Communities, Prosperity, Affluence, Daily chores, Locals, Peasant, Elite, Stigma",
+      "Humid, Continental, Frosts, Temperature",
+      "Blunt, Annoyed, Demanding, Bargaining",
+      "Brevity, Size, Impact"
+    ],
+    "correct_index": 0,
+    "explanation": "ضمن محور المجتمع والحياة في الدرس العاشر ترد كلمات مثل: Communities، Prosperity، Affluence، Daily chores، Locals، Peasant، Elite، Stigma."
+  }
+]

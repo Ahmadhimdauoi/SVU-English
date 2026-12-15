@@ -1,0 +1,332 @@
+[
+  {
+    "question": "Which formula accurately represents an exclamatory sentence starting with 'What'?",
+    "options": [
+      "What + verb + subject + adjective!",
+      "What + (a/an) + adjective + noun + subject + verb!",
+      "What + adverb + verb + subject!",
+      "What + auxiliary + subject + verb!"
+    ],
+    "correct_index": 1,
+    "explanation": "الجملة التعجبية (Exclamation) التي تبدأ بـ What تتبع الصيغة: [What + (a/an) + adjective + noun + subject + verb!]، مثل: 'What a lovely name you have!'، وتنتهي دائماً بعلامة تعجب (!)."
+  },
+  {
+    "question": "Identify the sentence type: 'What a lovely name you have!'",
+    "options": [
+      "Question",
+      "Statement",
+      "Exclamation",
+      "Command"
+    ],
+    "correct_index": 2,
+    "explanation": "هذه جملة تعجبية (Exclamation) لأنها تعبّر عن شعور قوي، وتبدأ بأداة التعجب 'What' متبوعة بصفة واسم ثم فاعل وفعل، وتنتهي بعلامة تعجب (!)."
+  },
+  {
+    "question": "Which of the following is a Command (Imperative sentence)?",
+    "options": [
+      "I will see you tomorrow.",
+      "Are you a student?",
+      "What a lovely name you have!",
+      "Tell me about yourself."
+    ],
+    "correct_index": 3,
+    "explanation": "الجملة الأمرية (Command) تُستخدم لتوجيه أمر مباشر بدون فاعل ظاهري (الفاعل مستتر تقديره You)، وتبدأ بالفعل في صيغة المصدر مثل 'Tell me about yourself.'"
+  },
+  {
+    "question": "What is the main function of a 'Statement' in English grammar?",
+    "options": [
+      "To express sudden strong emotion",
+      "To give information (affirmative or negative) and end with a period",
+      "To ask for specific missing information",
+      "To give a direct order without an explicit subject"
+    ],
+    "correct_index": 1,
+    "explanation": "الجملة الخبرية (Statement) سواء كانت مثبتة أو منفية، وظيفتها إعطاء معلومة وتنتهي بنقطة (.)، مثل: 'I will see you tomorrow.'"
+  },
+  {
+    "question": "Why does a speaker use a Negative Question such as 'Didn't you study?'",
+    "options": [
+      "To give a polite command",
+      "To ask about physical appearance",
+      "To express surprise or when expecting the listener to agree",
+      "To describe a permanent habit"
+    ],
+    "correct_index": 2,
+    "explanation": "نستخدم السؤال المنفي (Negative Question) الذي يبدأ بفعل مساعد منفي مثل (Didn't / Don't) للتعبير عن المفاجأة (Surprise) أو عندما يتوقع المتكلم من المستمع أن يوافقه الرأي."
+  },
+  {
+    "question": "Which formula is correct for forming a standard Yes/No Question?",
+    "options": [
+      "Subject + Auxiliary + Main Verb?",
+      "Auxiliary (Do/Is/Will) + Subject + Main Verb?",
+      "Wh-word + Subject + Main Verb?",
+      "Main Verb + Subject + Auxiliary?"
+    ],
+    "correct_index": 1,
+    "explanation": "القاعدة القياسية لتشكيل سؤال (Yes/No) هي تقديم الفعل المساعد على الفاعل: [Auxiliary (Do/Is/Will) + Subject + Main Verb?]، مثل: 'Are you a student?'"
+  },
+  {
+    "question": "What is the difference between 'What does he look like?' and 'What is he like?'",
+    "options": [
+      "'look like' asks about hobbies; 'like' asks about age.",
+      "'look like' asks about physical appearance; 'like' asks about general character/personality.",
+      "'look like' asks about personality; 'like' asks about physical appearance.",
+      "Both questions have the exact same meaning and usage."
+    ],
+    "correct_index": 1,
+    "explanation": "الفرق الدقيق في أدوات الاستفهام: 'What ... look like?' تسأل عن الوصف الخارجي والمظهر الجسدي (Physical appearance)، بينما 'What ... like?' تسأل عن الوصف العام والشخصية والطباع (General character)."
+  },
+  {
+    "question": "Which Wh-question phrase is used to ask about the quantity of an uncountable noun?",
+    "options": [
+      "How many",
+      "How often",
+      "How much",
+      "Which"
+    ],
+    "correct_index": 2,
+    "explanation": "نستخدم 'How much' للسؤال عن الكمية للأسماء غير المعدودة (Uncountable Quantity)، مثل: 'How much sugar?'. أما 'How often' فتسأل عن التكرار، و'Which' لتحديد خيار."
+  },
+  {
+    "question": "Complete the question asking about possession: '______ bag is this?'",
+    "options": [
+      "Who's",
+      "Whom",
+      "Whose",
+      "Which"
+    ],
+    "correct_index": 2,
+    "explanation": "للسؤال عن الملكية (Possession) نستخدم أداة الاستفهام 'Whose' متبوعة بالاسم المملوك مباشرة: 'Whose bag is this?'. (انتبه: Who's هي اختصار لـ Who is أو Who has)."
+  },
+  {
+    "question": "Which question word is used to ask about frequency (التكرار)?",
+    "options": [
+      "When",
+      "How often",
+      "Why",
+      "Where"
+    ],
+    "correct_index": 1,
+    "explanation": "نستخدم 'How often' للسؤال عن مدى تكرار حدوث الفعل (Frequency)، مثل: 'How often do you go?' وتكون الإجابة عادةً بأحد ظروف التكرار (Always, usually, sometimes...)."
+  },
+  {
+    "question": "Choose the correct Subject Question: '______ teaches that class?' — 'Dr. Johnson teaches that class.'",
+    "options": [
+      "Who does teach",
+      "Who teaches",
+      "Whom teaches",
+      "Who did teach"
+    ],
+    "correct_index": 1,
+    "explanation": "قاعدة السؤال عن الفاعل (Subject Question): عندما نسأل عن الفاعل العاقل بـ (Who) أو غير العاقل بـ (What)، لا نستخدم أفعالاً مساعدة (do / does / did) إطلاقاً، بل يتبع أداة الاستفهام الفعل الرئيسي مصرفاً مباشرة: [Who/What + Main Verb + Rest of sentence?]."
+  },
+  {
+    "question": "Choose the correct Object Question: '______ did you visit yesterday?' — 'I visited my uncle.'",
+    "options": [
+      "Who / Whom",
+      "Whose",
+      "Which",
+      "What"
+    ],
+    "correct_index": 0,
+    "explanation": "قاعدة السؤال عن المفعول به (Object Question): عندما نسأل عن المفعول به العاقل، يجب استخدام الفعل المساعد (do / does / did) قبل الفاعل، ونستخدم 'Who' أو 'Whom' (الرسمية): [Who/Whom + do/does/did + Subject + Verb?]."
+  },
+  {
+    "question": "Which of the following is a grammatically correct Subject Question?",
+    "options": [
+      "What did happen at the crime scene?",
+      "What happened at the crime scene?",
+      "Who did break the window?",
+      "Whom broke the window?"
+    ],
+    "correct_index": 1,
+    "explanation": "في الجملة 'What happened at the crime scene?'، أداة الاستفهام 'What' هي نفسها الفاعل الذي قام بالفعل، لذلك يُمنع استخدام الفعل المساعد (did) ويأتي الفعل الرئيسي (happened) مباشرة بعدها."
+  },
+  {
+    "question": "Which tense is used for temporary situations, actions happening right now, and fixed future arrangements?",
+    "options": [
+      "Present Simple",
+      "Present Continuous",
+      "Past Simple",
+      "Past Perfect"
+    ],
+    "correct_index": 1,
+    "explanation": "يُستخدم زمن الحاضر المستمر (Present Continuous) للتعبير عن: حدث مستمر الآن (happening now)، أو حالة مؤقتة (temporary situations)، أو ترتيبات مستقبلية محددة (future arrangements)، ومن كلماته المفتاحية: now, at the moment, these days, tomorrow night."
+  },
+  {
+    "question": "Why is the sentence 'I am loving this song right now' grammatically incorrect in standard grammar?",
+    "options": [
+      "'Right now' requires the Past Simple tense.",
+      "'Love' is a stative verb that cannot take the '-ing' continuous form.",
+      "The auxiliary 'am' cannot be used with 'I'.",
+      "'Love' must be followed by a preposition."
+    ],
+    "correct_index": 1,
+    "explanation": "قاعدة أفعال الحالة (Stative Verbs): الأفعال اللاحركية التي تصف حالة أو شعوراً أو رأياً (مثل love, think, know, believe, want) لا تقبل صيغة الاستمرارية (-ing)، ونستخدم معها زمن الحاضر البسيط (Present Simple) حصراً حتى لو كان الحدث يقع الآن."
+  },
+  {
+    "question": "Identify the correct sentence using a Stative Verb:",
+    "options": [
+      "She is knowing the answer at the moment.",
+      "They are wanting to leave now.",
+      "I think he is telling the truth.",
+      "We are preferring tea to coffee these days."
+    ],
+    "correct_index": 2,
+    "explanation": "الفعل 'think' (عندما يأتي بمعنى يعتقد/يرى) هو من أفعال الحالة (Stative Verbs) التي لا تأخذ (-ing)، لذا يُستخدم في الحاضر البسيط 'I think' حتى لو كان يعبر عن رأي في اللحظة الحالية."
+  },
+  {
+    "question": "According to the Frequency Scale, arrange these adverbs from highest frequency (100%) to lowest (0%):",
+    "options": [
+      "Always > Often > Sometimes > Rarely > Never",
+      "Always > Sometimes > Often > Never > Rarely",
+      "Usually > Always > Occasionally > Seldom > Never",
+      "Often > Always > Sometimes > Seldom > Never"
+    ],
+    "correct_index": 0,
+    "explanation": "مقياس التكرار (Frequency Dial) يبدأ من الأعلى إلى الأدنى: Always (100%) -> Usually/Normally/Typically (80%) -> Often/Frequently (70%) -> Sometimes (50%) -> Occasionally (30%) -> Seldom/Rarely (10%) -> Almost never / Never (0%)."
+  },
+  {
+    "question": "Choose the sentence with the correct placement of the frequency adverb:",
+    "options": [
+      "She reads never before sleep.",
+      "She never reads before sleep.",
+      "Never she reads before sleep.",
+      "She reads before sleep never."
+    ],
+    "correct_index": 1,
+    "explanation": "القاعدة الأولى لموقع ظرف التكرار (Adverb Placement): يوضع ظرف التكرار قبل الفعل الأساسي (Before the Main Verb): [Subject + ADVERB + Main Verb]، مثل: 'She never reads before sleep.'"
+  },
+  {
+    "question": "Choose the sentence with the correct placement of the frequency adverb with the verb 'to Be':",
+    "options": [
+      "We seldom are late to class.",
+      "We are late seldom to class.",
+      "We are seldom late to class.",
+      "Seldom we are late to class."
+    ],
+    "correct_index": 2,
+    "explanation": "القاعدة الثانية لموقع ظرف التكرار: عندما يكون الفعل الرئيسي في الجملة هو فعل الكون (am / is / are)، يوضع ظرف التكرار بعده مباشرة: [Subject + am/is/are + ADVERB]، مثل: 'We are seldom late to class.'"
+  },
+  {
+    "question": "Which two adverbs of frequency are flexible and can appear at the beginning, middle, or end of a sentence?",
+    "options": [
+      "Always and Never",
+      "Seldom and Rarely",
+      "Occasionally and Sometimes",
+      "Usually and Typically"
+    ],
+    "correct_index": 2,
+    "explanation": "استثناء قاعدة الموقع: الظرفان (Occasionally) و (Sometimes) مرنان ويمكن وضعهما في بداية الجملة أو وسطها أو نهايتها، مثل: 'Occasionally she goes to the theatre.'"
+  },
+  {
+    "question": "Choose the correctly punctuated sentence when sequencing two past events:",
+    "options": [
+      "When she finished school she got a job as an office cleaner.",
+      "She got a job as an office cleaner, when she finished school.",
+      "When she finished school, she got a job as an office cleaner.",
+      "When she finished school; she got a job as an office cleaner."
+    ],
+    "correct_index": 2,
+    "explanation": "عند ربط حدثين باستخدام (When) أو (After): إذا جاءت الجملة التابعة (Subordinate Clause) التي تبدأ بأداة الربط في بداية الجملة، يجب وضع فاصلة (,) بعدها. أما إذا جاءت في المنتصف فلا نضع فاصلة."
+  },
+  {
+    "question": "Transform the sentence by removing the subject after 'After': 'After he heard the news, he went home.'",
+    "options": [
+      "After heard the news, he went home.",
+      "After hear the news, he went home.",
+      "After hearing the news, he went home.",
+      "After he hearing the news, he went home."
+    ],
+    "correct_index": 2,
+    "explanation": "قاعدة التحويل المتقدمة (After + Verb-ing): عند حذف الفاعل من الجملة التابعة بعد (After) لتجنب التكرار، يجب تحويل الفعل إلى صيغة اسم الفاعل (-ing)، فتصبح: 'After hearing the news, he went home.'"
+  },
+  {
+    "question": "Which sentence correctly uses 'followed by' to sequence events?",
+    "options": [
+      "The presentation was followed by a Q&A session.",
+      "The presentation followed by a Q&A session.",
+      "A Q&A session was followed by the presentation first.",
+      "The presentation was following by a Q&A session."
+    ],
+    "correct_index": 0,
+    "explanation": "للتعبير عن حدث متبوع بحدث آخر مباشرة، نستخدم صيغة المبني للمجهول (was/were followed by) + الحدث الثاني، مثل: 'The presentation was followed by a Q&A session.'"
+  },
+  {
+    "question": "Which group of words functions as 'List Adverbs' used to sequence a series of events?",
+    "options": [
+      "Always, usually, seldom, never",
+      "After that, afterwards, subsequently, next",
+      "Who, whom, whose, which",
+      "Because, although, while, since"
+    ],
+    "correct_index": 1,
+    "explanation": "ظروف التسلسل (List / Sequencing Adverbs) مثل: (After that, afterwards, subsequently, next) تُستخدم لترتيب قائمة أو سلسلة من الأحداث المتتالية زمنياً."
+  },
+  {
+    "question": "Identify and correct the grammatical error: 'Do I haves to do all the homework?'",
+    "options": [
+      "Does I have to do all the homework?",
+      "Do I have to do all the homework?",
+      "Do I had to do all the homework?",
+      "Am I have to do all the homework?"
+    ],
+    "correct_index": 1,
+    "explanation": "في الأسئلة التي تبدأ بالفعل المساعد (Do / Does / Did)، يجب أن يأتي الفعل الرئيسي بعد الفاعل في صيغة المصدر المجرد (Base Form) دائماً، لذا الصواب هو 'have' وليس 'haves'."
+  },
+  {
+    "question": "Identify the punctuation error in: 'People move to Florida for: the warmer weather, the beaches, and the lifestyle.'",
+    "options": [
+      "A colon (:) cannot be placed directly after a preposition ('for'); remove the colon.",
+      "'Florida' should not be capitalized.",
+      "A semicolon (;) must replace 'for'.",
+      "'People' requires a singular verb 'moves'."
+    ],
+    "correct_index": 0,
+    "explanation": "لا يجوز وضع نقطتين رأسيتين (:) بعد حرف الجر (for) أو الفعل مباشرة؛ بل يجب أن تسبق النقطتين جملة مكتملة المعنى (مثل: 'People move to Florida for three reasons: ...') أو نحذف النقطتين تماماً."
+  },
+  {
+    "question": "Correct the syntax error in: 'I turned on the TV after had finished dinner.'",
+    "options": [
+      "I turned on the TV after finished dinner.",
+      "I turned on the TV after I had finished dinner. (OR: after having finished dinner.)",
+      "I turned on the TV after I finishing dinner.",
+      "I turn on the TV after had finished dinner."
+    ],
+    "correct_index": 1,
+    "explanation": "بعد أداة الربط (after)، يجب إما ذكر الفاعل صريحاً متبوعاً بالفعل ('after I had finished')، أو حذف الفاعل وتحويل الفعل إلى صيغة (-ing) ('after having finished' أو 'after finishing')."
+  },
+  {
+    "question": "What does the sequencing adverb 'Subsequently' mean?",
+    "options": [
+      "Never / at no time",
+      "Later / as a result (لاحقاً / ونتيجة لذلك)",
+      "Before everything else",
+      "Rarely / seldom"
+    ],
+    "correct_index": 1,
+    "explanation": "كلمة 'Subsequently' هي ظرف تسلسل زمني (Sequencing adverb) وتعني (لاحقاً / بعد ذلك / ونتيجة لذلك)."
+  },
+  {
+    "question": "In grammar terminology, what is a 'Subordinate Clause'?",
+    "options": [
+      "A standalone simple sentence with one verb",
+      "A dependent clause that begins with a conjunction like 'when' or 'after'",
+      "An auxiliary verb used in negative questions",
+      "An adverb of frequency placed before the main verb"
+    ],
+    "correct_index": 1,
+    "explanation": "الجملة التابعة (Subordinate Clause) هي الجملة التي تبدأ بأداة ربط (Conjunction مثل when أو after) ولا يكتمل معناها بمفردها بل تعتمد على الجملة الرئيسية."
+  },
+  {
+    "question": "Which thematic verb from the Detective's Glossary means 'to watch carefully' (يراقب / يلاحظ)?",
+    "options": [
+      "Sequence",
+      "Observe",
+      "Nominate",
+      "Flatter"
+    ],
+    "correct_index": 1,
+    "explanation": "الفعل 'Observe' (ومرادفه Watch) يعني (يراقب / يلاحظ بدقة)، بينما 'Sequence' تعني (يرتب تسلسلياً)."
+  }
+]

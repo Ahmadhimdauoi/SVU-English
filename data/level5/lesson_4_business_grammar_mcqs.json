@@ -1,0 +1,112 @@
+[
+  {
+    "question": "In Lesson 4 (Level 5), how are 'Will' and 'Going to' contrasted in business contexts?",
+    "options": [
+      "'Will' is used for promises, quick/spontaneous decisions, requests, and opinion-based predictions; 'Going to' (am/is/are + going to + verb) is used for pre-planned strategic plans and intentions.",
+      "'Going to' is used only for spontaneous decisions; 'Will' is only for pre-planned contracts.",
+      "Neither can be used to talk about the future.",
+      "'Will' is always followed by 'V-ing' in business."
+    ],
+    "correct_index": 0,
+    "explanation": "نستخدم 'Will' للوعود والقرارات السريعة والطلبات والتنبؤات المبنية على الرأي، بينما نستخدم 'Going to' للخطط المدروسة مسبقاً والنوايا المحددة للمستقبل."
+  },
+  {
+    "question": "What are the rules and examples for Future Perfect versus Future Perfect Continuous in Lesson 4 (Level 5)?",
+    "options": [
+      "Future Perfect (Will + have + V3) shows completion before a future point (e.g., 'By next week, I will have started the Photoshop course'); Future Perfect Continuous (Will + have + been + V-ing) emphasizes duration up to a future point (e.g., 'She will have been studying for two days by her exam').",
+      "Both use 'Will + be + V3' and mean the same thing.",
+      "Future Perfect is for past habits; Future Perfect Continuous is for present facts.",
+      "Neither can be used with deadlines like 'By next week'."
+    ],
+    "correct_index": 0,
+    "explanation": "المستقبل التام (Will + have + V3) يوضح اكتمال عمل قبل نقطة مستقبلية، بينما المستقبل التام المستمر (Will + have + been + V-ing) يركز على استمرارية الفعل حتى نقطة مستقبلية."
+  },
+  {
+    "question": "According to Lesson 4, which tense is used for fixed schedules and timetables ('The Corporate Schedule') when talking about the future?",
+    "options": [
+      "Simple Present (e.g., 'We leave Dubai in a month.')",
+      "Past Continuous",
+      "Future Perfect Continuous only",
+      "Present Perfect Continuous"
+    ],
+    "correct_index": 0,
+    "explanation": "نستخدم الحاضر البسيط (Simple Present) للتعبير عن المستقبل عند الحديث عن جداول زمنية ثابتة ومواعيد محددة (Timetables)."
+  },
+  {
+    "question": "In contract engineering (Lesson 4), what are the Active and Passive forms of Infinitives and Gerunds?",
+    "options": [
+      "Infinitive: Active = (not) to + verb | Passive = (not) to be + V3; Gerund: Active = (not) verb + ing | Passive = (not) being + V3",
+      "Infinitive Passive = (not) being + V3; Gerund Passive = (not) to be + V3",
+      "Both Passive forms use 'will have + V1'.",
+      "Passive is never used in contracts."
+    ],
+    "correct_index": 0,
+    "explanation": "المصدر في المبني للمعلوم صيغته (not) to + verb وفي المبني للمجهول (not) to be + V3 (مثل: 'is scheduled to be launched' / 'expect not to be delayed')، وصيغة Gerund في المعلوم (not) verb + ing وفي المجهول (not) being + V3 (مثل: 'about being replaced by machines')."
+  },
+  {
+    "question": "How do 'MEAN' and 'PROPOSE' change meaning between Infinitive and Gerund in Lesson 4?",
+    "options": [
+      "'Mean + Infinitive' = plan/intend; 'Mean + Gerund' = involve/entail; 'Propose + Infinitive' = intend; 'Propose + Gerund' = suggest.",
+      "'Mean + Gerund' = intend; 'Propose + Infinitive' = suggest.",
+      "Both always mean 'to plan' regardless of verb form.",
+      "Neither can take a Gerund."
+    ],
+    "correct_index": 0,
+    "explanation": "الفعل 'Mean' مع المصدر يعني يخطط/ينوي (Did you mean to spend so much?) ومع Gerund يعني يتضمن/يستلزم (It means not having enough money). والفعل 'Propose' مع المصدر يعني ينوي (I propose to nominate John) ومع Gerund يعني يقترح (I propose asking him first)."
+  },
+  {
+    "question": "Which conditional expressions are used in Lesson 4 for negotiating contract terms and future commitments?",
+    "options": [
+      "As long as, If, Provided that / Assuming",
+      "Because of, Due to, On account of",
+      "Whether, Whenever, Whichever",
+      "Neither... nor, Either... or"
+    ],
+    "correct_index": 0,
+    "explanation": "لصياغة شروط الالتزام المستقبلي في المفاوضات التجارية نستخدم أدوات مثل: As long as (طالما أن)، If (إذا)، Provided that / Assuming (بشرط / بافتراض)."
+  },
+  {
+    "question": "Match the shipping contract abbreviations in Lesson 4: 'FOB', 'CIF', and 'CF'.",
+    "options": [
+      "FOB: Free On Board (تسليم على ظهر السفينة) | CIF: Cost, Insurance and Freight (الكلفة والتأمين والشحن) | CF: Cost of Freight (تكلفة الشحن فقط)",
+      "FOB: Free of Business | CIF: Cost in Factory | CF: Cash Flow",
+      "All three mean free shipping to the buyer's warehouse.",
+      "FOB means insurance only; CIF means customs tax only."
+    ],
+    "correct_index": 0,
+    "explanation": "حسب مصطلحات العقود والشحن في الدرس الرابع: FOB تعني (Free On Board - مجاني على ظهر السفينة)، CIF تعني (Cost, Insurance and Freight - الكلفة والتأمين والشحن)، وCF تعني (Cost of Freight - تكلفة الشحن)."
+  },
+  {
+    "question": "Which terms belong to Unit 4 Operations & Production vocabulary ('Manager's Checklist') in Lesson 4?",
+    "options": [
+      "Batch, Output, Differentiate, Expand, Range, Focus, Queue up",
+      "High-flyer, Steady performance, Esteem, Extrovert, Impulsiveness",
+      "Recruitment, Cover letter, Reference, Unfair dismissal, Fire/Sack/Dismiss",
+      "FOB, CIF, CF, Retail outlets, Marketing mix"
+    ],
+    "correct_index": 0,
+    "explanation": "مصطلحات العمليات والإنتاج في الدرس الرابع تشمل: Batch (مجموعة/دفعة إنتاج)، Output (حصيلة العمل/الإنتاج)، Differentiate (يميز/يفرق بين)، Expand (يوسع)، Range (مدى/يتراوح)، Focus (يركز)، Queue up (يقف في طابور)."
+  },
+  {
+    "question": "What do 'High-flyer', 'Esteem', and 'Impulsiveness' refer to in Lesson 4's employment personas/traits?",
+    "options": [
+      "شخص ناجح وطموح جداً — تقدير شخصي واحترام — التهور والتسرع في اتخاذ القرار بدون تفكير",
+      "دفعة إنتاج — طابور انتظار — تكلفة شحن",
+      "عقد شحن — ميناء حر — حصة استيراد",
+      "مقابلة عمل — راتب تقاعدي — إجازة سنوية"
+    ],
+    "correct_index": 0,
+    "explanation": "في مفردات التوظيف وبيئة العمل: 'High-flyer' تعني شخصاً ناجحاً وطموحاً جداً، و'Esteem' تعني التقدير والاحترام، و'Impulsiveness' تعني التهور والتسرع في اتخاذ القرار."
+  },
+  {
+    "question": "Which terms belong to the employee lifecycle from hiring to termination in Lesson 4?",
+    "options": [
+      "Recruitment, Cover letter, Reference, Company policy, Fire / Sack / Dismiss, Unfair dismissal",
+      "Batch, Output, Range, Differentiate",
+      "CIF, FOB, CF, Tariff",
+      "Soon, Tonight, Tomorrow, Before long"
+    ],
+    "correct_index": 0,
+    "explanation": "ضمن دورة حياة الموظف في الدرس الرابع: Recruitment (التوظيف)، Cover letter (رسالة تغطية/إحالة)، Reference (مرجع/مزكٍّ)، Company policy (سياسة الشركة)، Fire / Sack / Dismiss (يطرد/يسرح من العمل)، Unfair dismissal (تسريح تعسفي)."
+  }
+]

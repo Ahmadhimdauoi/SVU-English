@@ -1,0 +1,277 @@
+[
+  {
+    "question": "Which tense is used to describe a long, ongoing background action in the past that gets interrupted by a shorter event?",
+    "options": [
+      "Past Simple (Subject + V2)",
+      "Past Continuous (Subject + was/were + V-ing)",
+      "Present Perfect (Subject + have/has + V3)",
+      "Present Continuous (Subject + am/is/are + V-ing)"
+    ],
+    "correct_index": 1,
+    "explanation": "يُستخدم زمن الماضي المستمر (Past Continuous) لوصف المشهد الخلفي أو الحدث الطويل الذي كان مستمراً في فترة محددة في الماضي (Subject + was/were + V-ing)، بينما يأتي الماضي البسيط (V2) ليقطعه."
+  },
+  {
+    "question": "Complete the sentence showing a past intersection: 'I ______ dinner when she called me.'",
+    "options": [
+      "cooked",
+      "was cooking",
+      "am cooking",
+      "have cooked"
+    ],
+    "correct_index": 1,
+    "explanation": "نقطة التقاطع الزمني (Intersection Point): الحدث الأطول الذي كان مستمراً هو الطبخ (was cooking - ماضي مستمر)، وجاء الحدث القصير القاطع (called - ماضي بسيط) ليقطعه."
+  },
+  {
+    "question": "Which sentence correctly demonstrates two parallel continuous actions happening at the same time in the past?",
+    "options": [
+      "While I was studying, my brother was watching TV.",
+      "While I studied, my brother watched TV.",
+      "When I was studying, my brother watched TV.",
+      "While I was studying, my brother watches TV."
+    ],
+    "correct_index": 0,
+    "explanation": "تأتي أداة الربط (While) متبوعة بالماضي المستمر (was/were + V-ing)، ويمكن أن يكون الطرف الثاني ماضياً بسيطاً (إذا قطعه) أو ماضياً مستمراً آخر (إذا كان الحدثان مستمرين بالتوازي في نفس الوقت دون أن يقطع أحدهما الآخر)."
+  },
+  {
+    "question": "Choose the correct connector: '______ John was talking to the man at the door, his mother phoned.'",
+    "options": [
+      "While",
+      "During",
+      "Followed by",
+      "Having"
+    ],
+    "correct_index": 0,
+    "explanation": "ملاحظة امتحان صارمة: كلمة 'While' تأتي دائماً ملتصقة بالفعل المستمر (was/were + V-ing) لوصف الحدث الطويل الذي قطعه الحدث القصير (phoned)."
+  },
+  {
+    "question": "Which grammatical rule regarding 'While' is strictly true in English exam syntax?",
+    "options": [
+      "'While' must always be followed by Past Simple (V2).",
+      "'While' is strictly attached to Past Continuous (was/were + V-ing) and never followed directly by a Past Simple clause.",
+      "'While' can only be used at the end of a sentence.",
+      "'While' is used for sequential actions where one causes the next."
+    ],
+    "correct_index": 1,
+    "explanation": "حسب القالب الهندسي لأدوات الربط: ترتبط 'While' حصراً بالزمن المستمر (was/were + V-ing)، ولا يصح أبداً أن تُتبع بفعل ماضي بسيط (V2)."
+  },
+  {
+    "question": "Identify the correct tense for sequential cause-and-effect actions in the past: 'When the doorbell rang, John ______ it.'",
+    "options": [
+      "was answering",
+      "answered",
+      "has answered",
+      "had been answering"
+    ],
+    "correct_index": 1,
+    "explanation": "فخ امتحاني (Trap 1 - تعاقب الأحداث Sequence): إذا كان الحدث الثاني نتيجة مباشرة للأول وانتهيا تباعاً دون تقاطع مستمر (رن الجرس ففتحه جون)، نستخدم الماضي البسيط (V2) للطرفين: 'When the doorbell rang, John answered it.'"
+  },
+  {
+    "question": "Which tense is typically triggered by the keyword 'once' (meaning a single completed past event) versus 'twice / three times'?",
+    "options": [
+      "'once' -> Present Continuous; 'twice' -> Past Continuous",
+      "'once' -> Past Simple; 'twice / three times' -> Present Perfect",
+      "'once' -> Present Perfect; 'twice / three times' -> Past Simple",
+      "Both always require Past Continuous"
+    ],
+    "correct_index": 1,
+    "explanation": "فخ امتحاني (Trap 2 - الكلمات المفتاحية الزمنية): كلمة 'once' (بمعنى ذات مرة/مرة واحدة في الماضي) تدل غالباً على حدث وقع وانتهى في الماضي البسيط (Past Simple)، بينما كلمات مثل 'twice / three times' تدل غالباً على تكرار التجربة حتى الآن في الحاضر التام (Present Perfect)."
+  },
+  {
+    "question": "Choose the correct sentence: 'What ______ two hours ago?'",
+    "options": [
+      "did you doing",
+      "were you doing",
+      "are you doing",
+      "have you done"
+    ],
+    "correct_index": 1,
+    "explanation": "عبارة 'two hours ago' مع صيغة الاستفهام عن النشاط المستمر في تلك اللحظة المحددة من الماضي تتطلب الماضي المستمر: 'What were you doing two hours ago?'"
+  },
+  {
+    "question": "What is the exact structural formula for 'Verbs of Influence' (أفعال التأثير والتمكين)?",
+    "options": [
+      "Verb + for + Object + Base Verb",
+      "Verb + Object (Noun/Pronoun) + To-Infinitive",
+      "Verb + To-Infinitive + Object",
+      "Verb + Object + Verb-ing"
+    ],
+    "correct_index": 1,
+    "explanation": "القالب البنيوي لأفعال التأثير (The Influence Blueprint) هو: [Verb + Object (Noun/Pronoun) + To-Infinitive]، حيث يُحشر المفعول به بين الفعل والمصدر المسبوق بـ to بدون وضع أداة (for) قبله."
+  },
+  {
+    "question": "Complete the sentence: 'The dolphins enabled him ______ again.'",
+    "options": [
+      "speak",
+      "speaking",
+      "to speak",
+      "for speaking"
+    ],
+    "correct_index": 2,
+    "explanation": "الفعل 'enable' (يمكّن) هو من أفعال التأثير التي تتبع القالب: [Verb + Object (him) + To-Infinitive (to speak)]."
+  },
+  {
+    "question": "Choose the correct form: 'She persuaded him ______ a regular exercise program.'",
+    "options": [
+      "start",
+      "to start",
+      "starting",
+      "started"
+    ],
+    "correct_index": 1,
+    "explanation": "الفعل 'persuade' (يقنع) من أفعال التأثير التي تُجبر المفعول به على القيام بفعل جديد، لذا يتطلب القالب: مفعول به (him) + المصدر المسبوق بـ to (to start)."
+  },
+  {
+    "question": "Which sentence contains a grammatical error in the 'Verbs of Influence' pattern?",
+    "options": [
+      "Her teacher motivated her to apply for the scholarship.",
+      "My parents encouraged me to study medicine.",
+      "The new software enables for users to edit videos easily.",
+      "He asked his friend to help him move."
+    ],
+    "correct_index": 2,
+    "explanation": "قاعدة صارمة في أفعال التأثير: المفعول به يجب أن يُحشر مباشرة بين الفعل والمصدر، ويُمنع وضع حرف الجر (for) قبل المفعول به. الصواب هو: '...enables users to edit...' بدون 'for'."
+  },
+  {
+    "question": "Which group of verbs belongs to 'Verbs of Influence' taking [Object + To-Infinitive]?",
+    "options": [
+      "enable, motivate, inspire, persuade, encourage",
+      "enjoy, avoid, finish, mind, suggest",
+      "hope, suppose, believe, guess, expect",
+      "seem, appear, sound, look, become"
+    ],
+    "correct_index": 0,
+    "explanation": "أفعال التأثير والتشجيع والتمكين (Verbs of Influence) تشمل: (enable, motivate, inspire, help, ask, encourage, persuade, tell)، وجميعها تتبع قالب [Verb + Object + To-Infinitive]."
+  },
+  {
+    "question": "How can we concisely rewrite the complex clause 'Because they had tried various therapists, they decided to look for alternative methods' using a Non-finite Clause?",
+    "options": [
+      "Tried various therapists, they decided to look for alternative methods.",
+      "Having tried various therapists, they decided to look for alternative methods.",
+      "Have tried various therapists, they decided to look for alternative methods.",
+      "To have trying various therapists, they decided to look for alternative methods."
+    ],
+    "correct_index": 1,
+    "explanation": "هندسة الاختصار (Non-finite Clauses): لاختصار جملة السبب والنتيجة في الماضي التام وإظهار أن الحدث الثاني نتيجة مباشرة للأول، نستخدم الصيغة الرشيقة: [Having + V3], [Main Clause] -> 'Having tried various therapists...'."
+  },
+  {
+    "question": "What does the structure '[Having + V3], [Main Clause]' indicate?",
+    "options": [
+      "Two actions happening at the exact same second in the future",
+      "That the first action was completed before the second action, and the second is a direct result of the first",
+      "A habit that used to happen in the past",
+      "A negative command directed at the listener"
+    ],
+    "correct_index": 1,
+    "explanation": "تُستخدم عبارة النتيجة غير المحدودة [Having + V3] لاختصار الجمل المعقدة وإظهار أن الحدث الأول اكتمل تماماً وأن الحدث الثاني في الجملة الرئيسية هو نتيجة مباشرة له."
+  },
+  {
+    "question": "Choose the correct negative form of a Non-finite Clause: '______ had enough oxygen at birth, Nikki had learning difficulties.'",
+    "options": [
+      "Having not",
+      "Not having",
+      "Did not have",
+      "Not had"
+    ],
+    "correct_index": 1,
+    "explanation": "تركيب النفي في عبارات النتيجة (Negative Transformation): أداة النفي 'Not' لا توضع في المنتصف ولا مع فعل مساعد، بل موقعها الهندسي الثابت هو البداية المطلقة قبل 'having' مباشرة: [Not + having + V3], [Result]."
+  },
+  {
+    "question": "Why is 'Having not studied for the exam, he failed' considered grammatically incorrect in standard formal syntax?",
+    "options": [
+      "'Not' must be placed at the very beginning before 'having' ('Not having studied...').",
+      "'Failed' should be in the Present Continuous tense.",
+      "You must use 'didn't' instead of 'not'.",
+      "A comma cannot be used after the introductory clause."
+    ],
+    "correct_index": 0,
+    "explanation": "حسب القاعدة الهندسية للنفي: أداة النفي (Not) يجب أن تتصدر المشهد قبل (having) مباشرة دون أفعال مساعدة إضافية، لتدل على أن انعدام السبب هو ما أدى للنتيجة: 'Not having studied...'."
+  },
+  {
+    "question": "Transform into a negative Non-finite Clause: 'Because she hadn't received the invitation, she didn't attend the party.'",
+    "options": [
+      "Not having received the invitation, she didn't attend the party.",
+      "Having not received the invitation, she didn't attend the party.",
+      "Not received the invitation, she didn't attend the party.",
+      "Didn't having received the invitation, she didn't attend the party."
+    ],
+    "correct_index": 0,
+    "explanation": "عند تحويل جملة السبب المنفية (Because she hadn't received...) إلى عبارة نتيجة مختصرة، نحذف أداة الربط والفاعل ونضع 'Not' في البداية المطلقة متبوعة بـ 'having + V3': 'Not having received the invitation...'."
+  },
+  {
+    "question": "Identify the sentence that correctly combines Past Continuous and Past Simple:",
+    "options": [
+      "While she cooked, the phone was ringing.",
+      "She was walking home when it suddenly started to rain.",
+      "When she was walking home, it was starting to rain.",
+      "While it started to rain, she walked home."
+    ],
+    "correct_index": 1,
+    "explanation": "المشي إلى المنزل (was walking) هو الحدث الطويل المستمر، وبدء المطر فجأة (started) هو الحدث القصير القاطع في الماضي البسيط، وربط بينهما 'when' بشكل صحيح."
+  },
+  {
+    "question": "Choose the correct option to complete the sentence: 'The coach inspired the team ______ harder after losing the first match.'",
+    "options": [
+      "train",
+      "training",
+      "to train",
+      "for train"
+    ],
+    "correct_index": 2,
+    "explanation": "الفعل 'inspire' (يُلهم) ينتمي إلى مجموعة أفعال التأثير (Verbs of Influence)، لذا يتبع القالب الإلزامي: [Verb + Object (the team) + To-Infinitive (to train)]."
+  },
+  {
+    "question": "Which option best completes the sentence: '______ finished his degree, he immediately started looking for a job.'",
+    "options": [
+      "Having",
+      "Had",
+      "Has",
+      "Have"
+    ],
+    "correct_index": 0,
+    "explanation": "تبدأ الجملة بعبارة النتيجة المختصرة [Having + V3 (finished)] لإظهار أن إتمام الشهادة الجامعية أدى مباشرة إلى البدء بالبحث عن عمل."
+  },
+  {
+    "question": "Choose the correct connector and verb form: '______ they were sleeping, a thief broke into the house.'",
+    "options": [
+      "While",
+      "Having",
+      "To",
+      "Once"
+    ],
+    "correct_index": 0,
+    "explanation": "وجود الزمن الماضي المستمر (were sleeping) كخلفية للحدث الذي قطعه فعل ماضٍ بسيط (broke) يستوجب استخدام 'While' في بداية الجملة."
+  },
+  {
+    "question": "Which sentence illustrates a 'cause-and-effect sequence' using Past Simple in both clauses?",
+    "options": [
+      "When the teacher entered the room, the students stood up.",
+      "When the teacher entered the room, the students were writing an essay.",
+      "While the teacher was entering the room, the students were standing up.",
+      "Having entered the room, the students stood up."
+    ],
+    "correct_index": 0,
+    "explanation": "في الجملة 'When the teacher entered the room, the students stood up'، دخول المعلم (entered) أدى مباشرة كاستجابة متتابعة لوقوف الطلاب (stood up)، لذا نستخدم الماضي البسيط (V2) في الطرفين لأنه تعاقب أحداث وليس تقاطعاً مع حدث مستمر."
+  },
+  {
+    "question": "Select the grammatically flawless sentence:",
+    "options": [
+      "Not having slept well, he felt exhausted during the meeting.",
+      "Having not slept well, he felt exhausted during the meeting.",
+      "Not sleep well, he felt exhausted during the meeting.",
+      "Did not having slept well, he felt exhausted during the meeting."
+    ],
+    "correct_index": 0,
+    "explanation": "تتبع الجملة الصيغة الهندسية الصحيحة لنفي عبارات النتيجة غير المحدودة: [Not + having + V3 (slept)], [Main Clause (he felt exhausted...)]."
+  },
+  {
+    "question": "Complete the sentence: 'Good leaders always encourage their employees ______ creative solutions.'",
+    "options": [
+      "finding",
+      "to find",
+      "find",
+      "found"
+    ],
+    "correct_index": 1,
+    "explanation": "الفعل 'encourage' (يشجع) هو أحد أفعال التأثير، ويأخذ مفعولاً به (their employees) متبوعاً بالمصدر المسبوق بـ to (to find)."
+  }
+]

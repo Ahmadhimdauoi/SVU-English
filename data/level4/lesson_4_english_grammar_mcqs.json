@@ -1,0 +1,277 @@
+[
+  {
+    "question": "Which word from the Strategic Vocabulary Portfolio means 'not right; unjust' (غير عادل)?",
+    "options": [
+      "Warn",
+      "Unfair",
+      "Souvenirs",
+      "Village"
+    ],
+    "correct_index": 1,
+    "explanation": "كلمة 'Unfair' تعني (غير عادل / ظالم - Not right, unjust)، بينما 'Warn' تعني (يُحذر)، و'Souvenirs' تعني (هدايا تذكارية)، و'Village' تعني (قرية)."
+  },
+  {
+    "question": "What is the correct English adjective order shown in the lesson's vocabulary example?",
+    "options": [
+      "A cardboard white small box",
+      "A white small cardboard box",
+      "A small white cardboard box",
+      "A small cardboard white box"
+    ],
+    "correct_index": 2,
+    "explanation": "ترتيب الصفات الصحيح قبل الاسم هو: الحجم (small) ثم اللون (white) ثم المادة المصنوع منها (cardboard) ثم الاسم (box) -> 'A small white cardboard box'."
+  },
+  {
+    "question": "What are 'Souvenirs' according to the lesson's vocabulary portfolio?",
+    "options": [
+      "Small groups of houses with public buildings",
+      "Boxes made of thick paper",
+      "Items bought to remember a place you visited",
+      "Warnings given before a dangerous event"
+    ],
+    "correct_index": 2,
+    "explanation": "كلمة 'Souvenirs' تعني (هدايا تذكارية): أشياء يتم شراؤها لتذكر مكان قمت بزيارته، مثل: 'When she travels, she always buys souvenirs.'"
+  },
+  {
+    "question": "When do we use 'Will + V0' instead of 'Be going to + V0'?",
+    "options": [
+      "For prior plans and premeditated intentions",
+      "For quick decisions, promises, offers, and predictions without evidence",
+      "Only in informal spoken conversations about past habits",
+      "For actions that will be completed before a specific future deadline"
+    ],
+    "correct_index": 1,
+    "explanation": "تُستخدم صيغة (Subject + will + V0) للتعبير عن القرارات السريعة اللحظية (Quick decisions)، والوعود (Promises)، والعروض (Offers)، والتنبؤات المبنية على رأي بدون دليل مادي، كما تُستخدم في الكتابة الرسمية (Formally) للحديث عن المستقبل."
+  },
+  {
+    "question": "Which future form is primarily used for prior plans, intentions, and informal future arrangements?",
+    "options": [
+      "Subject + am/is/are + going to + V0",
+      "Subject + will + have + V3",
+      "Subject + have/get + Object + V3",
+      "Subject + will + be + V-ing"
+    ],
+    "correct_index": 0,
+    "explanation": "تُستخدم صيغة (Subject + am/is/are + going to + V0) للتعبير عن النوايا والخطط المسبقة (Prior plans / Intentions)، وتُستخدم غالباً في السياقات غير الرسمية (Informally) مثل التخطيط لرحلة."
+  },
+  {
+    "question": "In formal writing (such as reports or charity announcements), which form is preferred to talk about future actions?",
+    "options": [
+      "Be going to",
+      "Will",
+      "Gonna",
+      "Was going to"
+    ],
+    "correct_index": 1,
+    "explanation": "حسب لوحة التشخيص في الدرس: يُستخدم 'Will' في الكتابة الرسمية (Formally) للحديث عن المستقبل (مثل بيانات الجمعيات الخيرية والتقارير)، بينما تميل 'Be going to' للاستخدام غير الرسمي والخطط الشخصية."
+  },
+  {
+    "question": "What is the exact grammatical formula for the Future Continuous tense?",
+    "options": [
+      "Subject + will + have + V3",
+      "Subject + will + be + V-ing",
+      "Subject + am/is/are + V-ing",
+      "Subject + will + V0"
+    ],
+    "correct_index": 1,
+    "explanation": "المخطط الهيكلي للمستقبل المستمر (Future Continuous) هو: [Subject + will + be + V-ing]، ويُستخدم للتعبير عن حدث سيكون في منتصف حدوثه (مستمراً) عند نقطة مستقبلية معينة."
+  },
+  {
+    "question": "Complete the sentence: 'Right now, I am sitting in class. At this time tomorrow, I ______ at the library.'",
+    "options": [
+      "will study",
+      "will be studying",
+      "will have studied",
+      "am studying"
+    ],
+    "correct_index": 1,
+    "explanation": "الدليل الزمني 'At this time tomorrow' (في مثل هذا الوقت غداً) يشير إلى حدث سيكون مستمراً في لحظة محددة في المستقبل، لذا نستخدم المستقبل المستمر: 'will be studying'."
+  },
+  {
+    "question": "Complete the contextual example from the lesson: 'At this time tomorrow, we ______ in London!'",
+    "options": [
+      "will have landed",
+      "will be landing",
+      "are going to landed",
+      "will landing"
+    ],
+    "correct_index": 1,
+    "explanation": "عبارة 'At this time tomorrow' هي من مؤشرات الرصد الأساسية للمستقبل المستمر (will + be + V-ing)، أي: في مثل هذا الوقت غداً سنكون في طور الهبوط في لندن."
+  },
+  {
+    "question": "Which sentence uses Future Continuous for a scheduled/certain future evening arrangement?",
+    "options": [
+      "We will be seeing you later this evening.",
+      "We will seeing you later this evening.",
+      "We will have seen you later this evening.",
+      "We will see you yesterday evening."
+    ],
+    "correct_index": 0,
+    "explanation": "يُستخدم المستقبل المستمر (will be seeing) أحياناً للتعبير عن حدث مجدول ومؤكد سيقع في فترة مستقبلية قريبة مثل 'later this evening'. (انتبه: 'will seeing' خطأ لغياب 'be')."
+  },
+  {
+    "question": "Choose the grammatically correct option based on context: 'By 2030, children ______ more time alone while their parents are working.'",
+    "options": [
+      "will spending",
+      "will be spending",
+      "will have spend",
+      "are spent"
+    ],
+    "correct_index": 1,
+    "explanation": "رغم وجود 'By 2030'، إلا أن السياق والمعنى هنا يفرضان الاستمرارية في قضاء الوقت بالتوازي مع عمل الوالدين (while their parents are working)، والخيار الصحيح قواعدياً هو المستقبل المستمر 'will be spending' (لأن 'will spending' ينقصه be، و'will have spend' تصريفه خاطئ)."
+  },
+  {
+    "question": "What is the core concept and formula of the Future Perfect tense?",
+    "options": [
+      "Subject + will + be + V-ing (an action in progress in the future)",
+      "Subject + will + have + V3 (an action that will be 100% completed before a specific future deadline)",
+      "Subject + had + V3 (an action completed before another past action)",
+      "Subject + will + V0 (a spontaneous decision)"
+    ],
+    "correct_index": 1,
+    "explanation": "المستقبل التام (Future Perfect) صيغته [Subject + will + have + V3]، ويعبّر عن حدث سيكتمل ويُنجز تماماً (100%) قبل حلول موعد أو نقطة زمنية محددة في المستقبل (deadline)."
+  },
+  {
+    "question": "Which set of keywords strongly signals the Future Perfect tense?",
+    "options": [
+      "At this time tomorrow, right now, at the moment",
+      "By 2030, By the end of..., By the time, Before + future time",
+      "Yesterday, two hours ago, last year",
+      "Always, usually, seldom, rarely"
+    ],
+    "correct_index": 1,
+    "explanation": "مؤشرات الرصد (Radar Keywords) للمستقبل التام هي: (By + سنة مستقبلية مثل By 2030)، و(By the end of...)، و(By the time / Before)."
+  },
+  {
+    "question": "Complete the sentence: 'By the end of this trip, we ______ over ten thousand miles.'",
+    "options": [
+      "will be travelling",
+      "will have travelled",
+      "will travel",
+      "have travelled"
+    ],
+    "correct_index": 1,
+    "explanation": "وجود الدليل الزمني 'By the end of this trip' يدل على اكتمال قطع المسافة بحلول نهاية الرحلة، مما يتطلب المستقبل التام: 'will have travelled'."
+  },
+  {
+    "question": "Choose the correct verb form: 'By 2030, the role of women ______ even more.'",
+    "options": [
+      "will be changing",
+      "will have changed",
+      "will have change",
+      "has changed"
+    ],
+    "correct_index": 1,
+    "explanation": "الكلمة المفتاحية 'By 2030' تتطلب زمن المستقبل التام (will + have + V3) لأن التغيير سيكون قد اكتمل بحلول ذلك العام: 'will have changed'."
+  },
+  {
+    "question": "Complete the sentence: 'A year from now, I ______ working from home.'",
+    "options": [
+      "will have begun",
+      "will have began",
+      "will beginning",
+      "am begun"
+    ],
+    "correct_index": 0,
+    "explanation": "تعبير 'A year from now' هنا يشير إلى أن نقطة البدء بالعمل من المنزل ستكون قد اكتملت وتمت بحلول ذلك الوقت (مستقبل تام)، والتصريف الثالث من begin هو begun -> 'will have begun'."
+  },
+  {
+    "question": "Identify the correct Future Perfect form: 'By 2030, many universities ______ to offer programs with flexible schedules.'",
+    "options": [
+      "will have start",
+      "will have started",
+      "will be started",
+      "will starting"
+    ],
+    "correct_index": 1,
+    "explanation": "تطبيق حرفي لقاعدة المستقبل التام [will + have + V3]: الفعل 'start' فعل منتظم تصريفه الثالث هو 'started' -> 'will have started'."
+  },
+  {
+    "question": "What is the formula for the Passive Causative (when you arrange for someone else to do something for you)?",
+    "options": [
+      "Subject + Have/Get + Object (Thing) + V3",
+      "Subject + Have/Get + Object (Thing) + V0",
+      "Subject + Have/Get + Object (Thing) + V-ing",
+      "Subject + V2 + Object"
+    ],
+    "correct_index": 0,
+    "explanation": "قاعدة السببية المبنية للمجهول (Passive Causative) هي: [Subject + Have / Get + Object (Thing) + V3]، وتُستخدم عندما لا يقوم الفاعل بالعمل بنفسه بل يوكله لغيره (مثل: I had the car washed)."
+  },
+  {
+    "question": "What is the difference in meaning between 'I washed the car' and 'I had the car washed'?",
+    "options": [
+      "'I washed the car' means someone else did it; 'I had the car washed' means I did it myself.",
+      "'I washed the car' means I did it myself; 'I had the car washed' means I arranged for someone else (e.g., a car wash) to do it.",
+      "Both sentences mean the car is still dirty.",
+      "'I had the car washed' is in the future tense."
+    ],
+    "correct_index": 1,
+    "explanation": "الجملة العادية (Standard: I washed the car) تعني أن الفاعل قام بالغسل بنفسه، أما الجملة السببية (Causative: I had the car washed) فتعني أن الفاعل أوكل المهمة لغيره (قام بغسلها عند المغسلة)."
+  },
+  {
+    "question": "Choose the correct Causative form for third-person singular in Present Simple: 'She ______ her hair cut every month.'",
+    "options": [
+      "have",
+      "has",
+      "having",
+      "is have"
+    ],
+    "correct_index": 1,
+    "explanation": "حسب مصفوفة الضمائر السببية (Causative Pronoun Matrix): مع الضمائر (He / She / It) في الحاضر البسيط نستخدم 'has' (أو 'gets'): 'She has her hair cut.'"
+  },
+  {
+    "question": "Can 'get / gets / got' replace 'have / has / had' in Passive Causative sentences?",
+    "options": [
+      "No, 'get' is never used in causative structures.",
+      "Yes, 'get/gets/got' can be used instead of 'have/has/had' (especially in conversation) with the exact same meaning.",
+      "Only when the object is a person, not a thing.",
+      "Only in negative sentences."
+    ],
+    "correct_index": 1,
+    "explanation": "نعم، يمكن استخدام (get / gets / got) بدلاً من (have / has / had) في المحادثات والسياقات غير الرسمية للإشارة إلى نفس المعنى السببي تماماً، مثل: 'I got my car washed.'"
+  },
+  {
+    "question": "Compare Active Causative vs. Passive Causative: Which sentence is an Active Causative focusing on the person who performed the action?",
+    "options": [
+      "I had my hair cut.",
+      "I had the barber cut my hair.",
+      "I had my hair cutting.",
+      "I had the barber to cut my hair."
+    ],
+    "correct_index": 1,
+    "explanation": "في السببية المبنية للمعلوم (Active Causative) نركز على الشخص المنفذ للعمل وتكون الصيغة: [Have + Person + V0 (المصدر المجرد بدون to)] -> 'I had the barber cut my hair.' أما المبني للمجهول فيكون [Have + Thing + V3] -> 'I had my hair cut.'"
+  },
+  {
+    "question": "Solve the exam prompt: 'I needed my car ______ by him.'",
+    "options": [
+      "wash",
+      "washed",
+      "washing",
+      "to wash"
+    ],
+    "correct_index": 1,
+    "explanation": "المفعول به هنا هو (my car) وهو شيء جماد وقع عليه الفعل (Passive Causative)، لذلك يجب أن يكون الفعل بعده في التصريف الثالث (V3): 'washed'."
+  },
+  {
+    "question": "Solve the exam prompt: 'I let him ______ my car.'",
+    "options": [
+      "borrow",
+      "to borrow",
+      "borrowed",
+      "borrowing"
+    ],
+    "correct_index": 0,
+    "explanation": "أفعال مثل (let / make / have) في المبني للمعلوم (Active Causative) يتبعها الشخص المنفذ (him) ثم فعل بالمصدر المجرد (V0) بدون 'to': 'I let him borrow my car.'"
+  },
+  {
+    "question": "According to 'The Master Algorithm' for solving exam sentences, what is the VERY FIRST question you should ask yourself when analyzing a sentence?",
+    "options": [
+      "Is the sentence in the past or present?",
+      "Did the subject perform the action themselves, or did they delegate it to someone else (Causative)?",
+      "Does the sentence start with a capital letter?",
+      "Is 'will' formal or informal?"
+    ],
+    "correct_index": 1,
+    "explanation": "حسب الخوارزمية الشاملة لاتخاذ القرار في الامتحان (The Master Algorithm): الخطوة الأولى هي تحديد: هل قام الفاعل بالعمل بنفسه أم أوكله لغيره؟ إذا أوكله لغيره نطبق قاعدة السببية (Causative: Have + Obj + V3)، وإذا قام به بنفسه ننتقل لفحص الدليل الزمني (Keyword)."
+  }
+]

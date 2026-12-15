@@ -1,0 +1,112 @@
+[
+  {
+    "question": "Why is using a Gerund (V-ing) in the Subject position (e.g., 'Singing is a lot of fun') often preferred over a long Infinitive subject?",
+    "options": [
+      "Gerund as subject is natural and balanced in everyday English, whereas a long 'To + verb' subject can feel heavy, overly formal, or structurally unbalanced.",
+      "Using an Infinitive as a subject is grammatically illegal in English.",
+      "Gerunds can never be used as subjects in writing.",
+      "Infinitives are only used in questions."
+    ],
+    "correct_index": 0,
+    "explanation": "استخدام الـ Gerund كفاعل شائع وطبيعي وانسيابي، بينما يبدو المصدر الطويل (To + verb) في بداية الجملة ثقيلاً ورسمياً جداً أو يعاني من عدم توازن هيكلي."
+  },
+  {
+    "question": "How does 'Dummy It' fix a heavy infinitive subject like 'To visit South America is one of my goals'?",
+    "options": [
+      "By placing 'It' as a formal/empty subject at the start and moving the infinitive phrase to the end: 'It is one of my goals to visit South America.'",
+      "By changing 'to visit' into 'visited' and removing 'is'.",
+      "By replacing 'It' with a plural noun.",
+      "By turning the sentence into a negative command."
+    ],
+    "correct_index": 0,
+    "explanation": "نستخدم الضمير الحشوي (Dummy It) في بداية الجملة لشغل موقع الفاعل وتخفيف ثقل البداية، وندفع المصدر الحقيقي (to visit South America) إلى نهاية الجملة."
+  },
+  {
+    "question": "What is the rule for Gerund vs. Infinitive in the Complement position after linking verbs (e.g., 'is/was')?",
+    "options": [
+      "Both Gerund and Infinitive are common and grammatically natural in the complement position without needing Dummy It (e.g., 'My favorite pastime is listening to music' / 'One of my goals is to visit South America').",
+      "Only Gerund is allowed after 'is'; Infinitive is forbidden.",
+      "Dummy It is mandatory whenever a verb appears after 'is'.",
+      "Neither Gerund nor Infinitive can follow a linking verb."
+    ],
+    "correct_index": 0,
+    "explanation": "في موقع التكملة (Complement) بعد أفعال الربط مثل (is)، يُعد كلا الخيارين (Gerund أو Infinitive) شائعاً وصحيحاً ولا نحتاج إلى Dummy It."
+  },
+  {
+    "question": "What are the two exclamation structures taught in Chapter 3 ('How' vs. 'What a/an')?",
+    "options": [
+      "How + Adjective/Adverb (e.g., 'How quickly she runs!' / 'How cute that shirt is!') AND What a/an + Noun (e.g., 'What a cool t-shirt!' / 'What a terrible jacket he's wearing!').",
+      "How + Noun AND What a/an + Verb",
+      "Both always require a question mark and auxiliary inversion.",
+      "How is only used with plural nouns."
+    ],
+    "correct_index": 0,
+    "explanation": "في أسلوب التعجب: نستخدم 'How' مع الصفات والظروف (How + Adjective/Adverb)، ونستخدم 'What a/an' مع الأسماء المفردة (What a/an + Noun)."
+  },
+  {
+    "question": "Which travel complication refers to 'tiredness and confusion resulting from changing time zones'?",
+    "options": [
+      "Jet lag",
+      "Aisle seat",
+      "Itinerary",
+      "Gate"
+    ],
+    "correct_index": 0,
+    "explanation": "مصطلح 'Jet lag' يعني (إرهاق وتعب السفر نتيجة تغير المناطق الزمنية)."
+  },
+  {
+    "question": "What do 'Overbooking', 'Amenities', and 'Surcharge' mean in Lesson 3 (Unit 3 Travel Vocabulary)?",
+    "options": [
+      "حجز زائد للطيران — خدمات ترفيهية ووسائل راحة على الطائرة — رسوم إضافية تضاف على السعر الأصلي",
+      "مقعد بجوار الممر — طاقم الطائرة — محطة المطار",
+      "أمتعة — وجهة — أجرة السفر",
+      "إلغاء الرحلة — تأخير — برنامج السفر"
+    ],
+    "correct_index": 0,
+    "explanation": "حسب مصطلحات السفر في الدرس الثالث: 'Overbooking' تعني (حجز زائد لبيع تذاكر أكثر من المقاعد المتاحة)، و'Amenities' تعني (وسائل الراحة والخدمات الترفيهية على الطائرة)، و'Surcharge' تعني (رسوم إضافية فوق السعر الأصلي)."
+  },
+  {
+    "question": "What does 'Frequent flyer scheme' mean in Lesson 3?",
+    "options": [
+      "A loyalty program for regular travelers to earn points/rewards (برنامج المسافر الدائم لكسب النقاط).",
+      "A strict ban on international flights.",
+      "A type of airport luggage cart.",
+      "A delay caused by bad weather."
+    ],
+    "correct_index": 0,
+    "explanation": "عبارة 'Frequent flyer scheme' تعني (برنامج المسافر الدائم لكسب النقاط والمزايا)."
+  },
+  {
+    "question": "Match the UK vs. US English travel/everyday terms in Lesson 3: 'Petrol / Motorway / Queue / Timetable / Steward'.",
+    "options": [
+      "Gasoline / Highway / Line / Schedule / Flight attendant",
+      "Return / Itinerary / Luggage / Gate / Jet lag",
+      "Surcharge / Overbooking / Amenities / Aisle seat / Cabin-crew",
+      "Avoid / Admit / Appreciate / Ban / Assault"
+    ],
+    "correct_index": 0,
+    "explanation": "المقابل الأمريكي للمصطلحات البريطانية في الدرس الثالث هو: Petrol -> Gasoline، Motorway -> Highway، Queue -> Line، Timetable -> Schedule، Steward/Stewardess -> Flight attendant (وReturn -> Round trip)."
+  },
+  {
+    "question": "Which verbs from Lesson 3 are followed by a Gerund (V-ing) as shown in the grammar examples ('Appreciate singing', 'Admit doing', 'Avoid traveling')?",
+    "options": [
+      "Appreciate, Admit, Avoid",
+      "Forbid, Permit, Allow",
+      "Expand, Target, Acquire",
+      "Schedule, Launch, Warn"
+    ],
+    "correct_index": 0,
+    "explanation": "الأفعال (Appreciate، Admit، Avoid) من الأفعال التي تتبعها صيغة (Gerund / V-ing) في الأمثلة الواردة بالدرس."
+  },
+  {
+    "question": "Which conflict verbs appear under 'Passengers behaving badly' in Lesson 3?",
+    "options": [
+      "Delay, Assault, Abuse, Ban",
+      "Itinerary, Fare, Destination, Terminal",
+      "Petrol, Queue, Motorway, Timetable",
+      "Singing, Visiting, Listening, Running"
+    ],
+    "correct_index": 0,
+    "explanation": "ضمن أفعال التعارض والمشاكل في سياق سلوك الركاب السيئ ترد أفعال مثل: Delay (تأخير)، Assault (يعتدي على)، Abuse (ينتهك/مسيء)، Ban (يحظر)."
+  }
+]

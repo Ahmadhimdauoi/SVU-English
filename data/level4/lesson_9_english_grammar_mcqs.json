@@ -1,0 +1,222 @@
+[
+  {
+    "question": "What is the key semantic difference between 'must' and 'have to' in affirmative versus negative sentences?",
+    "options": [
+      "They mean the same in affirmative sentences (obligation), while in negative sentences 'must not' means prohibition (forbidden) and 'don't have to' means no obligation (optional).",
+      "They mean the exact opposite in affirmative sentences and the same in negative sentences.",
+      "'Must not' means optional, while 'don't have to' means strictly forbidden.",
+      "Neither can be used to express obligation in the present."
+    ],
+    "correct_index": 0,
+    "explanation": "في الإثبات، يعبر كل من (must و have to) عن الإلزام والضرورة؛ أما في النفي فيختلف المعنى كلياً: 'must not / mustn't' تعني المنع القاطع والخطر (It is forbidden)، بينما 'don't have to / don't need to' تعني انعدام الضرورة وحرية الخيار (It is optional)."
+  },
+  {
+    "question": "Complete the sentence (Exam Lab 1): 'This is serious. We ______ hurry!'",
+    "options": [
+      "don't have to",
+      "must",
+      "mustn't",
+      "aren't allowed to"
+    ],
+    "correct_index": 1,
+    "explanation": "بما أن الأمر جدي ويستدعي ضرورة فورية، نستخدم صيغة الإلزام 'must': 'We must hurry!'"
+  },
+  {
+    "question": "Complete the sentence (Exam Lab 1): 'He has broken his back. You ______ move him.'",
+    "options": [
+      "don't have to",
+      "must not",
+      "have to",
+      "need to"
+    ],
+    "correct_index": 1,
+    "explanation": "تحريك شخص مصاب بكسر في الظهر يمثل خطراً طبياً جسيماً، لذا نستخدم المنع القاطع 'must not' (It is forbidden): 'You must not move him.'"
+  },
+  {
+    "question": "Complete the sentence (Exam Lab 1): 'This is not very serious. We ______ rush.'",
+    "options": [
+      "mustn't",
+      "can't",
+      "don't have to",
+      "are forbidden to"
+    ],
+    "correct_index": 2,
+    "explanation": "بما أن الأمر ليس خطيراً ولا يستدعي العجلة، فهناك حرية خيار وانعدام للضرورة، لذا نستخدم 'don't have to': 'We don't have to rush.'"
+  },
+  {
+    "question": "Which tools belong to 'No Obligation' (عدم الإلزام / انعدام الضرورة)?",
+    "options": [
+      "don't have to, don't need to",
+      "mustn't, can't, not allowed to",
+      "must, have to, supposed to",
+      "might have, must have"
+    ],
+    "correct_index": 0,
+    "explanation": "أدوات التعبير عن عدم الإلزام وحرية الخيار هي: (don't have to / don't need to)، مثل: 'I don't have to see the doctor because my fever went away.'"
+  },
+  {
+    "question": "Which tools belong to 'Prohibition' (المنع القاطع)?",
+    "options": [
+      "don't have to, don't need to",
+      "mustn't, can't, not allowed to",
+      "must, have to, need to",
+      "ought to, should"
+    ],
+    "correct_index": 1,
+    "explanation": "أدوات المنع القاطع (Prohibition) لأن الفعل ممنوع أو خطر أو مخالف للقوانين هي: (mustn't / can't / not allowed to)، مثل: 'You mustn't forget to go to the dentist.'"
+  },
+  {
+    "question": "What is the formula for Present Probability/Deduction versus Past Probability/Deduction?",
+    "options": [
+      "Present: Modal + V0 (Base Form) | Past: Modal + have + V3",
+      "Present: Modal + have + V3 | Past: Modal + V0",
+      "Present: Modal + V-ing | Past: Modal + will + V0",
+      "Both use 'had + been + V-ing'"
+    ],
+    "correct_index": 0,
+    "explanation": "الاستنتاج والاحتمالية في الحاضر تتبع صيغة [Modal + V0] (مثل: You must be happy)، بينما يتطلب الاستنتاج والاحتمالية في الماضي إضافة [have + V3] لتصبح [Modal + have + V3] (مثل: You must have been happy)."
+  },
+  {
+    "question": "Exam Lab 3 (Present Deduction): 'I am the chess champion of my school. You ______ pretty good.'",
+    "options": [
+      "must have been",
+      "must be",
+      "might have been",
+      "should have been"
+    ],
+    "correct_index": 1,
+    "explanation": "الدليل الزمني هو الحاضر ('I am' و 'champion')، والاستنتاج شبه المؤكد في الحاضر يأخذ [must + V0]: 'You must be pretty good.'"
+  },
+  {
+    "question": "Exam Lab 3 (Past Deduction): 'John ______ sick; he didn't go to class yesterday.'",
+    "options": [
+      "must be",
+      "must have been",
+      "don't have to be",
+      "mustn't be"
+    ],
+    "correct_index": 1,
+    "explanation": "وجود مؤشر الماضي (yesterday و didn't go) يجعل الاستنتاج في الماضي، لذا نستخدم [must have + V3]: 'He must have been sick.'"
+  },
+  {
+    "question": "Which modals express 'Past Possibility' (الإمكانية في الماضي - ربما حدث وغير متأكدين منه)?",
+    "options": [
+      "may have + V3 / might have + V3 / could have + V3",
+      "must have + V3 only",
+      "don't have to + V0",
+      "will + V0"
+    ],
+    "correct_index": 0,
+    "explanation": "للتعبير عن إمكانية حدوث شيء في الماضي دون تأكد تام (Past Possibility)، نستخدم (may have / might have / could have + V3)، مثل: 'He might have hurt himself.'"
+  },
+  {
+    "question": "What is the 'Hindsight Formula' used to express regret or give late advice about a past mistake?",
+    "options": [
+      "should (not) have + V3 / ought (not) to have + V3",
+      "must + V0 / have to + V0",
+      "may + V0 / can + V0",
+      "don't have to + V0"
+    ],
+    "correct_index": 0,
+    "explanation": "معادلة اللوم والنصيحة المتأخرة (Hindsight Formula) هي: [should (not) have + V3 / ought (not) to have + V3]، وتُستخدم لتقديم نصيحة أو إظهار ندم على فعل أو حالة في الماضي ('كان يجب عليك أن...')."
+  },
+  {
+    "question": "Exam Lab 2: 'Jack studied first aid last semester. I ______ it too, but I didn't.'",
+    "options": [
+      "study",
+      "have to study",
+      "should have studied",
+      "must study"
+    ],
+    "correct_index": 2,
+    "explanation": "المتحدث يعبّر عن ندمه لعدم دراسة الإسعافات الأولية في الماضي ('but I didn't')، لذا نستخدم صيغة اللوم والنصيحة المتأخرة [should have + V3]: 'should have studied'."
+  },
+  {
+    "question": "Choose the correct sentence using 'ought to have + V3' to express a past alternative/regret:",
+    "options": [
+      "We ought to have known.",
+      "We ought to know yesterday.",
+      "We ought have know.",
+      "We oughts to have known."
+    ],
+    "correct_index": 0,
+    "explanation": "الصيغة الصحيحة للتعبير عن ندم أو بديل فائت في الماضي مع ought هي: [ought to + have + V3] -> 'We ought to have known.'"
+  },
+  {
+    "question": "According to the Phrasal Verb rule in Lesson 9, what happens when the subject is SINGULAR versus PLURAL (e.g., 'get on')?",
+    "options": [
+      "Singular subject uses a preposition (with / from) + noun; Plural subject ends the phrasal verb with NO preposition.",
+      "Plural subject always requires 'with' at the end; Singular subject has no preposition.",
+      "Neither singular nor plural subjects ever take a preposition.",
+      "Prepositions are only used in future tenses."
+    ],
+    "correct_index": 0,
+    "explanation": "عند وجود فاعل مفرد نستخدم حرف الجر (with أو from) لربطه بالطرف الآخر (مثال: 'Lucy gets on with her mother.')، وإذا كان الفاعل جمعاً ينتهي الفعل المركب دون حرف جر (مثال: 'Lucy and her mother get on.')."
+  },
+  {
+    "question": "Which phrasal verb in Lesson 9 takes the exceptional preposition 'from' instead of 'with' when linked to a singular noun?",
+    "options": [
+      "grow apart ('She grew apart from her friend Sue.')",
+      "make up ('He made up with his wife.')",
+      "get on ('Lucy gets on with her mother.')",
+      "get along"
+    ],
+    "correct_index": 0,
+    "explanation": "الفعل المركب 'grow apart' (يبتعد / تضعف علاقته) يمثل حالة استثنائية تستخدم حرف الجر 'from' مع الاسم المفرد ('She grew apart from her friend Sue.')، بينما يتجمع الفاعل دون حرف جر في 'Friends often grow apart.'"
+  },
+  {
+    "question": "Which group of relationship phrasal verbs belongs to the 'with' family in Lesson 9?",
+    "options": [
+      "break up, go out, get along, make up, split up, fall out, grow apart, get on",
+      "drop out, dare, update, inflatable",
+      "must, have to, can't, shouldn't",
+      "because, since, due to, on account of"
+    ],
+    "correct_index": 0,
+    "explanation": "الأفعال المركبة الخاصة بالعلاقات (break up, go out, get along, make up, split up, fall out, grow apart, get on) تندرج ضمن هذه المجموعة في الوحدة التاسعة."
+  },
+  {
+    "question": "Which vocabulary word from Lesson 9 means 'to have the courage to do something dangerous' (يجرؤ)?",
+    "options": [
+      "dare",
+      "drop out",
+      "loner",
+      "update"
+    ],
+    "correct_index": 0,
+    "explanation": "الفعل 'dare' يعني (يجرؤ / يتحلى بالشجاعة لفعل شيء خطير)، بينما 'drop out' تعني (ينسحب / يترك الدراسة أو المشاركة)، و'loner' تعني (شخص منعزل / وحيد)، و'update' تعني (تحديث / آخر الأخبار)."
+  },
+  {
+    "question": "Match the vocabulary words from Lesson 9 with their meanings: 'loner', 'inflatable', and 'tear someone apart'.",
+    "options": [
+      "شخص منعزل / قابل للنفخ / يمزق شخصاً ما أو يدمره نفسياً",
+      "مصمم جرافيك / يوميات / حكم المباريات",
+      "ينسجم / يجرؤ / أثر جانبي",
+      "تحديث / مدرب / مدرج"
+    ],
+    "correct_index": 0,
+    "explanation": "حسب مفاتيح نصوص الوحدة التاسعة: 'loner' تعني (شخص منعزل / وحيد يفضل صحبته الخاصة)، و'inflatable' تعني (قابل للنفخ بالهواء)، و'tear someone apart' تعني (يدمر شخصاً ما معنوياً/نفسياً)."
+  },
+  {
+    "question": "What do the vocabulary items 'doings (n)' and 'graphic designer (n)' mean in Lesson 9?",
+    "options": [
+      "'doings': informal word for daily activities (يوميات / أعمال); 'graphic designer': person who designs/draws for magazines (مصمم جرافيك).",
+      "'doings': a sports stadium; 'graphic designer': a type of medicine.",
+      "'doings': a past regret; 'graphic designer': a relationship phrasal verb.",
+      "Both mean 'to stop attending school'."
+    ],
+    "correct_index": 0,
+    "explanation": "كلمة 'doings' هي كلمة غير رسمية تعني (يوميات / أنشطة أو أعمال يومية)، و'graphic designer' يعني (مصمم جرافيك / من يصمم أو يرسم للمجلات والوسائط)."
+  },
+  {
+    "question": "Which verb from Lesson 9 means 'to stop participating or attending' (ينسحب / يترك الدراسة)?",
+    "options": [
+      "drop out",
+      "get on",
+      "dare",
+      "make up"
+    ],
+    "correct_index": 0,
+    "explanation": "الفعل المركب 'drop out' يعني (ينسحب أو يترك الدراسة أو يتوقف عن المشاركة/الحضور)."
+  }
+]

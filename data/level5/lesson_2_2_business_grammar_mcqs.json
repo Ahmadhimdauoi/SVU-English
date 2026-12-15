@@ -1,0 +1,112 @@
+[
+  {
+    "question": "What is the basic structure of directing verbs in administrative/business contexts in Lesson 2 (Level 5)?",
+    "options": [
+      "Subject + Directing Verb + Object/Pronoun + to + Infinitive",
+      "Subject + Directing Verb + Object + V-ing + to",
+      "Subject + to + Infinitive + Object + Verb",
+      "Directing Verb + Subject + V3"
+    ],
+    "correct_index": 0,
+    "explanation": "عندما يؤثر المُوجّه على المتلقي للقيام بإجراء جديد، تأتي التركيبة: [Subject + Directing Verb + Object/Pronoun + to + Infinitive]، مثل: 'We hired him to do the research.'"
+  },
+  {
+    "question": "How are administrative directing verbs classified in Lesson 2 (Level 5)?",
+    "options": [
+      "Authorization (Allow, Permit), Restriction (Forbid), and Mentorship (Teach, Encourage, Advise)",
+      "Past Perfect, Present Continuous, and Future Perfect",
+      "Countable, Uncountable, and Collective",
+      "Declarative, Interrogative, and Exclamatory"
+    ],
+    "correct_index": 0,
+    "explanation": "تُصنف أفعال التوجيه الإداري إلى: أفعال الصلاحية (Allow, Permit)، وأفعال المنع (Forbid)، وأفعال الإرشاد والتحفيز (Teach, Encourage, Advise)."
+  },
+  {
+    "question": "What is the difference in formality/usage between 'Allow' and 'Permit' in Lesson 2 (Level 5)?",
+    "options": [
+      "'Permit' is highly formal (used in laws and company policies), while 'Allow' is more common and less formal.",
+      "'Allow' is used only in legal treaties; 'Permit' is strictly slang.",
+      "Both are forbidden in company policies.",
+      "'Permit' never takes an object and an infinitive."
+    ],
+    "correct_index": 0,
+    "explanation": "الفعل 'Permit' (يُصرّح) رسمي جداً ويُستخدم في القوانين وسياسات الشركة، بينما 'Allow' (يسمح) شائع الاستخدام وأقل رسمية."
+  },
+  {
+    "question": "What happens with verbs like 'allow, permit, forbid, advise, encourage' when there is NO object immediately after the verb?",
+    "options": [
+      "They are followed directly by a Gerund (V-ing), e.g., 'They don't allow smoking.'",
+      "They must be followed by a past participle (V3).",
+      "They cannot be used without an object.",
+      "They take 'for + subject + to + verb' automatically."
+    ],
+    "correct_index": 0,
+    "explanation": "عند غياب المفعول به بعد أفعال مثل (allow, permit, forbid, advise, encourage)، نستخدم صيغة (V-ing / Gerund) مباشرة، مثل: 'They don't allow smoking.'"
+  },
+  {
+    "question": "Why is 'forbids the staff not to share' considered a common mistake with 'forbid' in Lesson 2 (Level 5)?",
+    "options": [
+      "Because 'forbid' already carries a negative/prohibitive meaning, so adding 'not' creates a double negative; the correct form is 'forbids the staff to share'.",
+      "Because 'forbid' must be followed by 'V-ing' with a staff object.",
+      "Because 'forbid' cannot take 'to + infinitive'.",
+      "Because 'staff' is always singular with 'forbids'."
+    ],
+    "correct_index": 0,
+    "explanation": "الفعل 'forbid' يحمل معنى المنع والنهي بذاته، لذا لا نستخدم 'not to' بعده حتى لا ننفي النفي؛ الصحيح هو: 'Forbid + Object + to + Infinitive'."
+  },
+  {
+    "question": "How do you form a negative infinitive after verbs like 'convince' or 'advise' when negating the action?",
+    "options": [
+      "Place 'not' directly before 'to' ('not to + infinitive'), e.g., 'We convinced her not to stay.'",
+      "Place 'not' after the main infinitive verb.",
+      "Use 'don't' inside the infinitive clause.",
+      "Remove 'to' completely."
+    ],
+    "correct_index": 0,
+    "explanation": "في النفي المصدري (Negative Infinitives)، توضع 'not' قبل 'to' مباشرة ('not to + verb')، مثل: 'We convinced her not to stay.'"
+  },
+  {
+    "question": "How is 'They advised him to stay' transformed into the Passive Voice in Lesson 2 (Level 5)?",
+    "options": [
+      "He was advised to stay. (Object + Be + V3 + to + Infinitive)",
+      "He was advised staying.",
+      "To stay was advised him.",
+      "He advised to be stayed."
+    ],
+    "correct_index": 0,
+    "explanation": "في المبني للمجهول مع هذه الأفعال نطبق الصيغة: [Object + Be + Verb3 + to + Infinitive]، مثل: 'He was advised to stay' أو 'He was hired to do the research.'"
+  },
+  {
+    "question": "How does 'Make / Let' differ from 'Force / Allow' in verb form after the object?",
+    "options": [
+      "'Make' and 'Let' take a bare infinitive (Base Form without 'to'), whereas 'Force' and 'Allow' take 'to + infinitive'.",
+      "'Force' and 'Allow' take a bare infinitive; 'Make' and 'Let' require 'to + infinitive'.",
+      "Both 'Make' and 'Let' require 'V3'.",
+      "There is no difference between them."
+    ],
+    "correct_index": 0,
+    "explanation": "الأفعال 'Make' و'Let' تأخذ مصدراً مجرداً بدون 'to' (مثال: She made him leave / She let him swim)، بينما نظيراتها 'Force' و'Allow' تأخذ 'to + مصدر' (مثال: She forced him to leave / She allowed him to swim)."
+  },
+  {
+    "question": "Which Unit 2 marketing terms appear in Lesson 2 (Level 5): 'Saturate', 'Loss leader', and 'Upmarket'?",
+    "options": [
+      "يُشبع السوق — سلعة اجتذاب — سوق النخبة",
+      "مناخ — قاري — رطب",
+      "حجز زائد — بوليصة شحن — تعرفة جمركية",
+      "تسريح تعسفي — سيرة ذاتية — مرجع"
+    ],
+    "correct_index": 0,
+    "explanation": "حسب دمج مصطلحات التسويق في الدرس الثاني: 'Saturate' تعني (يُشبع السوق)، و'Loss leader' تعني (سلعة اجتذاب)، و'Upmarket' تعني (سوق النخبة)."
+  },
+  {
+    "question": "According to 'Business Word Formation' in Lesson 2 (Level 5), what are the related forms for 'Employ' and 'Invent'?",
+    "options": [
+      "Employ -> Employer, Employee, Employment; Invent -> Inventor, Invention / Innovation",
+      "Employ -> Employedly; Invent -> Inventingness",
+      "Both only form adjectives with '-ful'.",
+      "Neither has noun forms."
+    ],
+    "correct_index": 0,
+    "explanation": "من اشتقاقات الكلمات في بيئة الأعمال: من 'Employ' نشتق (Employer صاحب العمل، Employee الموظف، Employment التوظيف)، ومن 'Invent' نشتق (Inventor مخترع، Invention / Innovation اختراع / ابتكار)."
+  }
+]

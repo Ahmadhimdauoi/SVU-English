@@ -1,0 +1,222 @@
+[
+  {
+    "question": "According to the Golden Rule of Modal Auxiliaries, what is the main exam challenge when dealing with modal verbs?",
+    "options": [
+      "Memorizing only Arabic translations without looking at grammar",
+      "Determining the exact grammatical form of the verb that follows the modal/expression (Base Form, to-infinitive, or V-ing)",
+      "Using modals without any main verb at all",
+      "Changing every modal verb into the past continuous tense"
+    ],
+    "correct_index": 1,
+    "explanation": "الأفعال المساعدة لا تقف وحدها، والتحدي الامتحاني الحقيقي هو تحديد الشكل الهندسي للفعل الذي يتبعها (المصدر المجرد Base Form، أو المصدر المسبوق بـ to، أو صيغة V-ing)."
+  },
+  {
+    "question": "Which verb form follows ability expressions ('can / cannot', 'am/is/are (not) able to', 'could not', 'was/were not able to')?",
+    "options": [
+      "Base Form (Zero Verb / المصدر المجرد)",
+      "V-ing only",
+      "Past Participle (V3)",
+      "Present Continuous"
+    ],
+    "correct_index": 0,
+    "explanation": "رغم اختلاف الأزمنة (حاضر أو ماضٍ) وتنوع الأدوات، فإن التعبير عن القدرة يتطلب دائماً فعلاً في صيغة المصدر المجرد (Base Form / Zero Verb)."
+  },
+  {
+    "question": "Complete the sentence from Exam Lab 1: 'John can run five miles, but I ______.'",
+    "options": [
+      "unable",
+      "can't",
+      "shouldn't",
+      "am not able"
+    ],
+    "correct_index": 1,
+    "explanation": "الجملة في الحاضر وتعبر عن القدرة؛ كلمة 'unable' تحتاج إلى فعل كون قبلها (am/is/are)، و'shouldn't' تعبر عن النصيحة وليس القدرة، لذا فإن 'can't' (متبوعاً بفعل مضمر zero verb) هو الحل الدقيق."
+  },
+  {
+    "question": "Choose the correct sentence expressing past inability: 'I ______ run because of the rain.'",
+    "options": [
+      "wasn't able to",
+      "can't",
+      "am not able to",
+      "shouldn't to"
+    ],
+    "correct_index": 0,
+    "explanation": "السياق في الماضي ('because of the rain') ويعبر عن عدم القدرة، والصيغة الصحيحة في الماضي هي 'wasn't able to' (أو 'could not') متبوعة بالمصدر المجرد (run)."
+  },
+  {
+    "question": "Which structure is grammatically valid for 'should' when expressing expectation or advice?",
+    "options": [
+      "Should + to + Base Form",
+      "Should / Shouldn't + Base Form (explicitly NO 'to')",
+      "Should + V-ing",
+      "Should + V3 (for present expectation)"
+    ],
+    "correct_index": 1,
+    "explanation": "القاعدة الصارمة لـ 'should / shouldn't' هي أن يتبعها المصدر المجرد (Base Form) مباشرة بدون 'to'؛ فصيغة 'Should (to)' فخ امتحاني خاطئ هندسياً."
+  },
+  {
+    "question": "Exam Lab 2 (Case 1): 'The doctor ______ arrive any minute for the checkup.'",
+    "options": [
+      "ought",
+      "should",
+      "ought to arrive at",
+      "should to"
+    ],
+    "correct_index": 1,
+    "explanation": "نختار 'should' لأن الفعل جاء بصيغة المصدر المجرد (arrive) بدون حرف الجر 'to'، بينما لا يمكن استخدام 'ought' وحدها دون 'to'."
+  },
+  {
+    "question": "Exam Lab 2 (Case 2): 'Your bill ______ to arrive within a week.'",
+    "options": [
+      "should",
+      "ought",
+      "can",
+      "would rather"
+    ],
+    "correct_index": 1,
+    "explanation": "نختار 'ought' لوجود حرف الجر 'to' بعد الفراغ مباشرة كجزء من البنية الثابتة [ought + to + Base Form]."
+  },
+  {
+    "question": "According to the lesson's rule on Requests vs. Permission, what is the quick clue to distinguish them?",
+    "options": [
+      "Look at the pronoun after the modal: 'you' usually indicates requesting an action from the other person, while 'I' indicates requesting permission for yourself.",
+      "Requests always end with an exclamation mark.",
+      "Permission always uses the past continuous tense.",
+      "There is no difference between 'Can you' and 'May I'."
+    ],
+    "correct_index": 0,
+    "explanation": "الدليل القاطع للتمييز: وجود الضمير (you) بعد الأداة (مثل Can/Could/Will/Would you + Base Form) يدل على طلب فعل من الغير، بينما وجود (I) (مثل May/Can/Could I + Base Form) يدل على طلب إذن."
+  },
+  {
+    "question": "Which sentence shows the correct structure for 'Would you mind' when requesting an action (هل تمانع أن تفعل أنت؟)?",
+    "options": [
+      "Would you mind call the theater?",
+      "Would you mind calling the theater for the movie schedule?",
+      "Would you mind if I calling the theater?",
+      "Would you mind to call the theater?"
+    ],
+    "correct_index": 1,
+    "explanation": "عندما تعني 'Would you mind' طلب فعل من المخاطب (هل تمانع أن تفعل؟)، يتبعها مباشرة الفعل بصيغة (V-ing): 'Would you mind calling...'."
+  },
+  {
+    "question": "Which sentence shows the correct structure for 'Would you mind' when requesting permission (هل تمانع لو فعلت أنا؟)?",
+    "options": [
+      "Would you mind if I left early?",
+      "Would you mind if I leave early?",
+      "Would you mind if I leaving early?",
+      "Would you mind to left early?"
+    ],
+    "correct_index": 0,
+    "explanation": "عند طلب الإذن باستخدام 'Would you mind if I ...'، نستخدم فعلاً في صيغة الماضي (Past Form / V2) بعد 'if I'، مثل: 'Would you mind if I left early?' أو 'Would you mind if I didn't go...?'"
+  },
+  {
+    "question": "What is the shared golden rule for answering positively ('موافق، لا مانع') to a 'Would you mind...?' question?",
+    "options": [
+      "Answer with 'Yes, I do mind.'",
+      "Answer with a negative expression such as 'No, not at all' (لا أمانع إطلاقاً / تفضل).",
+      "Answer with 'Yes, please don't.'",
+      "Repeat the question in the past tense."
+    ],
+    "correct_index": 1,
+    "explanation": "القاعدة الذهبية المشتركة مع 'Would you mind': الموافقة على الطلب أو الإذن تكون بإجابة منفية مثل 'No, not at all' لأن قول 'Yes' يعني أنك تمانع."
+  },
+  {
+    "question": "What is the grammatical difference between 'Would rather' and 'Would like / Would prefer' despite their similar preference meaning?",
+    "options": [
+      "'Would rather' takes a Base Form (Zero Verb), whereas 'Would like / Would prefer' takes 'to + infinitive'.",
+      "'Would rather' takes 'to + infinitive', whereas 'Would like' takes a Base Form.",
+      "Both require 'V-ing' in affirmative sentences.",
+      "'Would like' never takes 'to'."
+    ],
+    "correct_index": 0,
+    "explanation": "رغم تشابه المعنى في التعبير عن التفضيل، فإن 'would rather' تُتبع دائماً بالمصدر المجرد (Base Form / Zero Verb) بدون 'to'، بينما 'would like / would prefer' تتطلبان (to + infinitive)."
+  },
+  {
+    "question": "Where is the negative word 'not' placed in 'would rather' versus 'would like'?",
+    "options": [
+      "'would rather not + Base Form' vs. 'wouldn't like + to-infinitive'",
+      "'wouldn't rather + Base Form' vs. 'would like not + to-infinitive'",
+      "Both put 'not' after the main verb.",
+      "Neither can be negated."
+    ],
+    "correct_index": 0,
+    "explanation": "في النفي، تأتي 'not' بعد 'rather' متأخرة ('would rather not + Base Form')، بينما تلتصق بالفعل المساعد مع 'like' ('wouldn't like + to-infinitive')."
+  },
+  {
+    "question": "Exam Lab 4: 'I would like ______ around the world.' vs. 'I would rather ______ around the world instead of staying here.'",
+    "options": [
+      "to travel / travel",
+      "travel / to travel",
+      "travelling / to travel",
+      "to travel / travelling"
+    ],
+    "correct_index": 0,
+    "explanation": "'would like' تحتم وجود (to) قبل المصدر ('to travel')، بينما 'would rather' تتطلب الفعل في صيغته المجردة تماماً ('travel') بدون 'to'."
+  },
+  {
+    "question": "Which formula expresses past possibility/deduction or past regret/late advice?",
+    "options": [
+      "[Modal] + [have + V3]",
+      "[Modal] + [will + V0]",
+      "[Modal] + [be + V-ing]",
+      "[Modal] + [do + V0]"
+    ],
+    "correct_index": 0,
+    "explanation": "للتعبير عن الاحتمالية أو الاستنتاج في الماضي (مثل might have / must have) أو الندم والنصيحة المتأخرة في الماضي (مثل should have / ought to have)، نستخدم المعادلة: [Modal + have + V3]."
+  },
+  {
+    "question": "Which modal structure expresses regret or late advice about a past action ('كان يجب أن...')?",
+    "options": [
+      "Should have / Ought to have + V3",
+      "Can + Base Form",
+      "Would rather + Base Form",
+      "May + V0"
+    ],
+    "correct_index": 0,
+    "explanation": "تُستخدم صيغة 'Should have / Ought to have + V3' للتعبير عن الندم أو النصيحة المتأخرة تجاه فعل كان ينبغي القيام به في الماضي، مثل: 'Jack studied first aid. I should have studied it too.'"
+  },
+  {
+    "question": "Which modal structure expresses past possibility or strong likelihood ('من المحتمل أن / على الأرجح أن...')?",
+    "options": [
+      "Might have / Must have + V3",
+      "Would you mind + V-ing",
+      "Ought to + Base Form",
+      "Am able to + Base Form"
+    ],
+    "correct_index": 0,
+    "explanation": "تُستخدم صيغة 'Might have / Must have + V3' للتعبير عن الاحتمالية أو الاستنتاج في الماضي، مثل: 'Jim may have fallen over a bump.' أو 'He must have been sick.'"
+  },
+  {
+    "question": "According to the Master Synthesis Matrix, which group of forms is followed by [to + infinitive]?",
+    "options": [
+      "Ought to, able to, Would like",
+      "Can, Could, Should, Must, Will, Would, Would rather",
+      "Would you mind (requesting an action)",
+      "Should have, Might have, Must have"
+    ],
+    "correct_index": 0,
+    "explanation": "حسب المصفوفة الشاملة، فإن (Ought to، able to، Would like) تتبعها صيغة [to + infinitive]، بينما تتبع (Can, Could, Should, Must, Will, Would, Would rather) صيغة [Base Form]، وتتبع (Would you mind بمعنى طلب فعل) صيغة [V-ing]."
+  },
+  {
+    "question": "According to the Exam Strategy steps in Lesson 7, what does 'Elimination' (الهندسة الاستبعادية) tell you to do?",
+    "options": [
+      "Immediately eliminate grammatically impossible options such as 'Should' followed by 'to' or 'Would rather' followed by 'to'.",
+      "Always pick the longest option in the multiple-choice list.",
+      "Ignore the words immediately before and after the blank.",
+      "Translate only the first word of the sentence."
+    ],
+    "correct_index": 0,
+    "explanation": "تعتمد استراتيجية الحل على ثلاث خطوات: 1) المعنى والسياق، 2) الكشاف البصري (ما قبل الفراغ وما بعده مثل to أو if I)، 3) الهندسة الاستبعادية باستبعاد التراكيب المستحيلة مثل Should + to أو Would rather + to."
+  },
+  {
+    "question": "Choose the grammatically correct sentence based on the Master Synthesis Matrix:",
+    "options": [
+      "She should to finish her report today.",
+      "I'd rather not go out tonight.",
+      "Would you mind to open the door?",
+      "They are able to swimming fast."
+    ],
+    "correct_index": 1,
+    "explanation": "'I'd rather not go out tonight' صحيحة هندسياً: 'would rather' تتبعها 'not' ثم المصدر المجرد (go). أما الجملة الأولى فخطأ لوجود 'to' بعد should، والثالثة لوجود 'to' بعد mind، والرابعة لاستخدام 'swimming' بدلاً من المصدر المجرد 'swim' بعد 'able to'."
+  }
+]

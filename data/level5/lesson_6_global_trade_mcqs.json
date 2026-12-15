@@ -1,0 +1,112 @@
+[
+  {
+    "question": "What are the three interconnected pillars of an international deal in Lesson 6 (Level 5)?",
+    "options": [
+      "Logistics & Shipping (حركة البضائع), Finance & L/C (حركة الأموال), and Negotiation & Conditionals (لغة التفاوض).",
+      "Marketing, Payroll, and Office Design",
+      "Grammar, Spelling, and Translation",
+      "Retail, Advertising, and Photography"
+    ],
+    "correct_index": 0,
+    "explanation": "إتمام الصفقة الدولية بنجاح يعتمد على ثلاثة أبعاد مترابطة: حركة البضائع (Logistics & Shipping)، حركة الأموال (Finance & L/C)، ولغة التفاوض والشروط (Negotiation & Conditionals)."
+  },
+  {
+    "question": "Match the macro-trade terms in Lesson 6: 'Protectionism', 'Tariff', 'Quota', and 'Dumping'.",
+    "options": [
+      "حماية الإنتاج المحلي — تعرفة/رسوم جمركية على الواردات — حصة لتقييد كمية الاستيراد — إغراق السوق بالبيع بأقل من التكلفة",
+      "اعتماد مستندي — بوليصة شحن — ميناء حر — شحن مجزأ",
+      "تسليم على الرصيف — تكلفة الشحن — مساومة — إنذار نهائي",
+      "تباعد دبلوماسي — مرونة — صرامة — تهديد"
+    ],
+    "correct_index": 0,
+    "explanation": "حسب ديناميكيات التجارة الكلية في الدرس السادس: Protectionism هي الحمائية لدعم الإنتاج المحلي، Tariff هي التعرفة الجمركية على الواردات، Quota هي الحصة المحددة لتقييد الاستيراد، وDumping هو إغراق السوق بالبيع بأقل من التكلفة."
+  },
+  {
+    "question": "What do 'Laissez-faire / Deregulation' and 'Free port' mean in Lesson 6?",
+    "options": [
+      "'Laissez-faire / Deregulation': الانفتاح وإزالة القيود الحكومية لزيادة المنافسة الحرة; 'Free port': ميناء حر بإعفاء من الضرائب الجمركية للتصنيع والتصدير.",
+      "'Laissez-faire': فرض رسوم جمركية مضاعفة; 'Free port': إغلاق الحدود أمام جميع السفن.",
+      "Both mean banning foreign imports permanently.",
+      "Both refer to bank credit cards."
+    ],
+    "correct_index": 0,
+    "explanation": "مصطلح 'Laissez-faire / Deregulation' يعني الانفتاح وإزالة القيود الحكومية للمنافسة الحرة، و'Free port' يعني ميناءً حراً معفىً من الضرائب الجمركية للتصنيع والتصدير."
+  },
+  {
+    "question": "What is a Letter of Credit (L/C) and what are its four key parties shown in Lesson 6?",
+    "options": [
+      "A secure bank payment commitment guaranteeing the supplier receives payment upon presenting compliant shipping documents; parties shown: 1. Importer, 2. Issuing Bank, 3. Confirming Bank, 4. Supplier / Beneficiary.",
+      "An informal verbal promise between two buyers with no banks involved.",
+      "A customs tax paid only at the destination airport.",
+      "A shipping container size measurement."
+    ],
+    "correct_index": 0,
+    "explanation": "الاعتماد المستندي (L/C) تعهد بنكي يضمن للمورد استلام أمواله بشرط تقديم مستندات الشحن المطابقة، والأطراف الموضحة في المخطط هي: المستورد (Importer)، بنك الإصدار (Issuing Bank)، البنك المعزز (Confirming Bank)، والمورد/المستفيد (Supplier / Beneficiary)."
+  },
+  {
+    "question": "What do 'Irrevocable', 'Part shipment', and 'Clean copy' mean in L/C terminology in Lesson 6?",
+    "options": [
+      "غير قابل للإلغاء (لا يُعدّل دون موافقة جميع الأطراف) — الشحن المجزأ (تقسيم البضائع على دفعات) — نسخة مبيضة نظيفة تثبت خلو البضاعة والتغليف من العيوب",
+      "قابل للإلغاء من طرف واحد — شحن جوي فقط — فاتورة ضريبية متأخرة",
+      "تأمين بحري — رسوم جمركية — فحص طبي",
+      "عقد عمل — استقالة — مكافأة سنوية"
+    ],
+    "correct_index": 0,
+    "explanation": "في مصطلحات الاعتماد المستندي: 'Irrevocable' تعني غير قابل للإلغاء دون موافقة جميع الأطراف، 'Part shipment' تعني الشحن المجزأ على دفعات، و'Clean copy' تعني نسخة نظيفة تثبت سلامة البضاعة والتغليف دون عيوب."
+  },
+  {
+    "question": "How do 'FAS', 'FOB', 'CF', and 'CIF' differ in shipping terms and liability in Lesson 6?",
+    "options": [
+      "FAS (Free Alongside Ship): delivery alongside ship on quay (supplier responsible up to quay); FOB (Free On Board): delivery on board ship (liability transfers once loaded); CF (Cost of Freight): freight cost only; CIF (Cost, Insurance and Freight): includes cost, insurance, and freight to destination port.",
+      "All four mean the supplier pays zero costs and takes no responsibility until after customs clearance at the buyer's factory.",
+      "FAS means air freight only; CIF means no insurance is included.",
+      "FOB and CIF have identical cost and insurance coverage."
+    ],
+    "correct_index": 0,
+    "explanation": "في شروط الشحن والمسؤولية: FAS تسليم إلى جانب السفينة على الرصيف (مسؤولية المورد حتى الرصيف)، FOB تسليم على ظهر السفينة (تنتقل المسؤولية بمجرد التحميل بنجاح)، CF تكلفة الشحن الأساسية، وCIF تشمل الكلفة والتأمين والشحن إلى ميناء الوجهة."
+  },
+  {
+    "question": "What is the 'Bill of Lading (B/L)' according to Lesson 6?",
+    "options": [
+      "The key shipping document listing the goods that serves as a decisive document of title (بوليصة الشحن وتعتبر سند ملكية قاطع).",
+      "A bank interest rate table.",
+      "A list of hotel rooms for business travelers.",
+      "An employee performance review form."
+    ],
+    "correct_index": 0,
+    "explanation": "بوليصة الشحن (Bill of Lading / B/L) هي الوثيقة الأهم في الشحن؛ تتضمن قائمة البضائع وتُعد سند ملكية قاطعاً."
+  },
+  {
+    "question": "Which conditional formula is used for 'Win-Win Conditionals' (positive trading/bargaining: 'As long as / Provided that') in Lesson 6?",
+    "options": [
+      "(As long as / Provided that) + Subject + Simple Present, Subject + Will/Can + Base Verb",
+      "If + Subject + Simple Past, Subject + Would/Might/Could + Base Verb",
+      "If + Subject + Past Perfect, Subject + Would have + V3",
+      "Unless + Subject + Simple Past, Subject + Would + V0"
+    ],
+    "correct_index": 0,
+    "explanation": "لاستراتيجية المنفعة المتبادلة والمقايضة الإيجابية نستخدم: (As long as / Provided that) + مضارع بسيط، ثم فاعل + will/can + مصدر."
+  },
+  {
+    "question": "Which conditional formula represents 'The Hypothetical Pivot' (diplomatic probing/exploring possibilities without firm commitment) in Lesson 6?",
+    "options": [
+      "If + Subject + Simple Past, Subject + Would/Might/Could + Base Verb",
+      "If + Subject + Simple Present, Subject + Will + Base Verb",
+      "Unless + Subject + Simple Present, Subject + Will + Base Verb",
+      "If + Subject + won't + Base Verb, Subject + Will + Base Verb"
+    ],
+    "correct_index": 0,
+    "explanation": "لجس النبض التفاوضي واستكشاف الفرص بتباعد دبلوماسي دون التزام قاطع نستخدم الماضي البسيط في جملة الشرط مع would/might/could + مصدر في الجواب."
+  },
+  {
+    "question": "How do 'Unless' ('The Ultimatum') and 'If + won't / don't ... we will ...' ('The Hardball Refusal') function in negotiation in Lesson 6?",
+    "options": [
+      "'Unless' acts as a strict red line / deal-breaker replacing 'If... not' (e.g., 'Unless we come to an agreement by tonight, the deal is off'); 'If + won't/don't ... we will ...' is a strong threat to walk away or switch suppliers (e.g., 'If you won't agree, we will take our business elsewhere').",
+      "Both are soft polite greetings used only at the start of a meeting.",
+      "'Unless' means 'in addition to'; 'If you won't agree' means 'we gladly accept any price'.",
+      "Neither can be used in business negotiations."
+    ],
+    "correct_index": 0,
+    "explanation": "الأداة 'Unless' تحل محل (If... not) لرسم الخطوط الحمراء وكسر الصفقة عند عدم تحقق الشرط، بينما صيغة 'If + won't/don't ... we will ...' تُستخدم للتهديد المباشر بالانسحاب أو نقل الأعمال إلى مورد آخر."
+  }
+]

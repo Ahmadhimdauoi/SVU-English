@@ -1,0 +1,222 @@
+[
+  {
+    "question": "Which vocabulary word from Lesson 6 means 'أثر جانبي' (an unintended/secondary effect of a drug or treatment)?",
+    "options": [
+      "side effect",
+      "stadium",
+      "stand",
+      "umpire"
+    ],
+    "correct_index": 0,
+    "explanation": "المصطلح 'side effect' يعني (أثر جانبي)، بينما 'stadium' يعني (ملعب / استاد رياضي)، و'stand' يعني (مدرج)، و'umpire' يعني (حكم المباريات)."
+  },
+  {
+    "question": "What does the phrase 'take the matter up with someone' mean in Lesson 6 vocabulary?",
+    "options": [
+      "To ignore a problem completely",
+      "To discuss or deal with a matter/issue with someone",
+      "To leave a sports stadium early",
+      "To warn someone about an injury"
+    ],
+    "correct_index": 1,
+    "explanation": "العبارة 'take the matter up with someone' تعني (يناقش الأمر مع شخص أو يطرحه للمعالجة معه)."
+  },
+  {
+    "question": "Match the vocabulary words from Lesson 6 with their meanings: 'suicidal', 'transexual', and 'umpire'.",
+    "options": [
+      "ذو ميول انتحارية / متحول جنسياً / حكم المباريات",
+      "مدرج / ملعب / يُحذر",
+      "أثر جانبي / غير عادل / يناقش الأمر",
+      "حكم المباريات / ذو ميول انتحارية / غير عادل"
+    ],
+    "correct_index": 0,
+    "explanation": "حسب مفردات الوحدة السادسة: 'suicidal' تعني (ذو ميول انتحارية)، و'transexual' تعني (متحول جنسياً)، و'umpire' تعني (حكم المباريات)."
+  },
+  {
+    "question": "Which connectors must be followed by a FULL CLAUSE [Subject + Verb]?",
+    "options": [
+      "due to, because of, on account of",
+      "because, since",
+      "results in, leads to",
+      "causes, brings about"
+    ],
+    "correct_index": 1,
+    "explanation": "حسب مصفوفة أدوات الربط، الأداتان (because و since - وهي أكثر رسمية) يتبعهما دائماً جملة كاملة تحتوي على فاعل صريح وفعل [Clause: Subject + Verb]، مثل: 'because / since she took so many drugs'."
+  },
+  {
+    "question": "Which connectors act like prepositions and must be followed by a NOUN or V-ING phrase rather than a full clause?",
+    "options": [
+      "because, since",
+      "due to, because of, on account of (informal)",
+      "causes, brings about",
+      "when, after"
+    ],
+    "correct_index": 1,
+    "explanation": "الأدوات (due to, because of, on account of - وتُعد غير رسمية) تعمل كحروف جر ويتبعها شبه جملة [Noun / V-ing] فقط دون فاعل وفعل مستقلين، مثل: 'because of / due to / on account of taking drugs' أو 'the drugs'."
+  },
+  {
+    "question": "Complete the sentence: 'Heidi had to give up sport ______ she took so many drugs.'",
+    "options": [
+      "due to",
+      "because of",
+      "because",
+      "on account of"
+    ],
+    "correct_index": 2,
+    "explanation": "ما بعد الفراغ هو جملة كاملة تضم فاعلاً (she) وفعلاً (took)، لذلك نستخدم أداة الجملة الكاملة 'because' (أو 'since') وليس أدوات شبه الجملة."
+  },
+  {
+    "question": "Complete the sentence: 'Heidi had to give up sport ______ taking drugs / the drugs.'",
+    "options": [
+      "because",
+      "since",
+      "because of",
+      "results in"
+    ],
+    "correct_index": 2,
+    "explanation": "ما بعد الفراغ هو صيغة (-ing: taking drugs) أو اسم (the drugs) وليس جملة كاملة، لذا نستخدم أداة شبه الجملة مثل 'because of' (أو 'due to' أو 'on account of')."
+  },
+  {
+    "question": "Which verbs move in the ACTIVE direction from [Cause] -> [Result]?",
+    "options": [
+      "causes / brings about",
+      "is caused by / results from",
+      "because / since",
+      "due to / on account of"
+    ],
+    "correct_index": 0,
+    "explanation": "الأفعال (causes / brings about) تتجه من السبب نحو النتيجة في صيغة المبني للمعلوم: [Cause] + causes/brings about + [Result]، مثل: 'Excessive training brought about physical collapse.'"
+  },
+  {
+    "question": "What happens to the direction of the sentence when using the passive structure 'is/was caused by'?",
+    "options": [
+      "It goes from Cause to Result.",
+      "It reverses the direction completely: [Result] + is caused by + [Cause].",
+      "It requires a to-infinitive after 'by'.",
+      "It turns the sentence into a question."
+    ],
+    "correct_index": 1,
+    "explanation": "فخ المبني للمجهول (Passive Trap): حرف الجر (by) في 'is/was caused by' يعكس اتجاه الجملة تماماً بحيث نبدأ بالنتيجة ثم السبب: [Result] + is caused by + [Cause]."
+  },
+  {
+    "question": "Which verbs of result push the sentence forward toward [Result: Noun / V-ing]?",
+    "options": [
+      "results in / leads to",
+      "is caused by / because of",
+      "since / on account of",
+      "due to / because"
+    ],
+    "correct_index": 0,
+    "explanation": "أفعال النتيجة (results in / leads to) تدفع الجملة دائماً للأمام من السبب نحو النتيجة (اسم أو V-ing)، مثل: 'Exercising 10 hours a day leads to physical problems.'"
+  },
+  {
+    "question": "According to the 'Looking Right' exam strategy, what should you choose if directly to the right of the blank you see a Subject + Explicit Verb (e.g., 'she took')?",
+    "options": [
+      "Due to / Because of / On account of",
+      "Because / Since",
+      "Leads to / Results in",
+      "Caused by"
+    ],
+    "correct_index": 1,
+    "explanation": "باستراتيجية 'النظر يميناً': إذا وجدت بعد الفراغ مباشرة فاعلاً صريحاً + فعلاً صريحاً (جملة كاملة)، فاختر أداة الجملة الكاملة 'Because' أو 'Since'."
+  },
+  {
+    "question": "According to the 'Looking Right' strategy, what should you choose if directly to the right of the blank you see (The + Noun) or a standalone V-ing without a following main verb?",
+    "options": [
+      "Because / Since",
+      "Due to / Because of / On account of",
+      "Because she",
+      "Since they"
+    ],
+    "correct_index": 1,
+    "explanation": "إذا وجدت يمين الفراغ اسماً (مثل The + Noun) أو فعلاً ينتهي بـ (-ing) دون فعل رئيسي لاحق يشكل جملة كاملة، فاختر أداة شبه الجملة: 'Due to'، 'Because of'، أو 'On account of'."
+  },
+  {
+    "question": "According to the 'Preposition Hack' in Lesson 6, what answers are usually triggered if the blank is immediately followed by 'in' versus 'by'?",
+    "options": [
+      "Followed by 'in' -> usually 'result'; Followed by 'by' -> usually 'caused'",
+      "Followed by 'in' -> usually 'caused'; Followed by 'by' -> usually 'result'",
+      "Both always take 'because of'",
+      "Both always take 'since'"
+    ],
+    "correct_index": 0,
+    "explanation": "حيلة حروف الجر (Preposition Hack): إذا جاء بعد الفراغ حرف الجر (in) فغالباً الإجابة هي 'result' (كما في results in)، وإذا جاء بعده (by) فغالباً الإجابة هي 'caused' (كما في caused by)."
+  },
+  {
+    "question": "Which transformation correctly expresses the same cause-and-effect idea ('...she changed sex') using a noun phrase after 'Due to'?",
+    "options": [
+      "Due to she had taken hormone pills, she changed sex.",
+      "Due to the hormone pills, she changed sex.",
+      "Due to taking hormone pills she had, she changed sex.",
+      "Due to because she took hormone pills, she changed sex."
+    ],
+    "correct_index": 1,
+    "explanation": "في المرونة الهندسية (Structural Transformation)، الفكرة تبقى واحدة لكن الأداة تتغير حسب البنية النحوية: مع الاسم (the hormone pills) نستخدم 'Due to the hormone pills, ...'."
+  },
+  {
+    "question": "Practice Exercise 1: 'Many athletes get injuries ______ hard physical training.'",
+    "options": [
+      "because",
+      "due to",
+      "since",
+      "results in"
+    ],
+    "correct_index": 1,
+    "explanation": "العبارة 'hard physical training' هي شبه جملة اسمية (Noun Phrase) ولا تحتوي على فاعل وفعل صريحين، لذا نستبعد (because و since) ونختار 'due to'."
+  },
+  {
+    "question": "Practice Exercise 2 (Direction Trap): 'Heidi's problem was ______ taking too many drugs.'",
+    "options": [
+      "caused by",
+      "lead to",
+      "result in",
+      "bring about"
+    ],
+    "correct_index": 0,
+    "explanation": "الجملة تبدأ بالنتيجة (Heidi's problem) وتنتهي بالسبب (taking too many drugs)، مع وجود الفعل المساعد (was) الذي يؤكد صيغة المبني للمجهول العكسية، لذا الإجابة الصحيحة هي 'caused by'."
+  },
+  {
+    "question": "Practice Exercise 3 (Subject Trick): '______ she took so many drugs, Heidi had to give up sport.'",
+    "options": [
+      "Because of",
+      "On account of",
+      "Since",
+      "Due to"
+    ],
+    "correct_index": 2,
+    "explanation": "خدعة الفاعل: العبارة 'she took so many drugs' جملة كاملة تضم فاعلاً (she) وفعلاً (took). الأدوات (Because of / On account of / Due to) لا تُتبع بضمير فاعل وجملة كاملة، لذا الخيار الصحيح هو 'Since'."
+  },
+  {
+    "question": "Practice Exercise 4 (Phrasal/Cause Verbs): 'The desire to win competitions ______ doping.'",
+    "options": [
+      "brings about",
+      "results from",
+      "is caused by",
+      "because of"
+    ],
+    "correct_index": 0,
+    "explanation": "الرغبة في الفوز هي السبب، وتعاطي المنشطات (doping) هو النتيجة. الفعل 'brings about' يعني (يُسبب) ويتجه من السبب إلى النتيجة، بينما (results from و is caused by) يسيران في الاتجاه المعاكس."
+  },
+  {
+    "question": "According to 'The Final Blueprint' of Lesson 6, which pairing is completely accurate?",
+    "options": [
+      "Because / Since <-- [Subject + Verb]; Due to / Because of / On account of <-- [Noun / V-ing]",
+      "Because / Since <-- [Noun / V-ing]; Due to / Because of / On account of <-- [Subject + Verb]",
+      "is caused by moves from Cause -> Result",
+      "leads to moves from Result -> Cause"
+    ],
+    "correct_index": 0,
+    "explanation": "حسب المخطط النهائي للوحدة السادسة: (Because / Since) تأتي مع [فاعل + فعل]، و(Due to / Because of / On account of) تأتي مع [اسم / V-ing]، بينما (causes / brings about / leads to / results in) تتجه من السبب للنتيجة، و(is caused by) تعكس الاتجاه من النتيجة للسبب."
+  },
+  {
+    "question": "Choose the grammatically valid sentence expressing cause and result:",
+    "options": [
+      "The need to win competitions results in athletes taking drugs.",
+      "The need to win competitions results in athletes to take drugs.",
+      "Because of she was tired, she went to bed early.",
+      "Since the rain, the match was postponed."
+    ],
+    "correct_index": 0,
+    "explanation": "الجملة الأولى صحيحة تماماً لأن 'results in' يتبعها اسم أو صيغة (V-ing: taking drugs) للدلالة على النتيجة. أما الجملة الثالثة فاستخدمت 'Because of' قبل جملة كاملة، والرابعة استخدمت 'Since' قبل اسم مفرد (the rain)."
+  }
+]

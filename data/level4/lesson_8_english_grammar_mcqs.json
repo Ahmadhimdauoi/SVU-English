@@ -1,0 +1,200 @@
+[
+  {
+    "question": "What is the main structural goal of using Passive Voice versus Nominalisation in academic writing?",
+    "options": [
+      "Passive Voice shifts focus and hides/de-emphasizes the doer; Nominalisation condenses meaning by reducing verbs and turning actions into static noun concepts.",
+      "Passive Voice reduces verbs into nouns; Nominalisation shifts focus to the doer of the action.",
+      "Both have the exact same structural effect and replace all nouns with verbs.",
+      "Passive Voice is only used in informal speech; Nominalisation is only used in questions."
+    ],
+    "correct_index": 0,
+    "explanation": "المبني للمجهول (Passive Voice) يهدف إلى تغيير بؤرة الاهتمام (Focus Shift) وإخفاء أو تقليل أهمية 'من' قام بالفعل للتركيز على 'ماذا' حدث. أما النَّوْمَنَة (Nominalisation) فتهدف إلى التكثيف والاختصار (Meaning Condensation) عبر تقليل عدد الأفعال وتحويل الحركة إلى مفاهيم اسمية ثابتة."
+  },
+  {
+    "question": "Which passive formula correctly corresponds to Present/Past Continuous (is/was + V-ing)?",
+    "options": [
+      "is/are/was/were + V3",
+      "is/are/was/were + being + V3",
+      "has/have/had + been + V3",
+      "Modal + be + V3"
+    ],
+    "correct_index": 1,
+    "explanation": "حسب مصفوفة المبني للمجهول، فإن صيغة المبني للمجهول للأزمنة المستمرة (Present / Past Continuous) هي: [is/are/was/were + being + V3]، مثل: 'Traffic was being regulated.'"
+  },
+  {
+    "question": "Which passive formula correctly corresponds to Present/Past Perfect (has/had + V3)?",
+    "options": [
+      "has/have/had + been + V3",
+      "is/are/was/were + being + V3",
+      "Modal + have been + V3",
+      "is/are/was/were + V3"
+    ],
+    "correct_index": 0,
+    "explanation": "صيغة المبني للمجهول للأزمنة التامة (Present / Past Perfect) هي: [has/have/had + been + V3]، مثل: 'The patent has been given.'"
+  },
+  {
+    "question": "Transform into Passive Voice (Modal): 'They must tell John.'",
+    "options": [
+      "John must told.",
+      "John must be told.",
+      "John must have told.",
+      "John must being told."
+    ],
+    "correct_index": 1,
+    "explanation": "مع الأفعال الناقصة (Modals مثل must/can) في الحاضر/المستقبل نطبق قاعدة [Modal + be + V3] ليصبح المفعول به (John) هو الفاعل: 'John must be told.'"
+  },
+  {
+    "question": "Which sentence correctly demonstrates a Past Modal in the Passive Voice ([Modal + have been + V3])?",
+    "options": [
+      "John must have been told.",
+      "John must have told.",
+      "John must be telling.",
+      "The telephone was inventing by Bell."
+    ],
+    "correct_index": 0,
+    "explanation": "لصياغة الأفعال الناقصة في الماضي بصيغة المبني للمجهول نستخدم: [Modal + have been + V3]، مثل: 'John must have been told.'"
+  },
+  {
+    "question": "When an active verb takes two objects (like 'give, tell, send'), as in 'The United States gave [the patent] to [Bell]', which two passive paths are possible?",
+    "options": [
+      "Path A (focus on recipient): 'Bell was given the patent by the United States.' OR Path B (focus on thing): 'The patent was given to Bell by the United States.'",
+      "Only one path is possible and 'to' must be removed.",
+      "Neither object can become the subject of the passive sentence.",
+      "Only Present Continuous can be used with two objects."
+    ],
+    "correct_index": 0,
+    "explanation": "الأفعال التي تأخذ مفعولين (مثل give, tell, send) تتيح مسارين للمبني للمجهول بحسب الاسم الذي نريد تسليط الضوء عليه في صدارة الجملة: إما البدء بالمستلم (Bell was given the patent...) وهو المسار الشائع، أو البدء بالشيء (The patent was given to Bell...)."
+  },
+  {
+    "question": "What is the formula and academic purpose of 'Anticipatory It' ('It + Passive Verb + that + Clause')?",
+    "options": [
+      "It + passive verb (is said / was believed) + that + clause; used with reporting/belief verbs (believe, estimate, report, say) to avoid naming the agent and create an objective academic tone.",
+      "It + active verb + to-infinitive; used to ask direct questions.",
+      "It + V-ing + noun; used only for informal commands.",
+      "It + has + V3; used to replace all adjectives."
+    ],
+    "correct_index": 0,
+    "explanation": "المبني للمجهول الاستباقي (Anticipatory It) يتبع الصيغة [It + Passive Verb (is said/was believed) + that + Clause] مع أفعال الإدراك والقول (believe, estimate, report, say) لإضفاء موضوعية وأسلوب أكاديمي دون ذكر الفاعل، مثل: 'It is believed that eco-tourism protects natural resources.'"
+  },
+  {
+    "question": "When should you use 'It was believed that...' instead of 'It is believed that...'?",
+    "options": [
+      "When the belief was held in the past and has changed or no longer holds now.",
+      "Whenever the sentence contains a plural noun.",
+      "Only in exclamation sentences.",
+      "When describing a permanent scientific law today."
+    ],
+    "correct_index": 0,
+    "explanation": "إذا كان الاعتقاد في الماضي وتغير الآن (أو نُقل في إطار ماضٍ)، نستخدم صيغة الماضي 'It was believed...'."
+  },
+  {
+    "question": "Compare the Active and Passive Causative in Lesson 8: 'I had him wash my car.' vs. 'I had my car ______.'",
+    "options": [
+      "washed",
+      "wash",
+      "washing",
+      "to wash"
+    ],
+    "correct_index": 0,
+    "explanation": "في السببية المبنية للمعلوم نذكر الشخص المنفذ متبوعاً بالمصدر المجرد (I had him wash my car)، بينما في السببية المبنية للمجهول نبدأ بالشيء المفعول به متبوعاً بالتصريف الثالث (V3): 'I had my car washed.'"
+  },
+  {
+    "question": "How is the active perception sentence 'They saw him washing the car' transformed into the Passive Voice?",
+    "options": [
+      "He was seen washing the car.",
+      "He was seen wash the car.",
+      "Washing the car was saw him.",
+      "He seen washing the car."
+    ],
+    "correct_index": 0,
+    "explanation": "مع أفعال الإدراك (Perception Verbs مثل see, watch, hear) الدالة على نشاط تمت ملاحظته أثناء حدوثه (-ing)، نحول الفعل إلى مبني للمجهول (was/were seen/heard/watched) وتبقى صيغة (V-ing) كما هي: 'He was seen washing the car.'"
+  },
+  {
+    "question": "Which formula represents the 'Master Equation' of Nominalisation in Lesson 8?",
+    "options": [
+      "[V-ing / Noun (Cause)] + [means / results in / leads to] + [Noun (Result)]",
+      "[Subject + will + be + V-ing] + [because] + [Subject + V2]",
+      "[Have + Object + V0] + [if] + [Subject + V1]",
+      "[Wh-word + Auxiliary + Subject + Verb]"
+    ],
+    "correct_index": 0,
+    "explanation": "المعادلة الأساسية لصياغة الجملة الاسمية (Nominalisation) هي: [V-ing / Noun (السبب)] + [means / results in / leads to] + [Noun (النتيجة)]، لتحويل الأفعال الحركية إلى بنية اسمية مكثفة."
+  },
+  {
+    "question": "What are the three engineering steps to nominalise a cause-and-effect sentence like 'She succeeded because she worked hard'?",
+    "options": [
+      "1) Turn the cause verb into a gerund/noun (worked hard -> Hard work), 2) Replace the link/conjunction (because -> meant), 3) Turn the result verb into a noun (succeeded -> success) -> 'Hard work meant success for her.'",
+      "1) Add more modal verbs, 2) Remove all nouns, 3) Turn every noun into a question.",
+      "1) Change to passive with 'by', 2) Add 'was' before every verb, 3) Keep 'because' unchanged.",
+      "1) Convert to future continuous, 2) Add 'not' at the start, 3) Use 'who'."
+    ],
+    "correct_index": 0,
+    "explanation": "خطوات هندسة الجملة الاسمية هي: 1) تحويل السبب إلى اسم أو مصدر (V-ing/Noun)، 2) استبدال أداة الربط/الشرط بفعل يدل على النتيجة (مثل means / results in / leads to / meant)، 3) تحويل النتيجة إلى اسم (Noun)."
+  },
+  {
+    "question": "Nominalise the raw sentence: 'If you read more books, your vocabulary will increase.'",
+    "options": [
+      "Reading more books means an increase in your vocabulary.",
+      "If reading more books, vocabulary increasing.",
+      "More books were read by you for increasing.",
+      "Your vocabulary was increased when you read."
+    ],
+    "correct_index": 0,
+    "explanation": "في مثال النومنة بالدرس: نختزل الجملة ذات الفعلين غير الرسمية إلى جملة اسمية رسمية ذات فعل ربط واحد: 'Reading more books means an increase in your vocabulary.'"
+  },
+  {
+    "question": "Nominalise the sentence: 'If you reduce energy use, you will lower greenhouse gas emissions.'",
+    "options": [
+      "Reducing energy use means a reduction in greenhouse gas emissions.",
+      "Reduce energy use is lowering greenhouse gas emissions.",
+      "Because energy use reduced, emissions lowering.",
+      "Greenhouse gas emissions were reduced by you."
+    ],
+    "correct_index": 0,
+    "explanation": "نحوّل الفعل الأول (reduce) إلى مصدر (Reducing)، ونستبدل (If... will) بـ (means)، ونحوّل (lower... emissions) إلى الاسم المركب (a reduction in greenhouse gas emissions)."
+  },
+  {
+    "question": "Nominalise the sentence: 'Because we burned less fossil fuels, carbon dioxide emissions dropped.'",
+    "options": [
+      "Burning less fossil fuels resulted in a drop in carbon dioxide emissions.",
+      "Burn less fossil fuels cause drop in emissions.",
+      "Carbon dioxide emissions were dropping because of we burned.",
+      "Burning less fossil fuels, emissions drop."
+    ],
+    "correct_index": 0,
+    "explanation": "نحوّل السبب إلى (Burning less fossil fuels)، ونربط بـ (resulted in)، ونحوّل النتيجة (dropped) إلى اسم (a drop in carbon dioxide emissions)."
+  },
+  {
+    "question": "Which academic vocabulary item from Lesson 8 means 'وصمة عيب' (a mark of disgrace/shame associated with a particular circumstance or quality)?",
+    "options": [
+      "Stigma",
+      "Prosperity",
+      "Accomplishment",
+      "Inadequate"
+    ],
+    "correct_index": 0,
+    "explanation": "كلمة 'Stigma' تعني (وصمة عيب / وصمة اجتماعية)، بينما 'Prosperity' تعني (الازدهار)، و'Accomplishment' تعني (إنجاز)، و'Inadequate' تعني (غير كافٍ)."
+  },
+  {
+    "question": "Match the academic terms from Lesson 8 with their meanings: 'Prosperity', 'Accomplishment', and 'Inadequate'.",
+    "options": [
+      "الازدهار / إنجاز / غير كافٍ",
+      "أثر / موارد طبيعية / عالمي",
+      "شديد / مبهر / متوقع",
+      "وصمة عيب / مناخ / سريع"
+    ],
+    "correct_index": 0,
+    "explanation": "حسب معجم الكاتب الأكاديمي في الدرس: 'Prosperity' تعني (الازدهار)، و'Accomplishment' تعني (إنجاز)، و'Inadequate' تعني (غير كافٍ)."
+  },
+  {
+    "question": "Which words from Lesson 8 belong to the 'Impact & Resources' or 'Size & Description' academic vocabulary groups?",
+    "options": [
+      "Impact, Natural resources, Global, Extreme, Imposing",
+      "Stigma, Accomplishment, Prosperity",
+      "Walk, Run, Eat, Sleep",
+      "Often, Seldom, Never, Always"
+    ],
+    "correct_index": 0,
+    "explanation": "الكلمات (Impact, Natural resources, Global, Extreme, Imposing) واردة ضمن مجموعتي (التأثير والموارد) و(الحجم والوصف) في معجم الكاتب الأكاديمي في نهاية الدرس."
+  }
+]

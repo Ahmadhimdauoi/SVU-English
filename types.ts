@@ -6,12 +6,30 @@ export interface Question {
   options: string[];
   answer: string;
   explanation?: string; // Optional explanation in Arabic
+  topic?: string; // Optional lesson/topic label
 }
 
 export interface TestInfo {
   id: string;
   title: string;
+  description?: string;
   questions: Question[];
+}
+
+export type QuizMode = 'exam' | 'study';
+
+export interface QuizSettings {
+  mode: QuizMode;
+  shuffleQuestions: boolean;
+  shuffleOptions: boolean;
+  questionLimit?: number;
+}
+
+export interface SavedTestProgress {
+  bestPercentage: number;
+  lastPercentage: number;
+  attempts: number;
+  lastCompletedAt: string;
 }
 
 export interface LevelInfo {

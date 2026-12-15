@@ -1,9 +1,11 @@
 import React, { useState, useCallback, useMemo, useEffect } from "react";
-import { TestState, TestResult, Question, TestInfo, LevelInfo } from "./types";
+import { TestState, TestResult, Question, TestInfo, LevelInfo, QuizSettings } from "./types";
 import WelcomeScreen from "./components/WelcomeScreen";
 import TestSelection from "./components/TestSelection";
 import Quiz from "./components/Quiz";
 import Results from "./components/Results";
+import { prepareQuizQuestions } from "./data/helpers";
+import { saveTestProgress } from "./utils/storage";
 
 // Level configurations and tests
 import { level1Tests } from "./data/level1/level1";
@@ -19,6 +21,11 @@ const App: React.FC = () => {
   const [testResult, setTestResult] = useState<TestResult | null>(null);
   const [selectedLevelId, setSelectedLevelId] = useState<number | null>(null);
   const [selectedTest, setSelectedTest] = useState<TestInfo | null>(null);
+  const [quizSettings, setQuizSettings] = useState<QuizSettings>({
+    mode: "exam",
+    shuffleQuestions: false,
+    shuffleOptions: true,
+  });
 
   const levelsData: Record<number, LevelInfo> = useMemo(() => ({
     1: { id: 1, title: "Level 1", desc: "Elementary", tests: level1Tests },
@@ -65,14 +72,19 @@ const App: React.FC = () => {
     updateUrl(levelId, null);
   }, [updateUrl]);
 
-  const startTest = useCallback((test: TestInfo) => {
+  const startTest = useCallback((test: TestInfo, questionLimit?: number) => {
     setSelectedTest(test);
-    setActiveQuestions(test.questions);
+    setActiveQuestions(
+      prepareQuizQuestions(test.questions, {
+        ...quizSettings,
+        questionLimit,
+      })
+    );
     setAppState("QUIZ");
     if (selectedLevelId) {
       updateUrl(selectedLevelId, test.id);
     }
-  }, [selectedLevelId, updateUrl]);
+  }, [selectedLevelId, quizSettings, updateUrl]);
 
   const resetToWelcome = useCallback(() => {
     setSelectedLevelId(null);
@@ -111,7 +123,9 @@ const App: React.FC = () => {
             const test = levelData.tests.find((t) => t.id === testId);
             if (test) {
               setSelectedTest(test);
-              setActiveQuestions(test.questions);
+              setActiveQuestions(
+                prepareQuizQuestions(test.questions, { shuffleOptions: true })
+              );
               setAppState("QUIZ");
               return;
             }
@@ -144,7 +158,8 @@ const App: React.FC = () => {
       }
     });
 
-    const percentage = Math.round((score / activeQuestions.length) * 100);
+    const total = activeQuestions.length;
+    const percentage = total > 0 ? Math.round((score / total) * 100) : 0;
 
     let grade = "Elementary";
     if (percentage >= 85) grade = "Advanced";
@@ -152,9 +167,13 @@ const App: React.FC = () => {
     else if (percentage >= 50) grade = "Intermediate";
     else if (percentage >= 30) grade = "Pre-Intermediate";
 
+    if (selectedLevelId && selectedTest) {
+      saveTestProgress(selectedLevelId, selectedTest.id, percentage);
+    }
+
     setTestResult({
       score,
-      total: activeQuestions.length,
+      total,
       percentage,
       grade,
       userAnswers,
@@ -193,15 +212,22 @@ const App: React.FC = () => {
         )}
         {appState === "TEST_SELECTION" && selectedLevelId && (
           <TestSelection
+            levelId={selectedLevelId}
             levelTitle={levelsData[selectedLevelId].title}
             levelDesc={levelsData[selectedLevelId].desc}
             tests={levelsData[selectedLevelId].tests}
+            quizSettings={quizSettings}
+            onChangeSettings={setQuizSettings}
             onSelectTest={startTest}
             onBack={resetToWelcome}
           />
         )}
         {appState === "QUIZ" && (
-          <Quiz questions={activeQuestions} onComplete={completeTest} />
+          <Quiz
+            questions={activeQuestions}
+            mode={quizSettings.mode}
+            onComplete={completeTest}
+          />
         )}
         {appState === "RESULTS" && testResult && (
           <Results
