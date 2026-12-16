@@ -24,6 +24,7 @@ const errors = [];
 for (const filePath of jsonFiles) {
   const relPath = path.relative(process.cwd(), filePath);
   const isNewFormatLevel =
+    relPath.startsWith(path.join('data', 'level1')) ||
     relPath.startsWith(path.join('data', 'level4')) ||
     relPath.startsWith(path.join('data', 'level5'));
 

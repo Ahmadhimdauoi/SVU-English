@@ -1,0 +1,332 @@
+[
+  {
+    "question": "In Lesson 7 (Level 1), what is the job title for someone who studied 'Journalism' ('الصحافة')?",
+    "options": [
+      "Journalist (صحفي)",
+      "Journaler",
+      "Journalismist",
+      "Journalician"
+    ],
+    "correct_index": 0,
+    "explanation": "التخصص هو 'Journalism' (الصحافة) والمهنة هي 'Journalist' (صحفي)."
+  },
+  {
+    "question": "What is the job title for someone who studied 'Accounting' ('المحاسبة') in Lesson 7?",
+    "options": [
+      "Accountant (محاسب)",
+      "Accountist",
+      "Accounter",
+      "Accountician"
+    ],
+    "correct_index": 0,
+    "explanation": "التخصص هو 'Accounting' (المحاسبة) والمهنة هي 'Accountant' (محاسب)."
+  },
+  {
+    "question": "What is the job title for someone who studied 'Physics' ('الفيزياء') in Lesson 7?",
+    "options": [
+      "Physicist (عالم فيزياء)",
+      "Physicer",
+      "Physician",
+      "Physicant"
+    ],
+    "correct_index": 0,
+    "explanation": "التخصص هو 'Physics' (الفيزياء) والمهنة هي 'Physicist' (عالم فيزياء)."
+  },
+  {
+    "question": "What is the job title for someone who studied 'Economics' ('الاقتصاد') in Lesson 7?",
+    "options": [
+      "Economist (اقتصادي / خبير اقتصادي)",
+      "Economer",
+      "Economant",
+      "Economicist"
+    ],
+    "correct_index": 0,
+    "explanation": "التخصص هو 'Economics' (الاقتصاد) والمهنة هي 'Economist' (اقتصادي)."
+  },
+  {
+    "question": "What do 'Civil engineer', 'Programmer', and 'Bank teller' mean in Lesson 7?",
+    "options": [
+      "مهندس مدني — مبرمج — صرّاف بنك",
+      "طبيب أسنان — طيار — صحفي",
+      "محاسب — عالم فيزياء — اقتصادي",
+      "مدير مطعم — سائق — معلم"
+    ],
+    "correct_index": 0,
+    "explanation": "من المهن في الدرس السابع: Civil engineer (مهندس مدني)، Programmer (مبرمج)، وBank teller (صرّاف بنك)."
+  },
+  {
+    "question": "What do 'Challenging', 'Accurate', 'Secure', and 'Rough' mean in Lesson 7's workplace adjectives?",
+    "options": [
+      "فيه تحدٍّ / يتطلب جهداً — دقيق — آمن/مستقر — قاسي/صعب",
+      "ممل — عشوائي — خطير — سهل جداً",
+      "رخيص — قديم — مزدحم — بارد",
+      "سريع — قصير — نظيف — هادئ"
+    ],
+    "correct_index": 0,
+    "explanation": "صفات بيئة العمل في الدرس السابع: Challenging (فيه تحدٍّ)، Accurate (دقيق)، Secure (آمن/مستقر)، وRough (قاسي/صعب)."
+  },
+  {
+    "question": "What do 'Vacancy' and 'Resume' mean in Lesson 7?",
+    "options": [
+      "شاغر وظيفي — السيرة الذاتية",
+      "راتب شهري — إجازة",
+      "مكتب — حاسوب",
+      "عقد عمل — استقالة"
+    ],
+    "correct_index": 0,
+    "explanation": "'Vacancy' تعني (شاغر / وظيفة شاغرة) و'Resume' تعني (السيرة الذاتية)."
+  },
+  {
+    "question": "What is the difference between 'Full-time' and 'Part-time' in Lesson 7?",
+    "options": [
+      "Full-time: دوام كامل | Part-time: دوام جزئي",
+      "Full-time: عمل ليلي | Part-time: عمل في العطلة فقط",
+      "Full-time: بدون راتب | Part-time: براتب مضاعف",
+      "Both mean working from home."
+    ],
+    "correct_index": 0,
+    "explanation": "'Full-time' تعني (دوام كامل) و'Part-time' تعني (دوام جزئي)."
+  },
+  {
+    "question": "What do 'Bulletin board' and 'Experience' mean in Lesson 7?",
+    "options": [
+      "لوحة إعلانات — خبرة (عملية)",
+      "سبورة دراسية — شهادة ميلاد",
+      "بطاقة ائتمان — فاتورة",
+      "مقابلة عمل — مدير"
+    ],
+    "correct_index": 0,
+    "explanation": "'Bulletin board' تعني (لوحة إعلانات) و'Experience' تعني (خبرة)."
+  },
+  {
+    "question": "What do the workplace verbs 'Look for' and 'Find out' mean in Lesson 7?",
+    "options": [
+      "يبحث عن — يكتشف / يجد معلومة",
+      "يستقيل — يطرد",
+      "يؤجل — يلغي",
+      "يشتري — يبيع"
+    ],
+    "correct_index": 0,
+    "explanation": "'Look for' تعني (يبحث عن) و'Find out' تعني (يكتشف / يعرف)."
+  },
+  {
+    "question": "What do 'Solve' and 'Persuade' mean in Lesson 7?",
+    "options": [
+      "يحلّ (مشكلة) — يُقنع",
+      "يُعقّد — يرفض",
+      "ينتظر — يغادر",
+      "يطبخ — يقطع"
+    ],
+    "correct_index": 0,
+    "explanation": "'Solve' تعني (يحلّ) و'Persuade' تعني (يُقنع)."
+  },
+  {
+    "question": "How is the Past Continuous tense formed in affirmative sentences in Lesson 7?",
+    "options": [
+      "Subject + was / were + Verb(-ing)",
+      "Subject + did + Verb(-ing)",
+      "Subject + am / is / are + Verb(-ing)",
+      "Subject + was / were + base verb"
+    ],
+    "correct_index": 0,
+    "explanation": "الماضي المستمر يُصاغ بـ: [Subject + was/were + Verb(-ing)]."
+  },
+  {
+    "question": "Which subjects pair with 'was' vs. 'were' in the Past Continuous (Lesson 7)?",
+    "options": [
+      "I / He / She / It -> was + Verb(-ing) | You / We / They -> were + Verb(-ing)",
+      "I / You / We / They -> was | He / She / It -> were",
+      "All subjects use 'was'.",
+      "All subjects use 'were'."
+    ],
+    "correct_index": 0,
+    "explanation": "نستخدم 'was' مع (I, He, She, It) و'were' مع (You, We, They)."
+  },
+  {
+    "question": "How do you form a negative sentence in the Past Continuous in Lesson 7?",
+    "options": [
+      "Subject + wasn't / weren't + Verb(-ing) (e.g., 'They weren't working at midnight').",
+      "Subject + didn't + Verb(-ing).",
+      "Subject + wasn't / weren't + base verb.",
+      "Subject + not + was + Verb(-ing)."
+    ],
+    "correct_index": 0,
+    "explanation": "لنفي الماضي المستمر نضع 'not' بعد was/were: [wasn't / weren't + Verb(-ing)]."
+  },
+  {
+    "question": "How do you form a Yes/No question in the Past Continuous in Lesson 7?",
+    "options": [
+      "Was / Were + Subject + Verb(-ing)? (e.g., 'Was she sleeping at 11:00?')",
+      "Did + Subject + Verb(-ing)?",
+      "Was / Were + Subject + base verb?",
+      "Do + Subject + was + Verb(-ing)?"
+    ],
+    "correct_index": 0,
+    "explanation": "نقدم 'Was' أو 'Were' على الفاعل ويبقى الفعل بصيغة '-ing': 'Was she sleeping at 11:00?'."
+  },
+  {
+    "question": "How is a Wh- question structured in the Past Continuous in Lesson 7?",
+    "options": [
+      "Wh-word + was / were + Subject + Verb(-ing)? (e.g., 'What were you doing yesterday at 5 PM?')",
+      "Wh-word + did + Subject + Verb(-ing)?",
+      "Wh-word + Subject + was + base verb?",
+      "Was + Wh-word + Subject + Verb(-ing)?"
+    ],
+    "correct_index": 0,
+    "explanation": "التركيبة الصحيحة هي: [Wh-word + was/were + Subject + Verb(-ing)?]."
+  },
+  {
+    "question": "How does Lesson 7 contrast 'She was sleeping at 11:00 last night' vs. 'He woke up at 7:00 every day'?",
+    "options": [
+      "'was sleeping' (Past Continuous) describes an ongoing action in progress at a specific past time; 'woke up' (Simple Past) describes a short/finished or repeated past action.",
+      "Both describe actions happening right now.",
+      "'was sleeping' is a daily routine; 'woke up' is a future plan.",
+      "There is no difference in meaning."
+    ],
+    "correct_index": 0,
+    "explanation": "الماضي المستمر يصف حدثاً كان مستمراً في لحظة معينة بالماضي، بينما الماضي البسيط يصف حدثاً قصيراً منتهياً أو متكرراً في الماضي."
+  },
+  {
+    "question": "In Lesson 7's 'The Interruption' rule, which tense follows 'While'?",
+    "options": [
+      "Past Continuous (the longer ongoing background action).",
+      "Simple Past (the short interrupting action).",
+      "Simple Future ('will + verb').",
+      "Present Perfect."
+    ],
+    "correct_index": 0,
+    "explanation": "تتبع 'While' دائماً بالماضي المستمر (Past Continuous) الذي يعبر عن الحدث الأطول المستمر."
+  },
+  {
+    "question": "In Lesson 7's interruption sentences, which tense is used for the short action that interrupts the ongoing action?",
+    "options": [
+      "Simple Past (e.g., 'met', 'rang').",
+      "Past Continuous ('was meeting').",
+      "Present Continuous ('is ringing').",
+      "Future ('will ring')."
+    ],
+    "correct_index": 0,
+    "explanation": "الحدث القصير الذي يقطع الحدث المستمر يُصاغ في الماضي البسيط (Simple Past)."
+  },
+  {
+    "question": "When is a comma (,) required in a sentence with 'While' according to Lesson 7?",
+    "options": [
+      "When 'While' is at the beginning of the sentence ('While Carolina was working, she met a young man.').",
+      "When 'While' is in the middle of the sentence.",
+      "Never use a comma with 'While'.",
+      "Always put two commas around 'While' in the middle."
+    ],
+    "correct_index": 0,
+    "explanation": "تُوضع الفاصلة (,) بين الجملتين عندما تبدأ الجملة بـ 'While'، وتُحذف عندما تأتي 'while' في المنتصف."
+  },
+  {
+    "question": "Which sentence in Lesson 7 is punctuated correctly with 'while' in the middle?",
+    "options": [
+      "Carolina met a young man while she was working.",
+      "Carolina met a young man, while she was working.",
+      "Carolina was meeting a young man while she worked.",
+      "Carolina met a young man while she working."
+    ],
+    "correct_index": 0,
+    "explanation": "عندما تأتي 'while' في منتصف الجملة لا نضع فاصلة قبلها: 'Carolina met a young man while she was working.'."
+  },
+  {
+    "question": "Identify the background action and interrupting action in: 'While the manager was looking for the resume, the phone rang.'",
+    "options": [
+      "Background (long): 'was looking for the resume' | Interruption (short): 'the phone rang'",
+      "Background (long): 'the phone rang' | Interruption (short): 'was looking'",
+      "Both are short interrupting actions.",
+      "Both are future actions."
+    ],
+    "correct_index": 0,
+    "explanation": "البحث عن السيرة الذاتية ('was looking') هو الحدث المستمر في الخلفية، ورنين الهاتف ('rang') هو الحدث القصير القاطع."
+  },
+  {
+    "question": "Which sentence correctly uses Past Continuous in Lesson 7?",
+    "options": [
+      "The programmers were solving a rough bug at 9 PM yesterday.",
+      "The programmers was solving a rough bug at 9 PM yesterday.",
+      "The programmers were solve a rough bug at 9 PM yesterday.",
+      "The programmers did solving a rough bug."
+    ],
+    "correct_index": 0,
+    "explanation": "مع الفاعل الجمع 'The programmers' نستخدم 'were + Verb(-ing)': 'were solving'."
+  },
+  {
+    "question": "What does 'A challenging job' mean in Lesson 7?",
+    "options": [
+      "وظيفة فيها تحدٍّ وتتطلب مهارة وجهداً",
+      "وظيفة مملة وسهلة جداً",
+      "وظيفة بدون راتب",
+      "وظيفة مؤقتة ليوم واحد"
+    ],
+    "correct_index": 0,
+    "explanation": "'Challenging' تعني (فيه تحدٍّ / يتطلب مهارة واجتهاداً)."
+  },
+  {
+    "question": "What does 'An accurate accountant' mean in Lesson 7?",
+    "options": [
+      "محاسب دقيق (في حساباته)",
+      "محاسب بطيء",
+      "محاسب غاضب",
+      "محاسب متقاعد"
+    ],
+    "correct_index": 0,
+    "explanation": "'Accurate' تعني (دقيق)."
+  },
+  {
+    "question": "Where would you look to find a 'vacancy' posted at a university or company in Lesson 7?",
+    "options": [
+      "On the bulletin board",
+      "In a diving gear bag",
+      "At the dental clinic",
+      "In a ferry"
+    ],
+    "correct_index": 0,
+    "explanation": "تُعلّق إعلانات الوظائف الشاغرة ('vacancies') على لوحة الإعلانات ('bulletin board')."
+  },
+  {
+    "question": "What document do you submit when applying for a 'vacancy' in Lesson 7?",
+    "options": [
+      "Your resume",
+      "Your health insurance card",
+      "Your boarding pass",
+      "Your recipe"
+    ],
+    "correct_index": 0,
+    "explanation": "عند التقدم لوظيفة شاغرة ('vacancy') تقدم سيرتك الذاتية ('resume')."
+  },
+  {
+    "question": "Complete the sentence: 'I ___ a part-time job on the bulletin board when the manager called me.'",
+    "options": [
+      "was looking for",
+      "were looking for",
+      "looked for",
+      "am looking for"
+    ],
+    "correct_index": 0,
+    "explanation": "الحدث المستمر في الماضي مع 'I' يُصاغ بـ 'was looking for' قبل الحدث القاطع 'when the manager called me'."
+  },
+  {
+    "question": "What is the correct negative short answer to 'Were you working at 8 PM?' in Lesson 7?",
+    "options": [
+      "No, I wasn't.",
+      "No, I weren't.",
+      "No, I didn't.",
+      "No, I'm not."
+    ],
+    "correct_index": 0,
+    "explanation": "عند الإجابة بضمير المفرد 'I' عن سؤال في الماضي المستمر نستخدم 'No, I wasn't.'."
+  },
+  {
+    "question": "Which major/profession pair in Lesson 7 ends in '-ist' for the person?",
+    "options": [
+      "Journalism -> Journalist, Physics -> Physicist, Economics -> Economist",
+      "Accounting -> Accountist",
+      "Civil engineering -> Civil engineerist",
+      "Programming -> Programmerist"
+    ],
+    "correct_index": 0,
+    "explanation": "المهن التي تنتهي بـ '-ist' في الدرس السابع هي: Journalist وPhysicist وEconomist (بينما المحاسب هو Accountant)."
+  }
+]

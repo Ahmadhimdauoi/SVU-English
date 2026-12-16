@@ -1,0 +1,332 @@
+[
+  {
+    "question": "What are the three main uses of the Simple Present tense in Lesson 3 (Level 1)?",
+    "options": [
+      "Facts ('The sun rises in the morning'), habits/repeated actions ('I walk 30 mins a day'), and opinions ('I like rap music').",
+      "Actions happening right at this second only.",
+      "Completed actions yesterday only.",
+      "Future promises made spontaneously."
+    ],
+    "correct_index": 0,
+    "explanation": "يُستخدم الحاضر البسيط للحقائق الثابتة، والعادات والأفعال المتكررة، والآراء."
+  },
+  {
+    "question": "What is the Golden Rule for affirmative Simple Present verbs with 'He / She / It' in Lesson 3?",
+    "options": [
+      "Add '-s' (or '-es') to the base verb (e.g., 'She cooks well').",
+      "Use the base verb without '-s' ('She cook well').",
+      "Add '-ing' without 'is' ('She cooking well').",
+      "Add '-ed' to the verb."
+    ],
+    "correct_index": 0,
+    "explanation": "في الإثبات بالحاضر البسيط نضيف (-s) للفعل مع المفرد الغائب (He / She / It)، مثل: 'She cooks well.'."
+  },
+  {
+    "question": "Which verb form pairs with 'I / You / We / They' in affirmative Simple Present sentences in Lesson 3?",
+    "options": [
+      "Base verb (Verb 1) without '-s' (e.g., 'I cook well', 'They live together').",
+      "Verb + '-s' ('I cooks well').",
+      "Verb + '-ed' ('We cooked every day').",
+      "Am/is/are + Verb 1."
+    ],
+    "correct_index": 0,
+    "explanation": "مع الضمائر (I / You / We / They) نستخدم الفعل الأساسي (Verb 1) بدون إضافة (-s)."
+  },
+  {
+    "question": "How do 'Do' and 'Does' pair with pronouns in Lesson 3?",
+    "options": [
+      "I/You/We/They -> Do ('We do homework') | He/She/It -> Does ('She does cleaning').",
+      "He/She/It -> Do | I/You/We/They -> Does.",
+      "'Does' is used with all pronouns.",
+      "'Do' is used only with 'He' and 'She'."
+    ],
+    "correct_index": 0,
+    "explanation": "نستخدم 'Do' مع (I, You, We, They) و'Does' مع (He, She, It)."
+  },
+  {
+    "question": "How do 'Have' and 'Has' pair with pronouns in Lesson 3?",
+    "options": [
+      "I/You/We/They -> Have ('I have a problem') | He/She/It -> Has ('He has a problem').",
+      "He/She/It -> Have | I/You/We/They -> Has.",
+      "'Has' is used after 'doesn't' ('He doesn't has').",
+      "'Have' is only used in the past tense."
+    ],
+    "correct_index": 0,
+    "explanation": "في الإثبات نستخدم 'Have' مع (I, You, We, They) و'Has' مع (He, She, It)."
+  },
+  {
+    "question": "Which negative Simple Present sentence from Lesson 3 is grammatically correct?",
+    "options": [
+      "Ricky Jones doesn't have brothers.",
+      "Ricky Jones doesn't has brothers.",
+      "Ricky Jones don't have brothers.",
+      "Ricky Jones not has brothers."
+    ],
+    "correct_index": 0,
+    "explanation": "بعد 'doesn't' يعود الفعل إلى المصدر الأساسي 'have' وليس 'has': 'Ricky Jones doesn't have brothers.'."
+  },
+  {
+    "question": "How do you form a Yes/No question in the Simple Present in Lesson 3?",
+    "options": [
+      "Do / Does + Subject + base verb? (e.g., 'Does your father cook?').",
+      "Does + Subject + verb(-s)? ('Does your father cooks?').",
+      "Are + Subject + base verb? ('Are your father cook?').",
+      "Subject + Do/Does + verb?"
+    ],
+    "correct_index": 0,
+    "explanation": "السؤال بـ نعم/لا في الحاضر البسيط يتبع الصيغة: [Do/Does + Subject + Base Verb?]، مثل: 'Does your father cook?'."
+  },
+  {
+    "question": "Where is a Frequency Adverb normally placed relative to the main verb in Lesson 3?",
+    "options": [
+      "Between the Subject and the Main Verb: Subject + Frequency Adverb + Main Verb (e.g., 'I always tell my friends').",
+      "After the Main Verb: 'I tell always my friends'.",
+      "Only at the very end of the sentence.",
+      "Only after the object."
+    ],
+    "correct_index": 0,
+    "explanation": "الترتيب القياسي لظرف التكرار هو: [الفاعل + ظرف التكرار + الفعل الأساسي]، مثل: 'I always tell my friends.'."
+  },
+  {
+    "question": "Which frequency adverb represents 100% frequency in Lesson 3?",
+    "options": [
+      "Always",
+      "Usually",
+      "Sometimes",
+      "Rarely"
+    ],
+    "correct_index": 0,
+    "explanation": "'Always' تعني (دائماً) وتمثل نسبة تكرار 100%."
+  },
+  {
+    "question": "Which frequency adverbs represent approximately 80% and 70% frequency in Lesson 3?",
+    "options": [
+      "Usually / Generally (80%) and Often (70%)",
+      "Never (80%) and Rarely (70%)",
+      "Sometimes (80%) and Always (70%)",
+      "Seldom (80%) and Never (70%)"
+    ],
+    "correct_index": 0,
+    "explanation": "حسب مقياس التكرار في الدرس الثالث: Usually/Generally (عادة ~80%) وOften (غالباً ~70%)."
+  },
+  {
+    "question": "Which frequency adverbs represent low/zero frequency (10% and 0%) in Lesson 3?",
+    "options": [
+      "Seldom / Rarely (10%) and Never (0%)",
+      "Often (10%) and Usually (0%)",
+      "Always (10%) and Sometimes (0%)",
+      "Generally (10%) and Often (0%)"
+    ],
+    "correct_index": 0,
+    "explanation": "'Seldom / Rarely' تعني (نادراً ~10%) و'Never' تعني (إطلاقاً/أبداً 0%)."
+  },
+  {
+    "question": "What does 'Sometimes' represent on Lesson 3's frequency scale?",
+    "options": [
+      "أحياناً (حوالي 50%)",
+      "دائماً (100%)",
+      "أبداً (0%)",
+      "نادراً جداً (5%)"
+    ],
+    "correct_index": 0,
+    "explanation": "'Sometimes' تعني (أحياناً) وتمثل المنتصف (حوالي 50%)."
+  },
+  {
+    "question": "How does Lesson 3 contrast 'I walk 30 mins a day' vs. 'I am walking for 30 mins now'?",
+    "options": [
+      "'I walk 30 mins a day' (Simple Present) is a daily habit; 'I am walking for 30 mins now' (Present Continuous) is happening right now.",
+      "Both sentences mean the exact same thing.",
+      "'I walk 30 mins a day' is happening only at this second.",
+      "'I am walking for 30 mins now' is a permanent habit."
+    ],
+    "correct_index": 0,
+    "explanation": "الحاضر البسيط ('walk') يعبر عن عادة يومية متكررة، بينما الحاضر المستمر ('am walking') يعبر عن فعل يحدث الآن."
+  },
+  {
+    "question": "Which keywords pair with Simple Present vs. Present Continuous in Lesson 3?",
+    "options": [
+      "Simple Present: Always, Usually, Often, Every day | Present Continuous: Now, Right now, At the moment, Today",
+      "Simple Present: Right now, At the moment | Present Continuous: Every day, Always",
+      "Both use 'Yesterday' and 'Last week'",
+      "Neither tense uses time keywords"
+    ],
+    "correct_index": 0,
+    "explanation": "الكلمات الدالة على الحاضر البسيط: Always, Usually, Often, Every day؛ وعلى الحاضر المستمر: Now, Right now, At the moment, Today."
+  },
+  {
+    "question": "What is the difference between a 'Traditional family' and an 'Extended family' in Lesson 3?",
+    "options": [
+      "Traditional family: parents and children | Extended family: includes grandparents, uncles, aunts, cousins, and grandchildren.",
+      "Traditional family: only coworkers | Extended family: only neighbors.",
+      "Both terms mean unmarried friends.",
+      "Extended family means living completely alone."
+    ],
+    "correct_index": 0,
+    "explanation": "'Traditional family' هي العائلة التقليدية (الوالدان والأبناء)، بينما 'Extended family' هي العائلة الممتدة التي تشمل الأجداد والأعمام والعمات وأبناء العم والأحفاد."
+  },
+  {
+    "question": "What do 'Grandparents' and 'Grandchildren' mean in Lesson 3?",
+    "options": [
+      "الأجداد — الأحفاد",
+      "الأعمام — أبناء العم",
+      "الوالدان — الجيران",
+      "البالغون — غير المتزوجين"
+    ],
+    "correct_index": 0,
+    "explanation": "'Grandparents' تعني (الأجداد) و'Grandchildren' تعني (الأحفاد)."
+  },
+  {
+    "question": "What do 'Uncles/Aunts' and 'Cousins' mean in Lesson 3?",
+    "options": [
+      "الأعمام والعمات / الأخوال والخالات — أبناء العم / أبناء الخال",
+      "الأجداد — الأحفاد",
+      "الأشقاء — الوالدان",
+      "الأصدقاء — الزملاء"
+    ],
+    "correct_index": 0,
+    "explanation": "'Uncles/Aunts' تعني (الأعمام/الأخوال والعمات/الخالات) و'Cousins' تعني (أبناء العم/الخال)."
+  },
+  {
+    "question": "What does 'Homesick' mean in Lesson 3's Feelings & States vocabulary?",
+    "options": [
+      "يشعر بالحنين للوطن أو المنزل",
+      "مريض بالإنفلونزا",
+      "صارم وقاسي",
+      "غاضب جداً"
+    ],
+    "correct_index": 0,
+    "explanation": "كلمة 'Homesick' تعني (يشعر بالحنين للوطن أو المنزل)."
+  },
+  {
+    "question": "What does 'Strict' mean in Lesson 3?",
+    "options": [
+      "صارم / قاسي / متشدد",
+      "معتذر",
+      "مرح / لطيف",
+      "خجول"
+    ],
+    "correct_index": 0,
+    "explanation": "كلمة 'Strict' تعني (صارم / قاسي)."
+  },
+  {
+    "question": "What does 'Apologetic' mean in Lesson 3?",
+    "options": [
+      "معتذر / يبدي الأسف",
+      "متكبر",
+      "مشتاق",
+      "متزوج"
+    ],
+    "correct_index": 0,
+    "explanation": "كلمة 'Apologetic' تعني (معتذر)."
+  },
+  {
+    "question": "What does 'Cross-cultural' mean in Lesson 3?",
+    "options": [
+      "عابر للثقافات / بين ثقافات مختلفة",
+      "تقليدي جداً",
+      "محلي فقط",
+      "غير متزوج"
+    ],
+    "correct_index": 0,
+    "explanation": "'Cross-cultural' تعني (عابر للثقافات / يجمع بين ثقافات مختلفة)."
+  },
+  {
+    "question": "What does 'Matchmaker' mean in Lesson 3?",
+    "options": [
+      "وسيط الزواج / خاطبة",
+      "قائد الفريق",
+      "جار قديم",
+      "طبيب العائلة"
+    ],
+    "correct_index": 0,
+    "explanation": "'Matchmaker' تعني (وسيط الزواج / خاطبة)."
+  },
+  {
+    "question": "What does 'Keep in touch / Stay in touch' mean in Lesson 3?",
+    "options": [
+      "يبقى على تواصل",
+      "يقطع العلاقة",
+      "يغادر المنزل",
+      "يخمن الإجابة"
+    ],
+    "correct_index": 0,
+    "explanation": "'Keep in touch / Stay in touch' تعني (يبقى على تواصل)."
+  },
+  {
+    "question": "What do 'Ask someone out' and 'Make a date' mean in Lesson 3?",
+    "options": [
+      "يدعو أحدهم للخروج/لموعد — يرتب لمواعدة/موعد",
+      "يعتذر من أحدهم — يغضب",
+      "يسافر للخارج — يعود للوطن",
+      "ينظف المنزل — يطبخ العشاء"
+    ],
+    "correct_index": 0,
+    "explanation": "'Ask someone out' تعني (يدعو أحدهم) و'Make a date' تعني (يرتب لمواعدة)."
+  },
+  {
+    "question": "What do 'Arrange' and 'Guess' mean in Lesson 3?",
+    "options": [
+      "يرتّب / ينظّم — يخمن",
+      "يشتاق — يعتذر",
+      "يطبخ — يمشي",
+      "يستمع — يتحدث"
+    ],
+    "correct_index": 0,
+    "explanation": "'Arrange' تعني (يرتّب/ينظّم) و'Guess' تعني (يخمن)."
+  },
+  {
+    "question": "What do 'Adults' and 'Unmarried' mean in Lesson 3?",
+    "options": [
+      "البالغون — غير المتزوجين",
+      "الأطفال — المتزوجون",
+      "الأجداد — الأحفاد",
+      "الطلاب — المعلمون"
+    ],
+    "correct_index": 0,
+    "explanation": "'Adults' تعني (البالغون) و'Unmarried' تعني (غير المتزوجين)."
+  },
+  {
+    "question": "What does 'Miss' mean in Lesson 3's communication/feelings verbs ('I miss my family')?",
+    "options": [
+      "يشتاق إلى / يفتقد",
+      "يكره",
+      "ينسى",
+      "يقابل"
+    ],
+    "correct_index": 0,
+    "explanation": "الفعل 'Miss' هنا يعني (يشتاق إلى / يفتقد)."
+  },
+  {
+    "question": "Which sentence correctly combines Simple Present with a frequency adverb in Lesson 3?",
+    "options": [
+      "She usually calls her grandparents on weekends.",
+      "She calls usually her grandparents on weekends.",
+      "Usually she call her grandparents on weekends.",
+      "She usually call her grandparents on weekends."
+    ],
+    "correct_index": 0,
+    "explanation": "يأتي ظرف التكرار 'usually' قبل الفعل الرئيسي المصرف مع 'She' بإضافة '-s': 'She usually calls...'."
+  },
+  {
+    "question": "What is the correct short answer to 'Does your father cook?' in Lesson 3?",
+    "options": [
+      "Yes, he does. / No, he doesn't.",
+      "Yes, he do. / No, he don't.",
+      "Yes, he cooks. / No, he not cook.",
+      "Yes, he is. / No, he isn't."
+    ],
+    "correct_index": 0,
+    "explanation": "السؤال بـ 'Does' يُجاب عنه بـ 'Yes, he does.' أو 'No, he doesn't.'."
+  },
+  {
+    "question": "Why is 'The sun rises in the morning' written in the Simple Present in Lesson 3?",
+    "options": [
+      "Because it expresses a permanent scientific fact.",
+      "Because it is happening only once today.",
+      "Because it is a personal opinion.",
+      "Because it happened last year."
+    ],
+    "correct_index": 0,
+    "explanation": "نستخدم الحاضر البسيط للتعبير عن الحقائق العلمية والثابتة مثل شروق الشمس."
+  }
+]

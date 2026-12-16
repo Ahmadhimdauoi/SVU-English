@@ -1,0 +1,332 @@
+[
+  {
+    "question": "In Lesson 1 (Level 1), which present forms of the verb 'be' pair with 'I', 'He/She/It', and 'We/You/They'?",
+    "options": [
+      "I am ('m), He/She/It is ('s), We/You/They are ('re)",
+      "I is, He/She/It are, We/You/They am",
+      "I are, He/She/It am, We/You/They is",
+      "I be, He/She/It be, We/You/They be"
+    ],
+    "correct_index": 0,
+    "explanation": "في الحاضر البسيط لفعل الكون (Be): نستخدم (am / 'm) مع I، و(is / 's) مع المفرد الغائب He/She/It، و(are / 're) مع We/You/They."
+  },
+  {
+    "question": "Which contracted affirmative sentence correctly uses the verb 'be' as taught in Lesson 1?",
+    "options": [
+      "She's here.",
+      "She're here.",
+      "We's from Syria.",
+      "I's a student."
+    ],
+    "correct_index": 0,
+    "explanation": "الاختصار الصحيح لـ 'She is' هو 'She's'، مثل: 'She's here.'."
+  },
+  {
+    "question": "How do you form negative statements with the present tense of 'be' in Lesson 1?",
+    "options": [
+      "Place 'not' right after am/is/are (e.g., 'She is not / isn't lost', 'They are not / aren't angry').",
+      "Place 'didn't' before am/is/are.",
+      "Place 'not' before the subject.",
+      "Add '-s' to 'be' in negative sentences."
+    ],
+    "correct_index": 0,
+    "explanation": "لنفي فعل الكون نضيف (not) بعده مباشرة (مثل: She isn't lost، They aren't angry)."
+  },
+  {
+    "question": "How do you form Yes/No questions with 'be' in Lesson 1?",
+    "options": [
+      "Swap 'be' before the subject (e.g., 'Are you from Dubai?' -> 'Yes, I am.' / 'No, I'm not.').",
+      "Start with 'Do' before 'are' ('Do you are from Dubai?').",
+      "Keep 'be' at the end of the sentence.",
+      "Use 'Did' for present Yes/No questions with 'be'."
+    ],
+    "correct_index": 0,
+    "explanation": "لتشكيل سؤال نعم/لا مع فعل الكون نقلب الترتيب ونضع (Am/Is/Are) قبل الفاعل، مثل: 'Are you from Dubai?'."
+  },
+  {
+    "question": "Which Wh- question word asks about place/origin in Lesson 1?",
+    "options": [
+      "Where (e.g., 'Where are you from?')",
+      "Who (e.g., 'Who is she?')",
+      "What (e.g., 'What is your language?')",
+      "How (e.g., 'How old is he?')"
+    ],
+    "correct_index": 0,
+    "explanation": "نستخدم 'Where' للسؤال عن المكان أو الأصل (مثل: Where are you from?)."
+  },
+  {
+    "question": "Which Wh- question word asks about a person's identity in Lesson 1?",
+    "options": [
+      "Who (e.g., 'Who is she?')",
+      "Where (e.g., 'Where is she?')",
+      "What (e.g., 'What is it?')",
+      "When (e.g., 'When is it?')"
+    ],
+    "correct_index": 0,
+    "explanation": "نستخدم 'Who' للسؤال عن هوية الشخص (مَن)، مثل: 'Who is she?'."
+  },
+  {
+    "question": "Which Wh- question in Lesson 1 asks about condition or age?",
+    "options": [
+      "'How are you?' / 'How old is he?'",
+      "'Where are you from?'",
+      "'Who is she?'",
+      "'What is your language?'"
+    ],
+    "correct_index": 0,
+    "explanation": "نستخدم 'How' للسؤال عن الحال أو العمر (مثل: How are you? وHow old is he?)."
+  },
+  {
+    "question": "Why do we use 'It' in sentences like 'It is sunny', 'It is cold and foggy today', and 'It is 9 PM'?",
+    "options": [
+      "Because English sentences require a subject, so 'It' acts as the dummy subject for weather, time, days, and dates.",
+      "Because 'It' refers to a plural group of people.",
+      "Because weather words are verbs in English.",
+      "Because 'It' replaces 'There are'."
+    ],
+    "correct_index": 0,
+    "explanation": "الجملة الإنجليزية تحتاج إلى فاعل، لذلك نستخدم الضمير 'It' كفاعل أساسي عند الحديث عن الطقس والوقت والأيام والتواريخ."
+  },
+  {
+    "question": "Which sentence correctly uses dummy 'It' to state the day of the week in Lesson 1?",
+    "options": [
+      "It is Sunday.",
+      "Is Sunday.",
+      "They is Sunday.",
+      "There are Sunday."
+    ],
+    "correct_index": 0,
+    "explanation": "نستخدم 'It is' مع الأيام والتواريخ، مثل: 'It is Sunday.'."
+  },
+  {
+    "question": "When do we use 'There is / There's' according to Lesson 1?",
+    "options": [
+      "With singular nouns (e.g., 'There is a museum downtown' / 'There's a nice restaurant near my house').",
+      "With plural nouns only.",
+      "Only to ask about the weather.",
+      "Only in the past tense."
+    ],
+    "correct_index": 0,
+    "explanation": "نستخدم 'There is / There's' للإشارة إلى وجود اسم مفرد (مثل: There is a museum downtown)."
+  },
+  {
+    "question": "How do you ask a singular existence question using 'There is' in Lesson 1?",
+    "options": [
+      "Is there...? (e.g., 'Is there a bank near here?')",
+      "Are there a bank near here?",
+      "There is a bank near here?",
+      "Does there a bank near here?"
+    ],
+    "correct_index": 0,
+    "explanation": "للسؤال عن وجود مفرد نعكس الترتيب ليصبح 'Is there...?'."
+  },
+  {
+    "question": "When do we use 'There are' and 'Are there...?' in Lesson 1?",
+    "options": [
+      "With plural nouns (e.g., 'There are many banks in this city' / 'There aren't any cinemas').",
+      "With singular nouns only.",
+      "With uncountable weather nouns.",
+      "With personal pronouns like 'I' and 'he'."
+    ],
+    "correct_index": 0,
+    "explanation": "نستخدم 'There are' (والسؤال: Are there...? والنفي: There aren't) مع الأسماء الجمع."
+  },
+  {
+    "question": "In the Preposition Pyramid for Time (Lesson 1), which preposition is used with months, years, seasons, and parts of the day ('1995', 'May', 'the morning', 'the summer')?",
+    "options": [
+      "IN",
+      "ON",
+      "AT",
+      "TO"
+    ],
+    "correct_index": 0,
+    "explanation": "نستخدم 'IN' للفترات الزمنية الواسعة: السنوات، الأشهر، الفصول، وفترات اليوم (in 1995, in May, in the morning, in the summer)."
+  },
+  {
+    "question": "In the Preposition Pyramid for Time (Lesson 1), which preposition pairs with specific days and dates ('Sunday', 'October 15th', 'the weekend')?",
+    "options": [
+      "ON",
+      "IN",
+      "AT",
+      "BY"
+    ],
+    "correct_index": 0,
+    "explanation": "نستخدم 'ON' للأيام المحددة والتواريخ وعطلة نهاية الأسبوع (on Sunday, on October 15th, on the weekend)."
+  },
+  {
+    "question": "In the Preposition Pyramid for Time (Lesson 1), which preposition pairs with exact clock times and specific times ('3 o'clock', 'night', 'dinnertime')?",
+    "options": [
+      "AT",
+      "IN",
+      "ON",
+      "FROM"
+    ],
+    "correct_index": 0,
+    "explanation": "نستخدم 'AT' للساعات والأوقات المحددة بدقة (at 3 o'clock, at night, at dinnertime)."
+  },
+  {
+    "question": "In the Preposition Pyramid for Place (Lesson 1), which preposition is used with countries, cities, and enclosed buildings ('Syria', 'an apartment', 'a villa')?",
+    "options": [
+      "IN",
+      "ON",
+      "AT",
+      "UNDER"
+    ],
+    "correct_index": 0,
+    "explanation": "نستخدم 'IN' للدول والمدن والأماكن المغلقة/المباني (in Syria, in an apartment, in a villa)."
+  },
+  {
+    "question": "In the Preposition Pyramid for Place (Lesson 1), which preposition is used with streets, rivers, and coasts ('Beacon Street', 'the Charles River', 'the east coast')?",
+    "options": [
+      "ON",
+      "IN",
+      "AT",
+      "INTO"
+    ],
+    "correct_index": 0,
+    "explanation": "نستخدم 'ON' للشوارع والأنهار والسواحل (on Beacon Street, on the Charles River, on the east coast)."
+  },
+  {
+    "question": "In the Preposition Pyramid for Place (Lesson 1), which preposition is used with exact addresses and specific spots ('121 Beacon Street', 'the bank')?",
+    "options": [
+      "AT",
+      "IN",
+      "ON",
+      "OVER"
+    ],
+    "correct_index": 0,
+    "explanation": "نستخدم 'AT' للعناوين الدقيقة والمواقع المحددة (at 121 Beacon Street, at the bank)."
+  },
+  {
+    "question": "In Lesson 1's reading passage ('Hello! I am from Damascus... My house is on a long avenue, and I work at the hospital'), why is 'on' used before 'a long avenue'?",
+    "options": [
+      "Because streets and avenues take the preposition 'on'.",
+      "Because 'avenue' is a country.",
+      "Because 'avenue' is an exact clock time.",
+      "Because 'on' is used with all enclosed buildings."
+    ],
+    "correct_index": 0,
+    "explanation": "تأخذ الشوارع والجادات (avenues/streets) حرف الجر 'on' في هرم المكان."
+  },
+  {
+    "question": "What does 'Hometown' mean in Lesson 1's Visual Glossary?",
+    "options": [
+      "بلدتك / مسقط رأسك",
+      "عاصمة",
+      "منطقة",
+      "عدد السكان"
+    ],
+    "correct_index": 0,
+    "explanation": "كلمة 'Hometown' تعني (بلدتك / مسقط رأسك)."
+  },
+  {
+    "question": "What does 'Capital' mean in Lesson 1's Visual Glossary?",
+    "options": [
+      "عاصمة",
+      "شارع عريض",
+      "قطار الأنفاق",
+      "مزدحم"
+    ],
+    "correct_index": 0,
+    "explanation": "كلمة 'Capital' تعني (عاصمة)."
+  },
+  {
+    "question": "What does 'Population' mean in Lesson 1's Visual Glossary?",
+    "options": [
+      "عدد السكان",
+      "المواصلات العامة",
+      "أجرة الباص",
+      "ضبابي"
+    ],
+    "correct_index": 0,
+    "explanation": "كلمة 'Population' تعني (عدد السكان)."
+  },
+  {
+    "question": "What do 'Avenue' and 'Zone' mean in Lesson 1's Visual Glossary?",
+    "options": [
+      "شارع عريض / جادة — منطقة",
+      "مطار — ميناء",
+      "ممتع — ممل",
+      "مشممس — بارد"
+    ],
+    "correct_index": 0,
+    "explanation": "في القاموس البصري للدرس الأول: 'Avenue' تعني (شارع عريض/جادة) و'Zone' تعني (منطقة)."
+  },
+  {
+    "question": "Which word from Lesson 1 means 'قطار الأنفاق'?",
+    "options": [
+      "Subway",
+      "Ferry",
+      "Flight",
+      "Avenue"
+    ],
+    "correct_index": 0,
+    "explanation": "كلمة 'Subway' تعني (قطار الأنفاق)."
+  },
+  {
+    "question": "What do 'Railway', 'Ferry', and 'Flight' mean in Lesson 1?",
+    "options": [
+      "السكة الحديدية/القطار — عبّارة (سفينة) — رحلة جوية",
+      "سيارة أجرة — دراجة — حافلة",
+      "متحف — مطعم — مصرف",
+      "شقة — فيلا — مستشفى"
+    ],
+    "correct_index": 0,
+    "explanation": "ضمن مفردات المواصلات في الدرس الأول: Railway (السكة الحديدية/القطار)، Ferry (عبّارة)، وFlight (رحلة بالطائرة)."
+  },
+  {
+    "question": "What is the opposite of 'Crowded' ('مزدحم') in Lesson 1's city adjectives?",
+    "options": [
+      "Empty / Quiet (غير مزدحم)",
+      "Dull",
+      "Foggy",
+      "Average"
+    ],
+    "correct_index": 0,
+    "explanation": "'Crowded' تعني مزدحم، وعكسها هادئ أو فارغ."
+  },
+  {
+    "question": "What do 'Dull', 'Interesting', and 'Average' mean in Lesson 1?",
+    "options": [
+      "ممل — ممتع/شيّق — متوسط/عادي",
+      "سريع — بطيء — غالي",
+      "جديد — قديم — نظيف",
+      "كبير — صغير — طويل"
+    ],
+    "correct_index": 0,
+    "explanation": "من صفات الوصف في الدرس الأول: Dull تعني (ممل)، Interesting تعني (ممتع/شيّق)، وAverage تعني (متوسط)."
+  },
+  {
+    "question": "What do 'Airfare', 'Bus fare', and 'Two-hour train ride' refer to in Lesson 1?",
+    "options": [
+      "أجرة الطيران — أجرة الحافلة — رحلة قطار لمدة ساعتين",
+      "أسماء أحياء سكنية",
+      "فصول السنة الأربعة",
+      "أيام الأسبوع"
+    ],
+    "correct_index": 0,
+    "explanation": "تشير هذه المصطلحات إلى تكلفة التذاكر ومدة الرحلة: Airfare (أجرة الطيران)، Bus fare (أجرة الباص)، وTwo-hour train ride (رحلة قطار لمدة ساعتين)."
+  },
+  {
+    "question": "Which sentence from Lesson 1 uses 'There is' with a singular place?",
+    "options": [
+      "There is a museum downtown.",
+      "There is many banks downtown.",
+      "There are a museum downtown.",
+      "Is there many banks downtown?"
+    ],
+    "correct_index": 0,
+    "explanation": "نستخدم 'There is' قبل الاسم المفرد 'a museum': 'There is a museum downtown.'."
+  },
+  {
+    "question": "Which preposition completes the phrase: 'I arrived ___ 3 o'clock ___ Sunday ___ May'?",
+    "options": [
+      "at / on / in",
+      "in / at / on",
+      "on / in / at",
+      "at / in / on"
+    ],
+    "correct_index": 0,
+    "explanation": "حسب هرم الزمان: الساعة تأخذ 'at' (at 3 o'clock)، اليوم يأخذ 'on' (on Sunday)، والشهر يأخذ 'in' (in May)."
+  }
+]

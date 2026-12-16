@@ -1,0 +1,332 @@
+[
+  {
+    "question": "How do Regular Verbs form the Past Participle (V3) in Lesson 10 (Level 1)?",
+    "options": [
+      "Add '-ed' or '-ied' to the base verb, identical to their Simple Past form (e.g., 'call -> called', 'study -> studied').",
+      "Always change their internal vowel.",
+      "Add '-ing' to the base verb.",
+      "Use 'will' before the base verb."
+    ],
+    "correct_index": 0,
+    "explanation": "الأفعال المنتظمة تأخذ '-ed' أو '-ied' في التصريف الثالث (V3) تماماً مثل الماضي البسيط (call -> called، study -> studied)."
+  },
+  {
+    "question": "What are the correct Past Participles (V3) of 'be', 'do', and 'know' in Lesson 10?",
+    "options": [
+      "been, done, known",
+      "was, did, knew",
+      "being, doing, knowing",
+      "beed, doed, knowed"
+    ],
+    "correct_index": 0,
+    "explanation": "التصريف الثالث (V3) في الدرس العاشر: be -> been، do -> done، know -> known."
+  },
+  {
+    "question": "What are the correct Past Participles (V3) of 'give', 'speak', and 'write' in Lesson 10?",
+    "options": [
+      "given, spoken, written",
+      "gave, spoke, wrote",
+      "gived, speaked, writed",
+      "giving, speaking, writing"
+    ],
+    "correct_index": 0,
+    "explanation": "التصريف الثالث (V3) في الدرس العاشر: give -> given، speak -> spoken، write -> written."
+  },
+  {
+    "question": "How is the Present Perfect tense formed in affirmative sentences in Lesson 10?",
+    "options": [
+      "I / You / We / They + have + V3 | He / She / It + has + V3",
+      "Subject + had + base verb",
+      "Subject + am / is / are + V3",
+      "Subject + have / has + Verb(-ing)"
+    ],
+    "correct_index": 0,
+    "explanation": "يتكون الحاضر التام من: [have مع I/you/we/they أو has مع he/she/it] + التصريف الثالث للفعل (V3)."
+  },
+  {
+    "question": "How do you form negatives and Yes/No questions in the Present Perfect in Lesson 10?",
+    "options": [
+      "Negative: haven't / hasn't + V3 | Question: Have / Has + Subject + V3? (e.g., 'Has she helped?').",
+      "Negative: didn't + V3 | Question: Did + Subject + V3?",
+      "Negative: haven't / hasn't + base verb | Question: Do + Subject + have + V3?",
+      "Negative: not + have + V3."
+    ],
+    "correct_index": 0,
+    "explanation": "في الحاضر التام ننفي بـ 'haven't / hasn't + V3'، ونسأل بتقديم 'Have / Has' على الفاعل: 'Has she helped?'."
+  },
+  {
+    "question": "How does Lesson 10 contrast Present Perfect ('She has lived in Boston') vs. Simple Past ('She lived in Boston last year')?",
+    "options": [
+      "Present Perfect refers to past actions with NO specific past time mentioned (focusing on present result/ongoing relevance); Simple Past refers to a finished action at a specific past time ('last year').",
+      "Present Perfect always requires a specific past date like 'yesterday'.",
+      "Simple Past never allows a specific past time.",
+      "Both tenses are identical in grammar and meaning."
+    ],
+    "correct_index": 0,
+    "explanation": "الحاضر التام يعبر عن حدث ماضٍ دون تحديد زمن معين مع بقاء أثره أو نتيجته في الحاضر، بينما الماضي البسيط يرتبط بزمن ماضٍ محدد ('last year')."
+  },
+  {
+    "question": "What is the core formula for the Passive Voice in Lesson 10?",
+    "options": [
+      "Object + form of 'be' + Past Participle (V3)",
+      "Subject + did + base verb",
+      "Object + have + Verb(-ing)",
+      "Subject + will + base verb"
+    ],
+    "correct_index": 0,
+    "explanation": "القاعدة الأساسية للمبني للمجهول (Passive Voice) هي: [المفعول به (Object) + فعل الكون (be) حسب الزمن + التصريف الثالث (V3)]."
+  },
+  {
+    "question": "How is the Simple Past Passive formed in Lesson 10 ('The car ___ repaired')?",
+    "options": [
+      "was / were + V3 ('The car was repaired')",
+      "is / are + V3 ('The car is repaired')",
+      "will be + V3 ('The car will be repaired')",
+      "has been + V3"
+    ],
+    "correct_index": 0,
+    "explanation": "المبني للمجهول في الماضي البسيط يُصاغ بـ (was / were + V3): 'The car was repaired.'."
+  },
+  {
+    "question": "How is the Simple Present Passive formed in Lesson 10 ('The car ___ repaired')?",
+    "options": [
+      "is / are + V3 ('The car is repaired')",
+      "was / were + V3 ('The car was repaired')",
+      "will be + V3 ('The car will be repaired')",
+      "did + V3"
+    ],
+    "correct_index": 0,
+    "explanation": "المبني للمجهول في الحاضر البسيط يُصاغ بـ (is / are + V3): 'The car is repaired.'."
+  },
+  {
+    "question": "How is the Simple Future Passive formed in Lesson 10 ('The car ___ repaired')?",
+    "options": [
+      "will be + V3 ('The car will be repaired')",
+      "is / are + V3",
+      "was / were + V3",
+      "will + V3 without 'be'"
+    ],
+    "correct_index": 0,
+    "explanation": "المبني للمجهول في المستقبل البسيط يُصاغ بـ (will be + V3): 'The car will be repaired.'."
+  },
+  {
+    "question": "When do we include 'by + person/thing' in a Passive sentence according to Lesson 10?",
+    "options": [
+      "Only when knowing who/what performed the action adds important/essential information (e.g., 'The window was broken by three teenage boys').",
+      "At the end of every passive sentence without exception.",
+      "Before the object at the start of the sentence.",
+      "Never; 'by' is forbidden in passive sentences."
+    ],
+    "correct_index": 0,
+    "explanation": "نضيف 'by + الفاعل الحقيقي' فقط عندما يكون ذكر من قام بالفعل مهماً ويضيف معلومة جوهرية."
+  },
+  {
+    "question": "Why is 'by' omitted in 'The window was broken last week' (Lesson 10)?",
+    "options": [
+      "Because the focus is on the result itself or the person who broke it is unknown/unimportant.",
+      "Because 'last week' is a plural noun.",
+      "Because the sentence is in the active voice.",
+      "Because 'broken' is not a past participle."
+    ],
+    "correct_index": 0,
+    "explanation": "نحذف 'by' عندما يكون التركيز منصباً على الحدث ونتيجته ذاتها أو عندما يكون الفاعل مجهولاً أو غير مهم."
+  },
+  {
+    "question": "In Lesson 10's 'Greenhouse Effect' text, what passive form appears in 'CO2 ___ by trees'?",
+    "options": [
+      "has been absorbed (Present Perfect Passive)",
+      "is absorbing (Present Continuous Active)",
+      "absorbed (Simple Past Active)",
+      "will absorb (Simple Future Active)"
+    ],
+    "correct_index": 0,
+    "explanation": "تستخدم الجملة صيغة المبني للمجهول في الحاضر التام: 'CO2 has been absorbed by trees'."
+  },
+  {
+    "question": "In Lesson 10's 'Greenhouse Effect' text, what passive structure is 'Energy ___ wisely' ('must be used')?",
+    "options": [
+      "Modal Passive: Modal ('must') + 'be' + V3 ('used')",
+      "Simple Past Active",
+      "Present Continuous Active",
+      "Imperative Active"
+    ],
+    "correct_index": 0,
+    "explanation": "المبني للمجهول مع الأفعال الناقصة يتكون من: [Modal + be + V3]، مثل: 'must be used'."
+  },
+  {
+    "question": "What do 'Pollution', 'Toxic', and 'Carbon dioxide' mean in Lesson 10's Environmental Threats vocabulary?",
+    "options": [
+      "تلوث — سامّ — ثنائي أوكسيد الكربون",
+      "إعادة تدوير — نظيف — أوكسجين",
+      "غابة — جدول ماء — فصائل",
+      "مواصلات — وقود — مصفاة"
+    ],
+    "correct_index": 0,
+    "explanation": "من تهديدات البيئة في الدرس العاشر: Pollution (تلوث)، Toxic (سامّ)، وCarbon dioxide (ثنائي أوكسيد الكربون)."
+  },
+  {
+    "question": "What do 'Overcrowding', 'Trash', and 'Steal' mean in Lesson 10?",
+    "options": [
+      "اكتظاظ سكاني — قمامة/نفايات — يسرق (الموارد)",
+      "يحافظ على — ينظف — يحتج",
+      "مواشي — نباتي — جدول ماء",
+      "يستبدل — يجمع — واعي"
+    ],
+    "correct_index": 0,
+    "explanation": "'Overcrowding' تعني (اكتظاظ سكاني)، 'Trash' تعني (قمامة)، و'Steal' تعني (يسرق)."
+  },
+  {
+    "question": "What do 'Preserve', 'Recyclable', and 'Replace' mean in Lesson 10's Solutions vocabulary?",
+    "options": [
+      "يحافظ على / يصون — قابل لإعادة التدوير — يستبدل",
+      "يلوّث — يرمي النفايات — يقطع الأشجار",
+      "يسرق — يزدحم — يملّ",
+      "ينفد من الوقود — يغادر — يسافر"
+    ],
+    "correct_index": 0,
+    "explanation": "من حلول البيئة في الدرس العاشر: Preserve (يحافظ على)، Recyclable (قابل لإعادة التدوير)، وReplace (يستبدل)."
+  },
+  {
+    "question": "What do 'Pick up' and 'Clean up' mean in Lesson 10?",
+    "options": [
+      "يلتقط / يجمع (القمامة) — ينظف",
+      "يقطع — يحرق",
+      "يشتري — يبيع",
+      "يؤجل — يلغي"
+    ],
+    "correct_index": 0,
+    "explanation": "'Pick up' تعني (يلتقط/يجمع) و'Clean up' تعني (ينظف)."
+  },
+  {
+    "question": "What do 'Protest' and 'Aware' mean in Lesson 10?",
+    "options": [
+      "يحتج / يتظاهر (للدفاع عن البيئة) — مدرك / واعٍ",
+      "يوافق بصمت — غافل",
+      "يهرب — خائف",
+      "ينام — متعب"
+    ],
+    "correct_index": 0,
+    "explanation": "'Protest' تعني (يحتج/يدافع عن قضية) و'Aware' تعني (مدرك/واعٍ)."
+  },
+  {
+    "question": "What do 'Environment', 'Species', and 'Stream' mean in Lesson 10's Nature vocabulary?",
+    "options": [
+      "البيئة — أنواع / فصائل (حية) — جدول ماء / مجرى مائي",
+      "الفضاء — كواكب — صحراء",
+      "مصنع — سيارة — طريق",
+      "مستشفى — عيادة — دواء"
+    ],
+    "correct_index": 0,
+    "explanation": "'Environment' تعني (البيئة)، 'Species' تعني (أنواع/فصائل)، و'Stream' تعني (جدول ماء)."
+  },
+  {
+    "question": "What do 'Cattle' and 'Veggie' mean in Lesson 10?",
+    "options": [
+      "مواشي / أبقار — نباتي / خضروات",
+      "طيور — أسماك",
+      "سيارات — قطارات",
+      "مصانع — مكاتب"
+    ],
+    "correct_index": 0,
+    "explanation": "'Cattle' تعني (مواشي/أبقار) و'Veggie' تعني (نباتي/خضروات)."
+  },
+  {
+    "question": "What do 'Oil refinery' and 'Shuttle' mean in Lesson 10?",
+    "options": [
+      "مصفاة نفطية — حافلة نقل مكوكية / مواصلات عامة",
+      "محطة قطار — طائرة خاصة",
+      "حديقة عامة — متحف",
+      "مخبز — مكتبة"
+    ],
+    "correct_index": 0,
+    "explanation": "'Oil refinery' تعني (مصفاة نفطية) و'Shuttle' تعني (حافلة نقل مكوكية / مواصلات)."
+  },
+  {
+    "question": "What do 'Instead of', 'Car-less', and 'Run out of gasoline' mean in Lesson 10?",
+    "options": [
+      "عوضاً عن / بدلاً من — بلا سيارة — ينفد منه الوقود/البنزين",
+      "بسبب — يملك سيارة — يملأ الوقود",
+      "مع ذلك — سائق — يصلح السيارة",
+      "أخيراً — دراجة — يشتري تذكرة"
+    ],
+    "correct_index": 0,
+    "explanation": "'Instead of' تعني (عوضاً عن)، 'Car-less' تعني (بلا سيارة)، و'Run out of gasoline' تعني (ينفد منه البنزين/الوقود)."
+  },
+  {
+    "question": "What do 'Give a speech' and 'March' mean in Lesson 10?",
+    "options": [
+      "يلقي خطاباً — مسيرة / يسير في مسيرة",
+      "يكتب رسالة — يجلس",
+      "يستمع للموسيقى — ينام",
+      "يطبخ وجبة — يأكل"
+    ],
+    "correct_index": 0,
+    "explanation": "'Give a speech' تعني (يلقي خطاباً) و'March' تعني (مسيرة / يسير في مسيرة)."
+  },
+  {
+    "question": "Which Present Perfect sentence is grammatically correct according to Lesson 10?",
+    "options": [
+      "She has written three reports about pollution.",
+      "She have written three reports about pollution.",
+      "She has wrote three reports about pollution.",
+      "She has writing three reports about pollution."
+    ],
+    "correct_index": 0,
+    "explanation": "مع الفاعل المفرد 'She' نستخدم 'has' + التصريف الثالث 'written': 'She has written...'."
+  },
+  {
+    "question": "Which question asks about a past life experience without a specific time in Lesson 10?",
+    "options": [
+      "Who has visited Russia?",
+      "Who did visited Russia?",
+      "Who has visit Russia?",
+      "Who have visited Russia last year?"
+    ],
+    "correct_index": 0,
+    "explanation": "السؤال عن الفاعل في الحاضر التام يستخدم 'Who + has + V3': 'Who has visited Russia?'."
+  },
+  {
+    "question": "Convert to Passive Voice using Lesson 10's rule: 'Factories send carbon dioxide into the air.' -> 'Carbon dioxide ___ into the air by factories.'",
+    "options": [
+      "is sent",
+      "was send",
+      "are sent",
+      "will sent"
+    ],
+    "correct_index": 0,
+    "explanation": "الجملة في الحاضر البسيط والمفعول به مفرد غير معدود ('Carbon dioxide')، لذا نستخدم 'is + V3': 'is sent'."
+  },
+  {
+    "question": "Convert to Passive Voice using Lesson 10's rule: 'People cut down many trees every year.' -> 'Many trees ___ down every year.'",
+    "options": [
+      "are cut",
+      "is cut",
+      "were cutted",
+      "will cutting"
+    ],
+    "correct_index": 0,
+    "explanation": "'Many trees' جمع في الحاضر البسيط والتصريف الثالث من 'cut' هو 'cut'، لذا تصبح 'are cut'."
+  },
+  {
+    "question": "Which sentence correctly uses 'haven't + V3' in Lesson 10?",
+    "options": [
+      "We haven't cleaned up the park yet.",
+      "We hasn't cleaned up the park yet.",
+      "We haven't clean up the park yet.",
+      "We didn't cleaned up the park yet."
+    ],
+    "correct_index": 0,
+    "explanation": "مع 'We' ننفي الحاضر التام بـ 'haven't + V3': 'We haven't cleaned up...'."
+  },
+  {
+    "question": "Why should people use a 'shuttle' or walk 'instead of' driving alone according to Lesson 10?",
+    "options": [
+      "To reduce traffic overcrowding, pollution, and carbon dioxide emissions.",
+      "To increase toxic trash in streams.",
+      "To run out of gasoline faster.",
+      "To cut down more trees."
+    ],
+    "correct_index": 0,
+    "explanation": "استخدام المواصلات العامة ('shuttle') عوضاً عن السيارات الخاصة يقلل الازدحام والتلوث وانبعاثات ثنائي أوكسيد الكربون."
+  }
+]

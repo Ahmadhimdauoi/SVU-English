@@ -1,0 +1,332 @@
+[
+  {
+    "question": "According to Lesson 6 (Level 1), what does the 'Repair Theory' of sleep state?",
+    "options": [
+      "Sleep allows the body to repair itself and produce important chemicals and growth hormones.",
+      "Sleep exists only so humans can dream in color.",
+      "Sleep happens because neurons fire randomly during the day.",
+      "Sleep stops all brain and body functions completely."
+    ],
+    "correct_index": 0,
+    "explanation": "نظرية الإصلاح (Repair Theory) تفسر النوم بأنه وقت يقوم فيه الجسم بإصلاح نفسه وإنتاج المواد الكيميائية وهرمونات النمو."
+  },
+  {
+    "question": "What does the 'Adaptive Theory' of sleep state in Lesson 6?",
+    "options": [
+      "Sleep evolved to protect early humans at night and keep them safe and out of trouble.",
+      "Sleep helps people learn foreign languages while unconscious.",
+      "Sleep is caused by drinking too much coffee.",
+      "Sleep only happens in winter."
+    ],
+    "correct_index": 0,
+    "explanation": "النظرية التكيفية (Adaptive Theory) ترى أن النوم ساعد البشر الأوائل على البقاء في مأمن بعيداً عن المخاطر الليلية."
+  },
+  {
+    "question": "According to Freud's 'Psychoanalytic Theory' of dreams in Lesson 6, what do dreams represent?",
+    "options": [
+      "Hidden feelings and desires.",
+      "Random electrical noise with zero psychological meaning.",
+      "Weather forecasts for the next week.",
+      "Physical muscle repair only."
+    ],
+    "correct_index": 0,
+    "explanation": "نظرية التحليل النفسي لفرويد (Psychoanalytic Theory) ترى أن الأحلام تعبر عن المشاعر والرغبات المكبوتة."
+  },
+  {
+    "question": "What does the 'Random Theory' of dreams state in Lesson 6?",
+    "options": [
+      "Neurons fire randomly during sleep, and the brain tries to weave a story out of meaningless patterns.",
+      "Dreams are secret messages sent by doctors.",
+      "Only morning people have dreams.",
+      "Dreams always predict exact future events."
+    ],
+    "correct_index": 0,
+    "explanation": "النظرية العشوائية (Random Theory) تفسر الأحلام بأن الخلايا العصبية تطلق إشارات عشوائية فيحاول الدماغ نسج قصة من تلك الأنماط."
+  },
+  {
+    "question": "How do Irregular Verbs form the Simple Past in Lesson 6?",
+    "options": [
+      "They do NOT take '-ed'; their spelling or pronunciation changes (e.g., 'get -> got', 'take -> took', 'see -> saw').",
+      "They always add '-ed' at the end.",
+      "They always add '-ing'.",
+      "They never change from their base form."
+    ],
+    "correct_index": 0,
+    "explanation": "الأفعال الشاذة في الماضي لا تأخذ '-ed'، بل يتغير شكلها أو لفظها."
+  },
+  {
+    "question": "What are the correct past tense forms of 'become', 'begin', and 'speak' in Lesson 6?",
+    "options": [
+      "became, began, spoke",
+      "becomed, beginned, speaked",
+      "become, begun, spoken",
+      "becoming, beginning, speaking"
+    ],
+    "correct_index": 0,
+    "explanation": "التصريف الثاني (الماضي البسيط) في الدرس السادس: become -> became، begin -> began، speak -> spoke."
+  },
+  {
+    "question": "What are the correct past tense forms of 'grow', 'think', and 'leave' in Lesson 6?",
+    "options": [
+      "grew, thought, left",
+      "growed, thinked, leaved",
+      "grown, thinking, leaving",
+      "grows, thinks, leaves"
+    ],
+    "correct_index": 0,
+    "explanation": "التصريف الثاني (الماضي البسيط) في الدرس السادس: grow -> grew، think -> thought، leave -> left."
+  },
+  {
+    "question": "When do we use 'too' to show agreement in Lesson 6?",
+    "options": [
+      "To agree with an affirmative (positive) statement (e.g., 'John sees color in his dreams, and Susan does too').",
+      "To agree with a negative statement.",
+      "At the very start of a sentence.",
+      "Only in questions."
+    ],
+    "correct_index": 0,
+    "explanation": "نستخدم 'too' في نهاية الجملة للتعبير عن التوافق مع جملة مثبتة، مثل: 'and Susan does too'."
+  },
+  {
+    "question": "When do we use 'either' instead of 'too' to show agreement in Lesson 6?",
+    "options": [
+      "To agree with a negative statement (e.g., 'They won't be late, and we won't either').",
+      "To agree with a positive statement.",
+      "Before a singular noun.",
+      "In affirmative commands."
+    ],
+    "correct_index": 0,
+    "explanation": "نستخدم 'either' للتعبير عن التوافق مع جملة منفية، مثل: 'They won't be late, and we won't either.'."
+  },
+  {
+    "question": "What is the exact grammatical structure of 'used to' in Lesson 6?",
+    "options": [
+      "Subject + used to + Infinitive (base verb / Verb 0)",
+      "Subject + used to + Verb(-ing)",
+      "Subject + use to + past verb",
+      "Subject + used + Verb(-ed)"
+    ],
+    "correct_index": 0,
+    "explanation": "التركيبة الصحيحة هي: [Subject + used to + Infinitive (المصدر المجرد)]."
+  },
+  {
+    "question": "What meaning does 'used to' convey in 'Charlie used to sleep in a crib' (Lesson 6)?",
+    "options": [
+      "Something that was true or habitual in the past, but is NOT true anymore now.",
+      "Something Charlie is doing right now.",
+      "Something Charlie plans to do next year.",
+      "Something Charlie does every single day today."
+    ],
+    "correct_index": 0,
+    "explanation": "'used to' تدل على عادة أو حالة كانت موجودة في الماضي وانتهت ولم تعد تحدث الآن."
+  },
+  {
+    "question": "What is the function of Linking Verbs ('look, sound, smell, feel, seem, become') in Lesson 6?",
+    "options": [
+      "They connect the subject to an adjective or noun describing a state, feeling, or sense (e.g., 'looked pretty', 'smelled strange').",
+      "They always take a direct object like 'deliver' or 'purchase'.",
+      "They are always followed by '-ing'.",
+      "They can only be used in the future tense."
+    ],
+    "correct_index": 0,
+    "explanation": "أفعال الربط (Linking Verbs) تربط الفاعل بصفة أو اسم يصف حالته أو شعوره أو حواسه (مثل: looked pretty، sounded beautiful، smelled strange)."
+  },
+  {
+    "question": "Which sentence from Lesson 6 correctly uses a Linking Verb + Adjective?",
+    "options": [
+      "The dream sounded beautiful, but the room smelled strange.",
+      "The dream sounded beautifully, but the room smelled strangely.",
+      "She felt happily after sleeping.",
+      "He seemed sadly yesterday."
+    ],
+    "correct_index": 0,
+    "explanation": "بعد أفعال الربط (sound, smell, feel, seem, look) نستخدم صفة (Adjective) لوصف الفاعل وليس ظرفاً."
+  },
+  {
+    "question": "Which verbs in Lesson 6 are followed by 'to + base verb (Infinitive)' to express intention or purpose?",
+    "options": [
+      "want, need, try (e.g., 'I want to sleep early', 'She needs to review the lesson', 'We try to remember our dreams').",
+      "must, can, should",
+      "was, were, did",
+      "look, smell, sound"
+    ],
+    "correct_index": 0,
+    "explanation": "الأفعال 'want' و'need' و'try' تتبع بصيغة (to + المصدر المجرد) لتوضيح القصد أو الغاية."
+  },
+  {
+    "question": "What does 'Sleep-deprived' mean in Lesson 6's Mind & Body vocabulary?",
+    "options": [
+      "محروم من النوم / يعاني من قلة النوم",
+      "يستيقظ باكراً بنشاط",
+      "يحلم أحلاماً سعيدة",
+      "يأخذ قيلولة طويلة"
+    ],
+    "correct_index": 0,
+    "explanation": "'Sleep-deprived' تعني (محروم من النوم / يعاني من نقص النوم)."
+  },
+  {
+    "question": "What do 'Nightmare' and 'Nap' mean in Lesson 6?",
+    "options": [
+      "كابوس (حلم مزعج) — قيلولة",
+      "أرق — شخير",
+      "وسادة — سرير",
+      "صباح — مساء"
+    ],
+    "correct_index": 0,
+    "explanation": "'Nightmare' تعني (كابوس) و'Nap' تعني (قيلولة قصيرة)."
+  },
+  {
+    "question": "What does 'Morning person' mean in Lesson 6?",
+    "options": [
+      "شخص يستيقظ باكراً ويكون نشيطاً في الصباح",
+      "شخص يعمل في الليل فقط",
+      "طبيب متخصص في النوم",
+      "شخص ينام طوال النهار"
+    ],
+    "correct_index": 0,
+    "explanation": "'Morning person' تعني (شخص صباحي / يستيقظ باكراً بنشاط)."
+  },
+  {
+    "question": "What do 'Alert' and 'Stay awake' mean in Lesson 6?",
+    "options": [
+      "يقظ / منتبه — يبقى مستيقظاً",
+      "نعسان — يغط في النوم",
+      "مرتبك — يغمى عليه",
+      "حزين — يبكي"
+    ],
+    "correct_index": 0,
+    "explanation": "'Alert' تعني (يقظ/منتبه) و'Stay awake' تعني (يبقى مستيقظاً)."
+  },
+  {
+    "question": "What do 'Mental health' and 'Benefit' mean in Lesson 6?",
+    "options": [
+      "الصحة العقلية/النفسية — فائدة / منفعة",
+      "اللياقة البدنية — خسارة",
+      "الذاكرة — نسيان",
+      "الدماغ — صداع"
+    ],
+    "correct_index": 0,
+    "explanation": "'Mental health' تعني (الصحة العقلية/النفسية) و'Benefit' تعني (فائدة)."
+  },
+  {
+    "question": "What does 'Complex' mean in Lesson 6 ('Dreams are complex')?",
+    "options": [
+      "معقّد / مركّب",
+      "بسيط جداً",
+      "مضحك",
+      "قصير"
+    ],
+    "correct_index": 0,
+    "explanation": "كلمة 'Complex' تعني (معقّد)."
+  },
+  {
+    "question": "What do 'Affect' and 'Research' mean in Lesson 6?",
+    "options": [
+      "يؤثر على — بحث علمي / دراسة",
+      "يتجاهل — قصة خيالية",
+      "يصلح — عطلة",
+      "يشتري — فاتورة"
+    ],
+    "correct_index": 0,
+    "explanation": "'Affect' تعني (يؤثر على) و'Research' تعني (بحث علمي)."
+  },
+  {
+    "question": "What does 'Diving gear' mean in Lesson 6's vocabulary?",
+    "options": [
+      "عدّة / معدات الغطس",
+      "ملابس النوم",
+      "أدوات المطبخ",
+      "معدات التخييم"
+    ],
+    "correct_index": 0,
+    "explanation": "'Diving gear' تعني (عدّة / معدات الغطس)."
+  },
+  {
+    "question": "What do 'Review' and 'Embarrass' mean in Lesson 6?",
+    "options": [
+      "يراجع — يُحرج",
+      "ينسى — يمدح",
+      "يكتب — يقرأ",
+      "ينام — يستيقظ"
+    ],
+    "correct_index": 0,
+    "explanation": "'Review' تعني (يراجع) و'Embarrass' تعني (يُحرج)."
+  },
+  {
+    "question": "What does 'Otherwise' mean in Lesson 6?",
+    "options": [
+      "وإلا / بخلاف ذلك",
+      "دائماً",
+      "بسبب",
+      "في البداية"
+    ],
+    "correct_index": 0,
+    "explanation": "كلمة 'Otherwise' تعني (وإلا / بخلاف ذلك)."
+  },
+  {
+    "question": "Complete the agreement clause from Lesson 6: 'I didn't speak in my dream, and my brother ___.'",
+    "options": [
+      "didn't either",
+      "didn't too",
+      "did either",
+      "did too"
+    ],
+    "correct_index": 0,
+    "explanation": "بما أن الجملة الأولى منفية ('didn't speak')، نستخدم في التوافق 'didn't either'."
+  },
+  {
+    "question": "Complete the agreement clause from Lesson 6: 'I used to have nightmares, and my brother ___.'",
+    "options": [
+      "did too",
+      "didn't too",
+      "did either",
+      "didn't either"
+    ],
+    "correct_index": 0,
+    "explanation": "بما أن الجملة الأولى مثبتة ('used to have')، نستخدم في التوافق 'did too'."
+  },
+  {
+    "question": "Which sentence correctly uses 'used to' according to Lesson 6?",
+    "options": [
+      "She used to take a nap every afternoon.",
+      "She used to taking a nap every afternoon.",
+      "She use to took a nap every afternoon.",
+      "She was used to took a nap."
+    ],
+    "correct_index": 0,
+    "explanation": "نستخدم 'used to' + المصدر المجرد 'take': 'She used to take a nap every afternoon.'."
+  },
+  {
+    "question": "What is the past tense of 'get' and 'take' in Lesson 6?",
+    "options": [
+      "got and took",
+      "getted and taked",
+      "gotten and taken",
+      "gets and takes"
+    ],
+    "correct_index": 0,
+    "explanation": "الماضي البسيط من 'get' هو 'got' ومن 'take' هو 'took'."
+  },
+  {
+    "question": "What is the past tense of 'see' in Lesson 6 ('John ___ a strange dream last night')?",
+    "options": [
+      "saw",
+      "seed",
+      "seen",
+      "seeing"
+    ],
+    "correct_index": 0,
+    "explanation": "الماضي البسيط من الفعل الشاذ 'see' هو 'saw'."
+  },
+  {
+    "question": "Which sentence correctly follows the 'Verb + to + Infinitive' pattern from Lesson 6?",
+    "options": [
+      "We try to remember our dreams every morning.",
+      "We try remembering to our dreams.",
+      "We try remembered our dreams.",
+      "We try to remembered our dreams."
+    ],
+    "correct_index": 0,
+    "explanation": "الفعل 'try' يتبعه (to + المصدر المجرد 'remember'): 'We try to remember our dreams...'."
+  }
+]

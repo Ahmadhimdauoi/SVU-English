@@ -1,0 +1,332 @@
+[
+  {
+    "question": "How do you form the past tense of 'be' ('was / were') in Lesson 5 (Level 1)?",
+    "options": [
+      "Use 'was' with I/He/She/It and 'were' with We/You/They.",
+      "Use 'were' with I/He/She/It and 'was' with We/You/They.",
+      "Use 'did be' for all subjects.",
+      "Use 'was' for all plural subjects."
+    ],
+    "correct_index": 0,
+    "explanation": "في الماضي البسيط لفعل الكون: نستخدم 'was' للمفرد (I, He, She, It) و'were' للجمع والمخاطب (We, You, They)."
+  },
+  {
+    "question": "How do you negate 'was' and 'were' in Lesson 5?",
+    "options": [
+      "Add 'not' directly ('wasn't / weren't') without using 'didn't' (e.g., 'He wasn't active', 'We weren't angry').",
+      "Use 'didn't was' and 'didn't were'.",
+      "Use 'don't was' and 'don't were'.",
+      "Add '-ed' to 'was'."
+    ],
+    "correct_index": 0,
+    "explanation": "فعل الكون في الماضي لا يحتاج إلى فعل مساعد للنفي؛ نضيف 'not' مباشرة (wasn't / weren't)."
+  },
+  {
+    "question": "How do you form a Yes/No question with 'was' or 'were' in Lesson 5?",
+    "options": [
+      "Place 'Was' or 'Were' before the subject (e.g., 'Was she strict?', 'Were they friends?').",
+      "Start with 'Did' before 'was/were'.",
+      "Keep 'was/were' after the object.",
+      "Use 'Do' before 'were'."
+    ],
+    "correct_index": 0,
+    "explanation": "نقدم 'Was' أو 'Were' على الفاعل لتشكيل سؤال نعم/لا، مثل: 'Was she strict?'."
+  },
+  {
+    "question": "According to the Simple Past spelling rules in Lesson 5, how do regular verbs ending in '-e' (like 'invite' or 'apologize') change?",
+    "options": [
+      "Add only '-d' ('invited', 'apologized').",
+      "Add '-ed' keeping double 'e' ('inviteed').",
+      "Drop '-e' and add '-ied'.",
+      "Do not change the verb."
+    ],
+    "correct_index": 0,
+    "explanation": "إذا انتهى الفعل المنتظم بحرف '-e' نضيف '-d' فقط (invite -> invited، apologize -> apologized)."
+  },
+  {
+    "question": "How do regular verbs ending in a consonant + '-y' (like 'study') change in the Simple Past in Lesson 5?",
+    "options": [
+      "Change 'y' to 'i' and add '-ed' ('studied').",
+      "Keep 'y' and add '-ed' ('studyed').",
+      "Drop 'y' and add '-d' ('studid').",
+      "Add '-s' ('studys')."
+    ],
+    "correct_index": 0,
+    "explanation": "إذا انتهى الفعل بحرف ساكن يليه حرف 'y' (مثل study)، نقلب 'y' إلى 'i' ونضيف '-ed' لتصبح 'studied'."
+  },
+  {
+    "question": "How does a short regular verb like 'brag' change in the Simple Past in Lesson 5?",
+    "options": [
+      "Double the final consonant and add '-ed' ('bragged').",
+      "Add only '-d' ('bragd').",
+      "Change 'a' to 'o' ('brog').",
+      "Add '-ied' ('bragied')."
+    ],
+    "correct_index": 0,
+    "explanation": "نضاعف الحرف الساكن الأخير في الفعل القصير المنتهي بحرف صوتي واحد + ساكن واحد ثم نضيف '-ed' (brag -> bragged)."
+  },
+  {
+    "question": "How do most standard regular verbs (like 'talk' or 'accept') form the Simple Past in Lesson 5?",
+    "options": [
+      "Add '-ed' directly ('talked', 'accepted').",
+      "Add '-d' only.",
+      "Change the middle vowel.",
+      "Add '-ing'."
+    ],
+    "correct_index": 0,
+    "explanation": "في الحالة العامة للأفعال المنتظمة نضيف '-ed' مباشرة إلى نهاية الفعل (talk -> talked، accept -> accepted)."
+  },
+  {
+    "question": "How do you form a negative Simple Past sentence with a regular action verb in Lesson 5?",
+    "options": [
+      "Subject + didn't + base verb without '-ed' (e.g., 'She didn't argue with him', 'They didn't apologize').",
+      "Subject + didn't + verb(-ed) ('She didn't argued').",
+      "Subject + wasn't + base verb ('She wasn't argue').",
+      "Subject + not + verb(-ed)."
+    ],
+    "correct_index": 0,
+    "explanation": "في النفي بالماضي البسيط نستخدم 'didn't' متبوعة بالفعل في المصدر المجرد بدون '-ed': 'She didn't argue with him.'."
+  },
+  {
+    "question": "How do you form a Yes/No question in the Simple Past with an action verb in Lesson 5?",
+    "options": [
+      "Did + Subject + base verb? (e.g., 'Did you accept the invitation?').",
+      "Did + Subject + verb(-ed)? ('Did you accepted...?').",
+      "Was + Subject + base verb?",
+      "Do + Subject + verb(-ed)?"
+    ],
+    "correct_index": 0,
+    "explanation": "السؤال في الماضي البسيط يبدأ بـ 'Did' ويأتي بعد الفاعل الفعل في المصدر المجرد: 'Did you accept the invitation?'."
+  },
+  {
+    "question": "How is a normal Wh- question formed in the Simple Past in Lesson 5 ('What did you study?')?",
+    "options": [
+      "Wh-word + did + Subject + base verb?",
+      "Wh-word + Subject + verb(-ed)?",
+      "Wh-word + did + Subject + verb(-ed)?",
+      "Did + Wh-word + Subject + base verb?"
+    ],
+    "correct_index": 0,
+    "explanation": "صيغة أسئلة المعلومات العادية في الماضي البسيط هي: [Wh-word + did + Subject + Base Verb?]، مثل: 'What did you study?'."
+  },
+  {
+    "question": "What is the special rule when 'Who' asks about the SUBJECT of a past sentence ('Who apologized?') in Lesson 5?",
+    "options": [
+      "Do NOT use 'did'; use 'Who + past tense verb' directly ('Who apologized?').",
+      "Always insert 'did' after 'Who' ('Who did apologize?').",
+      "Use the base verb without '-ed' ('Who apologize?').",
+      "Use 'was' before 'apologized' ('Who was apologized?')."
+    ],
+    "correct_index": 0,
+    "explanation": "عندما تسأل 'Who' عن الفاعل نفسه لا نستخدم الفعل المساعد 'did'، بل نضع الفعل بصيغة الماضي مباشرة: 'Who apologized?'."
+  },
+  {
+    "question": "In the sentence 'I gave Sara the phone', what is 'Sara' and what is 'the phone' according to Lesson 5?",
+    "options": [
+      "'Sara' is the Indirect Object (recipient/person); 'the phone' is the Direct Object (the thing given).",
+      "'Sara' is the Direct Object; 'the phone' is the Indirect Object.",
+      "Both are verbs.",
+      "'Sara' is an adverb of frequency."
+    ],
+    "correct_index": 0,
+    "explanation": "المفعول غير المباشر (Indirect Object) هو الشخص المستلم ('Sara')، والمفعول المباشر (Direct Object) هو الشيء نفسه ('the phone')."
+  },
+  {
+    "question": "In 'The matchmaker didn't give Henry the correct suggestions', which phrase is the Direct Object?",
+    "options": [
+      "the correct suggestions",
+      "Henry",
+      "The matchmaker",
+      "didn't give"
+    ],
+    "correct_index": 0,
+    "explanation": "الشيء الذي أُعطي هو 'the correct suggestions' (مفعول به مباشر)، بينما 'Henry' هو المستلم (مفعول به غير مباشر)."
+  },
+  {
+    "question": "What do 'Marriage' and 'Friendship' mean in Lesson 5's Relationships vocabulary?",
+    "options": [
+      "الزواج — الصداقة",
+      "الطلاق — العداوة",
+      "القيادة — المساواة",
+      "الخلاف — الاعتذار"
+    ],
+    "correct_index": 0,
+    "explanation": "'Marriage' تعني (الزواج) و'Friendship' تعني (الصداقة)."
+  },
+  {
+    "question": "What does 'Matchmaker' mean in Lesson 5?",
+    "options": [
+      "خاطبة / وسيط زواج",
+      "حكم مباراة",
+      "مدير شركة",
+      "جار"
+    ],
+    "correct_index": 0,
+    "explanation": "'Matchmaker' تعني (خاطبة / وسيط زواج)."
+  },
+  {
+    "question": "What do 'Leader' and 'Equal' mean in Lesson 5's Relationships vocabulary?",
+    "options": [
+      "قائد — متساوي / متكافئ",
+      "تابع — مختلف",
+      "صارم — غاضب",
+      "نشيط — متفاخر"
+    ],
+    "correct_index": 0,
+    "explanation": "'Leader' تعني (قائد) و'Equal' تعني (متساوي/متكافئ)."
+  },
+  {
+    "question": "What does 'Date' mean in Lesson 5's Relationships vocabulary?",
+    "options": [
+      "موعد غرامي / لقاء تعارف",
+      "فحص طبي",
+      "رحلة طيران",
+      "تذكرة ذهاب"
+    ],
+    "correct_index": 0,
+    "explanation": "كلمة 'Date' في سياق العلاقات تعني (موعد غرامي / لقاء تعارف)."
+  },
+  {
+    "question": "What does 'Accept an invitation' mean in Lesson 5?",
+    "options": [
+      "يقبل دعوة",
+      "يرفض طلباً",
+      "يعطي أوامر",
+      "يتجادل مع"
+    ],
+    "correct_index": 0,
+    "explanation": "'Accept an invitation' تعني (يقبل دعوة)."
+  },
+  {
+    "question": "What do 'Suggestions' and 'Understand' mean in Lesson 5?",
+    "options": [
+      "اقتراحات — يفهم",
+      "أوامر — يتجاهل",
+      "اعتذارات — يتفاخر",
+      "خلافات — يغضب"
+    ],
+    "correct_index": 0,
+    "explanation": "'Suggestions' تعني (اقتراحات) و'Understand' تعني (يفهم)."
+  },
+  {
+    "question": "What does 'Apologize' mean in Lesson 5?",
+    "options": [
+      "يعتذر",
+      "يتفاخر",
+      "يتجادل",
+      "يأمر"
+    ],
+    "correct_index": 0,
+    "explanation": "الفعل 'Apologize' يعني (يعتذر)."
+  },
+  {
+    "question": "What do 'Active' and 'Give orders' represent in Lesson 5's Communication Spectrum?",
+    "options": [
+      "Neutral actions: نشيط / فعّال — يعطي أوامر",
+      "Conflict actions: يعتذر — يفهم",
+      "Sleep states: نائم — متعب",
+      "Medical symptoms: صداع — حمى"
+    ],
+    "correct_index": 0,
+    "explanation": "في طيف التواصل بالدرس الخامس: 'Active' (نشيط) و'Give orders' (يعطي أوامر) مصنفان ضمن الجانب المحايد."
+  },
+  {
+    "question": "What do 'Argue', 'Angry', and 'Brag' mean in Lesson 5's Friction/Conflict spectrum?",
+    "options": [
+      "يتجادل / يتشاجر بالكلام — غاضب — يتفاخر",
+      "يوافق — سعيد — متواضع",
+      "يستمع — هادئ — يعتذر",
+      "يسافر — يدرس — يعمل"
+    ],
+    "correct_index": 0,
+    "explanation": "ضمن جانب الاحتكاك والخلاف: Argue تعني (يتجادل)، Angry تعني (غاضب)، وBrag تعني (يتفاخر)."
+  },
+  {
+    "question": "Which past sentence is correctly formed according to Lesson 5?",
+    "options": [
+      "We weren't angry after the meeting.",
+      "We wasn't angry after the meeting.",
+      "We didn't were angry after the meeting.",
+      "We not were angry after the meeting."
+    ],
+    "correct_index": 0,
+    "explanation": "مع الفاعل الجمع 'We' نستخدم 'weren't' للنفي في الماضي: 'We weren't angry...'."
+  },
+  {
+    "question": "Which sentence correctly uses a regular past verb ending in '-ied' in Lesson 5?",
+    "options": [
+      "She studied English yesterday.",
+      "She studyed English yesterday.",
+      "She didn't studied English yesterday.",
+      "Did she studied English yesterday?"
+    ],
+    "correct_index": 0,
+    "explanation": "في الإثبات نحول 'study' إلى 'studied': 'She studied English yesterday.'."
+  },
+  {
+    "question": "What is the correct short answer to 'Did you accept the invitation?' in Lesson 5?",
+    "options": [
+      "Yes, I did. / No, I didn't.",
+      "Yes, I accepted. / No, I not accept.",
+      "Yes, I was. / No, I wasn't.",
+      "Yes, I do. / No, I don't."
+    ],
+    "correct_index": 0,
+    "explanation": "السؤال المبدوء بـ 'Did' يُجاب عنه بـ 'Yes, I did.' أو 'No, I didn't.'."
+  },
+  {
+    "question": "In Lesson 5, how is 'Cross-cultural' used to describe a marriage or friendship?",
+    "options": [
+      "A marriage or friendship between people from different cultures.",
+      "A marriage between people from the exact same street.",
+      "A business contract between two banks.",
+      "A medical checkup at a clinic."
+    ],
+    "correct_index": 0,
+    "explanation": "'Cross-cultural' تعني عابر للثقافات (علاقة أو زواج بين أشخاص من ثقافات مختلفة)."
+  },
+  {
+    "question": "What does 'Strict' mean when describing a parent or teacher in Lesson 5 ('She was strict')?",
+    "options": [
+      "صارم / حازم",
+      "متساهل جداً",
+      "كثير التفاخر",
+      "معتذر"
+    ],
+    "correct_index": 0,
+    "explanation": "كلمة 'Strict' تعني (صارم / حازم)."
+  },
+  {
+    "question": "Which question asks about the object of a past action in Lesson 5?",
+    "options": [
+      "What did you study?",
+      "Who apologized?",
+      "Who bragged?",
+      "Who argued?"
+    ],
+    "correct_index": 0,
+    "explanation": "'What did you study?' يسأل عن المفعول به (ماذا درست؟) ولذلك نستخدم 'did + المصدر'."
+  },
+  {
+    "question": "Which question asks about the subject of a past action in Lesson 5?",
+    "options": [
+      "Who apologized?",
+      "What did you study?",
+      "Where did they go?",
+      "When did she arrive?"
+    ],
+    "correct_index": 0,
+    "explanation": "'Who apologized?' يسأل عن الفاعل (مَن اعتذر؟) ولذلك لا نستخدم 'did'."
+  },
+  {
+    "question": "Which sentence follows the exact word order [Subject + Verb + Indirect Object + Direct Object] from Lesson 5?",
+    "options": [
+      "I gave Sara the phone.",
+      "I gave the phone Sara.",
+      "Sara I gave the phone.",
+      "I the phone gave Sara."
+    ],
+    "correct_index": 0,
+    "explanation": "الترتيب الصحيح هو: الفاعل (I) + الفعل (gave) + المفعول غير المباشر/الشخص (Sara) + المفعول المباشر/الشيء (the phone)."
+  }
+]

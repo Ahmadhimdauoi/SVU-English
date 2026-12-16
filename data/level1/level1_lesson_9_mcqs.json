@@ -1,0 +1,332 @@
+[
+  {
+    "question": "What does 'Nonrefundable' mean in Lesson 9's travel/flight vocabulary?",
+    "options": [
+      "غير قابل للاسترداد (لا يمكن استرجاع ثمن التذكرة)",
+      "مجاني بالكامل",
+      "مفتوح التاريخ",
+      "درجة رجال الأعمال"
+    ],
+    "correct_index": 0,
+    "explanation": "'Nonrefundable' تعني (غير قابل للاسترداد)."
+  },
+  {
+    "question": "What do 'Fare' and 'Round ticket' mean in Lesson 9?",
+    "options": [
+      "تكاليف النقل / أجرة السفر — تذكرة ذهاب وإياب",
+      "وزن الأمتعة — جواز سفر",
+      "مقعد النافذة — بوابة الصعود",
+      "تأخير الرحلة — إلغاء الحجز"
+    ],
+    "correct_index": 0,
+    "explanation": "'Fare' تعني (أجرة السفر/تكاليف النقل) و'Round ticket' تعني (تذكرة ذهاب وإياب)."
+  },
+  {
+    "question": "What do 'First class', 'Business class', and 'Coach' mean in Lesson 9's airplane cabin classes?",
+    "options": [
+      "الدرجة الأولى — درجة رجال الأعمال — الدرجة الاقتصادية",
+      "قمرة القيادة — المطبخ — مخزن الأمتعة",
+      "القطار السريع — العبّارة — الحافلة",
+      "فندق 5 نجوم — شقة — فيلا"
+    ],
+    "correct_index": 0,
+    "explanation": "درجات الطيران في الدرس التاسع: First class (الدرجة الأولى)، Business class (درجة رجال الأعمال)، وCoach (الدرجة الاقتصادية)."
+  },
+  {
+    "question": "What do 'Aisle seat', 'Jet lag', and 'Depart' mean in Lesson 9?",
+    "options": [
+      "مقعد بجوار الممر — إرهاق السفر (اختلاف التوقيت) — يغادر",
+      "مقعد بجانب النافذة — تأشيرة دخول — يصل",
+      "حزام الأمان — حقيبة يد — يحجز",
+      "مطار دولي — سائق — تذكرة"
+    ],
+    "correct_index": 0,
+    "explanation": "في مفردات الطيران بالدرس التاسع: Aisle seat (مقعد بجوار الممر)، Jet lag (إرهاق السفر)، وDepart (يغادر)."
+  },
+  {
+    "question": "According to Lesson 9's golden rule for '-ing' vs. '-ed' adjectives, when do we use an '-ing' adjective (like 'boring' or 'exciting')?",
+    "options": [
+      "To describe the giver/cause/reason of the feeling (e.g., 'The flight is boring' = the flight causes boredom).",
+      "To describe how a person feels inside.",
+      "Only in past continuous verbs.",
+      "Only before plural nouns."
+    ],
+    "correct_index": 0,
+    "explanation": "الصفة المنتهية بـ '-ing' تصف الشيء أو الشخص المسبّب للشعور (مثل: The flight is boring)."
+  },
+  {
+    "question": "When do we use an '-ed' adjective (like 'bored' or 'excited') in Lesson 9?",
+    "options": [
+      "To describe the receiver who experiences/feels the emotion (e.g., 'The traveler is bored').",
+      "To describe inanimate objects like flights or movies.",
+      "To describe the weather.",
+      "Only in future tense sentences."
+    ],
+    "correct_index": 0,
+    "explanation": "الصفة المنتهية بـ '-ed' تصف الشخص المتلقي للشعور والمتأثر به (مثل: The traveler is bored)."
+  },
+  {
+    "question": "Which sentence from Lesson 9 correctly contrasts '-ing' and '-ed' adjectives?",
+    "options": [
+      "The flight was boring, so the traveler felt bored.",
+      "The flight was bored, so the traveler felt boring.",
+      "The scenery looked amazed, so I was amazing.",
+      "The roller coaster was frightened, so we were frightening."
+    ],
+    "correct_index": 0,
+    "explanation": "الرحلة هي السبب ('boring') والمسافر هو المتأثر بالشعور ('bored')."
+  },
+  {
+    "question": "What do 'Rugged' and 'Flash flood' mean in Lesson 9's 'The Great Outdoors' vocabulary?",
+    "options": [
+      "وعر / صخري — فيضان مفاجئ",
+      "ناعم / رملي — جفاف",
+      "مزدحم — ضبابي",
+      "سريع — مريح"
+    ],
+    "correct_index": 0,
+    "explanation": "'Rugged' تعني (وعر/صخري) و'Flash flood' تعني (فيضان مفاجئ)."
+  },
+  {
+    "question": "What do 'Scenery' and 'Blossom' mean in Lesson 9?",
+    "options": [
+      "مشهد طبيعي / مناظر طبيعية — براعم / أزهار متفتحة",
+      "صحراء قاحلة — ثلوج",
+      "طريق سريع — نفق",
+      "فندق — مطعم"
+    ],
+    "correct_index": 0,
+    "explanation": "'Scenery' تعني (مشهد طبيعي) و'Blossom' تعني (براعم/أزهار)."
+  },
+  {
+    "question": "What do 'Flat tire', 'Spare', and 'Pull over' mean in Lesson 9's 'Bumps in the Road' vocabulary?",
+    "options": [
+      "إطار مفرغ من الهواء (بنشر) — إطار احتياطي/إضافي — يتوقف على جانب الطريق",
+      "وقود ممتلئ — مقود السيارة — يسرع",
+      "تذكرة طيران — جواز سفر — يقلع",
+      "مدينة ملاهي — قطار — جسر"
+    ],
+    "correct_index": 0,
+    "explanation": "ضمن متاعب الطريق: Flat tire (إطار مفرغ من الهواء)، Spare (إطار احتياطي)، وPull over (يتوقف على جانب الطريق)."
+  },
+  {
+    "question": "What do 'Amusement park', 'Roller coaster', and 'Interstate' mean in Lesson 9?",
+    "options": [
+      "مدينة ملاهي — قطار أفعواني (لعبة الأفعوانية) — طريق سريع بين الولايات",
+      "حديقة حيوان — متحف — شارع فرعي",
+      "مطار — طائرة — مدرج",
+      "ميناء — سفينة — بحر"
+    ],
+    "correct_index": 0,
+    "explanation": "في الدرس التاسع: Amusement park (مدينة ملاهي)، Roller coaster (قطار أفعواني)، وInterstate (طريق سريع يربط الولايات)."
+  },
+  {
+    "question": "How do one-syllable adjectives (like 'cheap' or 'hot') form the Comparative in Lesson 9?",
+    "options": [
+      "Add '-er' + 'than' (e.g., 'cheaper than', 'hotter than').",
+      "Use 'more' before the adjective ('more cheap than').",
+      "Add '-est' + 'than' ('cheapest than').",
+      "Use 'the most' before the adjective."
+    ],
+    "correct_index": 0,
+    "explanation": "الصفات ذات المقطع الواحد تأخذ '-er' متبوعة بـ 'than' عند المقارنة بين اثنين: 'cheaper than'، 'hotter than'."
+  },
+  {
+    "question": "How do adjectives ending in '-y' (like 'easy' or 'lazy') form the Comparative in Lesson 9?",
+    "options": [
+      "Drop 'y' and add '-ier' ('easier than', 'lazier than').",
+      "Keep 'y' and add '-er' ('easyer than').",
+      "Use 'more easy than'.",
+      "Add '-iest' ('easiest than')."
+    ],
+    "correct_index": 0,
+    "explanation": "الصفات المنتهية بـ '-y' يقلب فيها حرف 'y' إلى 'i' ونضيف '-er' في المقارنة: 'easier'، 'lazier'."
+  },
+  {
+    "question": "How do adjectives with two or more syllables (like 'beautiful' or 'exciting') form the Comparative in Lesson 9?",
+    "options": [
+      "Use 'more + adjective + than' (e.g., 'more beautiful than').",
+      "Add '-er' to the end ('beautifuler than').",
+      "Add '-est' to the end ('beautifulest').",
+      "Use 'the best' before the adjective."
+    ],
+    "correct_index": 0,
+    "explanation": "الصفات الطويلة (مقطعان فأكثر) تسبق بـ 'more' وتليها 'than': 'more beautiful than'."
+  },
+  {
+    "question": "What word must always precede a Superlative Adjective in Lesson 9?",
+    "options": [
+      "'the' (e.g., 'the largest', 'the most interesting', 'the best').",
+      "'than'",
+      "'more'",
+      "'a' or 'an'"
+    ],
+    "correct_index": 0,
+    "explanation": "صيغة التفضيل المطلق (Superlative) تُسبق دائماً بأداة التعريف 'the'."
+  },
+  {
+    "question": "How do 1-syllable and '-y' adjectives form the Superlative in Lesson 9?",
+    "options": [
+      "1-syllable: 'the + adj + est' ('the largest') | ends in '-y': 'the + adj(-iest)' ('the laziest').",
+      "1-syllable: 'the most + adj' | ends in '-y': 'the more + adj'.",
+      "Both take '-er than'.",
+      "Neither uses 'the'."
+    ],
+    "correct_index": 0,
+    "explanation": "في التفضيل المطلق: المقطع الواحد يأخذ 'the + -est' ('the largest')، والمنتهي بـ '-y' يأخذ 'the + -iest' ('the laziest')."
+  },
+  {
+    "question": "How do long multi-syllable adjectives (like 'interesting' or 'exciting') form the Superlative in Lesson 9?",
+    "options": [
+      "'the most + adjective' (e.g., 'the most interesting', 'the most exciting').",
+      "'the + adjective + est' ('the interestingest').",
+      "'more + adjective + than'.",
+      "'the best + adjective'."
+    ],
+    "correct_index": 0,
+    "explanation": "الصفات الطويلة في التفضيل المطلق تأخذ 'the most + الصفة': 'the most interesting'."
+  },
+  {
+    "question": "What are the irregular Comparative and Superlative forms of 'good' and 'bad' in Lesson 9?",
+    "options": [
+      "good -> better / the best | bad -> worse / the worst",
+      "good -> gooder / the goodest | bad -> badder / the baddest",
+      "good -> more good / the most good | bad -> more bad / the most bad",
+      "good -> best / the better | bad -> worst / the worse"
+    ],
+    "correct_index": 0,
+    "explanation": "الصفات الشاذة في الدرس التاسع: good -> better (مقارنة) / the best (تفضيل)، وbad -> worse (مقارنة) / the worst (تفضيل)."
+  },
+  {
+    "question": "What is a 'Predicate Adjective' in Lesson 9 ('The destination looked beautiful')?",
+    "options": [
+      "An adjective placed after a linking verb (like 'look', 'feel', 'smell') that describes the subject.",
+      "An adjective placed before a verb to show time.",
+      "A noun used at the beginning of a question.",
+      "A preposition describing movement."
+    ],
+    "correct_index": 0,
+    "explanation": "الصفة الإسنادية (Predicate Adjective) تأتي بعد فعل الربط (look, feel, smell) وتصف الفاعل."
+  },
+  {
+    "question": "In Lesson 9's 'Word Families', which word is the Verb and which is the Noun for 'Analyze / Analysis'?",
+    "options": [
+      "Analyze = Verb (يحلل) | Analysis = Noun (تحليل)",
+      "Analyze = Noun | Analysis = Verb",
+      "Both are adjectives.",
+      "Both are prepositions."
+    ],
+    "correct_index": 0,
+    "explanation": "'Analyze' هو الفعل (يحلل) و'Analysis' هو الاسم (تحليل)."
+  },
+  {
+    "question": "In Lesson 9's 'Word Families', what are the parts of speech for 'Educate' and 'Educational'?",
+    "options": [
+      "Educate = Verb (يعلّم) | Educational = Adjective (تعليمي)",
+      "Educate = Adjective | Educational = Verb",
+      "Both are nouns.",
+      "Educate = Adverb | Educational = Noun"
+    ],
+    "correct_index": 0,
+    "explanation": "'Educate' فعل (يعلّم) و'Educational' صفة (تعليمي)."
+  },
+  {
+    "question": "In Lesson 9's 'Word Families', how do 'Photograph' and 'Photography' differ?",
+    "options": [
+      "Photograph = Noun/Verb (صورة فوتوغرافية / يصوّر) | Photography = Noun (فن التصوير الفوتوغرافي)",
+      "Photograph = Adjective | Photography = Verb",
+      "Both mean 'painting'.",
+      "Neither is related to cameras."
+    ],
+    "correct_index": 0,
+    "explanation": "'Photograph' تعني صورة أو فعل التصوير، بينما 'Photography' تعني مجال/فن التصوير الفوتوغرافي."
+  },
+  {
+    "question": "In Lesson 9's 'Word Families', how can 'Record' function?",
+    "options": [
+      "As both a Noun (سجل / تسجيل) and a Verb (يسجّل).",
+      "Only as an adjective.",
+      "Only as a conjunction.",
+      "Only in the future tense."
+    ],
+    "correct_index": 0,
+    "explanation": "كلمة 'Record' تُستخدم كاسم (سجل/تسجيل) وكفعل (يسجّل)."
+  },
+  {
+    "question": "Which sentence from Ali's postcard in Lesson 9 contains a Comparative Adjective?",
+    "options": [
+      "It is hotter than my hometown.",
+      "The beaches are the best!",
+      "The flight was boring.",
+      "The scenery here looks amazing."
+    ],
+    "correct_index": 0,
+    "explanation": "'It is hotter than my hometown' تحتوي على صيغة المقارنة 'hotter than'."
+  },
+  {
+    "question": "Which sentence from Ali's postcard in Lesson 9 contains a Superlative Adjective?",
+    "options": [
+      "My trip to Cancun is the most exciting adventure! / The beaches are the best!",
+      "It is hotter than my hometown.",
+      "The flight was boring.",
+      "The scenery here looks amazing."
+    ],
+    "correct_index": 0,
+    "explanation": "تحتوي الجملتان على صيغتي التفضيل المطلق: 'the most exciting' و'the best'."
+  },
+  {
+    "question": "Why is 't' doubled in 'hotter than' in Lesson 9?",
+    "options": [
+      "Because 'hot' is a short 1-syllable adjective ending in consonant-vowel-consonant (CVC).",
+      "Because all adjectives double their last letter.",
+      "Because 'hot' ends in '-y'.",
+      "Because 'hot' has three syllables."
+    ],
+    "correct_index": 0,
+    "explanation": "في الصفات القصيرة ذات المقطع الواحد المنتهية بحرف صوتي واحد يليه حرف ساكن واحد (مثل hot)، نضاعف الحرف الساكن الأخير قبل إضافة '-er' (hotter)."
+  },
+  {
+    "question": "Which sentence correctly uses a Superlative for a 3-item comparison in Lesson 9?",
+    "options": [
+      "First class is the most expensive option on the plane.",
+      "First class is more expensive option on the plane.",
+      "First class is the expensivest option on the plane.",
+      "First class is expensive than coach."
+    ],
+    "correct_index": 0,
+    "explanation": "الصفة الطويلة 'expensive' تأخذ 'the most' في التفضيل المطلق: 'the most expensive'."
+  },
+  {
+    "question": "What should a driver do when getting a 'flat tire' on the 'interstate' according to Lesson 9's vocabulary?",
+    "options": [
+      "Pull over safely and use the spare tire.",
+      "Buy a nonrefundable round ticket.",
+      "Book an aisle seat in coach.",
+      "Check the bulletin board."
+    ],
+    "correct_index": 0,
+    "explanation": "عند حدوث بنشر ('flat tire') على الطريق السريع ('interstate')، يجب التوقف على الجانب ('pull over') واستخدام الإطار الاحتياطي ('spare')."
+  },
+  {
+    "question": "Which sentence is grammatically correct in Lesson 9?",
+    "options": [
+      "Coach is cheaper than business class.",
+      "Coach is more cheap than business class.",
+      "Coach is cheapest than business class.",
+      "Coach is cheap than business class."
+    ],
+    "correct_index": 0,
+    "explanation": "'cheap' صفة من مقطع واحد، لذا نضيف '-er' + 'than': 'cheaper than'."
+  },
+  {
+    "question": "In 'The scenery here looks amazing', what is the word 'amazing'?",
+    "options": [
+      "A predicate adjective with '-ing' describing the scenery (the cause of amazement).",
+      "A past tense verb.",
+      "A comparative adverb.",
+      "An irregular plural noun."
+    ],
+    "correct_index": 0,
+    "explanation": "'amazing' صفة إسنادية (Predicate Adjective) جاءت بعد فعل الربط 'looks' وتنتهي بـ '-ing' لأنها تصف المنظر المسبّب للإعجاب."
+  }
+]

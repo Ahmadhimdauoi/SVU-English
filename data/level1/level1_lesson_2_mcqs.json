@@ -1,0 +1,332 @@
+[
+  {
+    "question": "When is the Present Continuous tense used in Lesson 2 (Level 1)?",
+    "options": [
+      "For actions happening right now / in progress at this moment.",
+      "Only for completed historical events.",
+      "Only for permanent scientific facts.",
+      "Only for past habits that stopped."
+    ],
+    "correct_index": 0,
+    "explanation": "نستخدم الحاضر المستمر للأفعال الجارية والمستمرة في لحظة الكلام (الآن)."
+  },
+  {
+    "question": "What is the affirmative formula for the Present Continuous in Lesson 2?",
+    "options": [
+      "Subject + am / is / are + verb(-ing)",
+      "Subject + do / does + verb(-ing)",
+      "Subject + was / were + base verb",
+      "Subject + will + verb(-ing)"
+    ],
+    "correct_index": 0,
+    "explanation": "القاعدة الإثباتية للحاضر المستمر هي: [Subject + am/is/are + verb(-ing)]."
+  },
+  {
+    "question": "Which keywords commonly signal the Present Continuous in Lesson 2?",
+    "options": [
+      "Now, Right now, At the moment, Today",
+      "Yesterday, Last year, Ago",
+      "Always, Every Sunday, Usually",
+      "In 1995, Last night"
+    ],
+    "correct_index": 0,
+    "explanation": "من الكلمات الدالة على الحاضر المستمر: Now، Right now، At the moment، Today."
+  },
+  {
+    "question": "How do you form a negative sentence in the Present Continuous in Lesson 2?",
+    "options": [
+      "Add 'not' after am/is/are (e.g., 'She isn't / is not spending money').",
+      "Use 'doesn't' before the '-ing' verb.",
+      "Drop 'am/is/are' completely.",
+      "Add '-ed' to the verb."
+    ],
+    "correct_index": 0,
+    "explanation": "لنفي الحاضر المستمر نضع 'not' بعد am/is/are مباشرة: 'She isn't (is not) spending money.'."
+  },
+  {
+    "question": "How do you form a Yes/No question in the Present Continuous in Lesson 2?",
+    "options": [
+      "Invert am/is/are before the subject (e.g., 'Are they shopping online?').",
+      "Start with 'Do' before 'they shopping'.",
+      "Put '-ing' on 'Are'.",
+      "Use 'Did' at the beginning."
+    ],
+    "correct_index": 0,
+    "explanation": "للسؤال في الحاضر المستمر نقدم (Am / Is / Are) على الفاعل، مثل: 'Are they shopping online?'."
+  },
+  {
+    "question": "According to the '-ing Spelling Rules' in Lesson 2, how does 'Shop' become 'Shopping'?",
+    "options": [
+      "When a short verb ends in one vowel + one consonant, double the final consonant before adding '-ing'.",
+      "Always double every letter in the word.",
+      "Drop the 'o' and add '-ing'.",
+      "Add '-eing' to all verbs."
+    ],
+    "correct_index": 0,
+    "explanation": "عند انتهاء الفعل القصير بحرف صوتي واحد يليه حرف ساكن واحد (مثل shop)، نضاعف الحرف الساكن الأخير قبل إضافة -ing لتصبح 'Shopping'."
+  },
+  {
+    "question": "According to the '-ing Spelling Rules' in Lesson 2, how does 'Purchase' become 'Purchasing'?",
+    "options": [
+      "Drop the silent final '-e' before adding '-ing'.",
+      "Keep the '-e' and double the 's'.",
+      "Change '-e' to '-y'.",
+      "Add '-ed' first."
+    ],
+    "correct_index": 0,
+    "explanation": "إذا انتهى الفعل بحرف 'e' صامت (مثل purchase)، نحذف حرف 'e' قبل إضافة -ing لتصبح 'Purchasing'."
+  },
+  {
+    "question": "How does 'Browse' change when adding '-ing' in Lesson 2 ('Sara is browsing an online mall')?",
+    "options": [
+      "Drop the silent '-e' -> 'browsing'.",
+      "Double the 'w' -> 'browwsing'.",
+      "Keep '-e' -> 'browseing'.",
+      "Change 's' to 'z'."
+    ],
+    "correct_index": 0,
+    "explanation": "الفعل 'browse' ينتهي بـ 'e' صامتة، لذا تُحذف عند إضافة -ing ليصبح 'browsing'."
+  },
+  {
+    "question": "Which preposition is used with cities and countries in Lesson 2 ('___ Dubai')?",
+    "options": [
+      "IN ('in Dubai')",
+      "ON ('on Dubai')",
+      "AT ('at Dubai')",
+      "BETWEEN ('between Dubai')"
+    ],
+    "correct_index": 0,
+    "explanation": "نستخدم 'IN' للمدن والدول والمساحات الواسعة ('in Dubai')."
+  },
+  {
+    "question": "Which preposition is used with streets and the internet in Lesson 2 ('___ Main Street' / '___ the internet')?",
+    "options": [
+      "ON ('on Main Street' / 'on the internet')",
+      "IN ('in the internet')",
+      "AT ('at Main Street' without a number)",
+      "NEXT TO"
+    ],
+    "correct_index": 0,
+    "explanation": "نستخدم 'ON' للشوارع والأسطح والإنترنت ('on Main Street' / 'on the internet')."
+  },
+  {
+    "question": "Which preposition is used for a specific shop or exact street address in Lesson 2 ('___ the bakery' / '___ 123 Oxford St')?",
+    "options": [
+      "AT ('at the bakery' / 'at 123 Oxford St')",
+      "IN ('in 123 Oxford St')",
+      "ON ('on 123 Oxford St')",
+      "ACROSS"
+    ],
+    "correct_index": 0,
+    "explanation": "نستخدم 'AT' للنقاط المحددة والعناوين الدقيقة برقم المبنى ('at the bakery' / 'at 123 Oxford St')."
+  },
+  {
+    "question": "In Lesson 2's 'Navigating the Mall' map, what does 'Next to' mean ('next to the bookstore')?",
+    "options": [
+      "بجوار / بجانب",
+      "مقابل (في الجهة الأخرى)",
+      "أعلى / فوق",
+      "بين شيئين"
+    ],
+    "correct_index": 0,
+    "explanation": "'Next to' تعني (بجوار / بجانب)."
+  },
+  {
+    "question": "In 'Navigating the Mall' (Lesson 2), what does 'Across from' mean ('across from the parking')?",
+    "options": [
+      "مقابل / في الجهة المقابلة",
+      "داخل",
+      "تحت",
+      "بين"
+    ],
+    "correct_index": 0,
+    "explanation": "'Across from' تعني (مقابل / في الجهة المقابلة)."
+  },
+  {
+    "question": "In 'Navigating the Mall' (Lesson 2), what do 'Between' and 'On top of' mean?",
+    "options": [
+      "Between: بين (شيئين/مكانين) | On top of: أعلى / فوق سطح",
+      "Between: خلف | On top of: أمام",
+      "Between: بجانب | On top of: تحت",
+      "Between: داخل | On top of: خارج"
+    ],
+    "correct_index": 0,
+    "explanation": "'Between' تعني (بين مكانين مثل: between the bakery and the exit)، و'On top of' تعني (أعلى / فوق)."
+  },
+  {
+    "question": "What defines a Transitive Verb in Lesson 2's 'The Sorting Table'?",
+    "options": [
+      "A verb that requires a direct object to complete its meaning (e.g., 'spend [his money]', 'delivers [groceries]', 'saves [energy]').",
+      "A verb that never takes an object.",
+      "A verb that only appears after 'to'.",
+      "A verb used exclusively in questions."
+    ],
+    "correct_index": 0,
+    "explanation": "الفعل المتعدي (Transitive Verb) يحتاج إلى مفعول به مباشر لإتمام المعنى، مثل: spend his money، delivers groceries، saves energy."
+  },
+  {
+    "question": "Why are 'waiting (at the mall)', 'looking (for a parking)', and 'go (shopping)' classified as Intransitive in Lesson 2?",
+    "options": [
+      "Because they do not take a direct object (phrases like 'at the mall' or 'for a parking' are prepositional phrases, not direct objects).",
+      "Because they are nouns, not verbs.",
+      "Because they end in '-ed'.",
+      "Because they are modal verbs."
+    ],
+    "correct_index": 0,
+    "explanation": "الأفعال اللازمة (Intransitive) مثل waiting وlooking وgo لا تأخذ مفعولاً به مباشراً، وما يتبعها مثل 'at the mall' هو شبه جملة جار ومجرور."
+  },
+  {
+    "question": "When do we use 'Will + verb' for the future according to Lesson 2?",
+    "options": [
+      "For quick/spontaneous decisions, promises, and general predictions without strong present evidence.",
+      "Only for actions happening right now.",
+      "Only for plans arranged months ago.",
+      "Only for past habits."
+    ],
+    "correct_index": 0,
+    "explanation": "نستخدم 'Will + المصدر' للقرارات السريعة والوعود والتنبؤات العامة."
+  },
+  {
+    "question": "When do we use 'am/is/are + going to + verb' according to Lesson 2?",
+    "options": [
+      "For pre-planned intentions and predictions based on clear present evidence.",
+      "Only for sudden, unplanned reactions.",
+      "Only for completed actions yesterday.",
+      "Without any subject."
+    ],
+    "correct_index": 0,
+    "explanation": "نستخدم 'am/is/are + going to + المصدر' للنوايا والخطط المعدّة مسبقاً، وللتوقعات المبنية على دليل واضح في الحاضر."
+  },
+  {
+    "question": "What does 'Window-shopping' mean in Lesson 2's Shopper's Toolkit?",
+    "options": [
+      "مشاهدة واجهات المتاجر دون شراء",
+      "الشراء عبر الإنترنت",
+      "إرجاع البضاعة",
+      "الدفع نقداً"
+    ],
+    "correct_index": 0,
+    "explanation": "'Window-shopping' تعني (مشاهدة واجهات المحلات والتفرج على البضائع دون شراء)."
+  },
+  {
+    "question": "What does 'Purchase' mean in Lesson 2?",
+    "options": [
+      "يشتري / عملية شراء",
+      "يبيع",
+      "يستعير",
+      "يُصلح"
+    ],
+    "correct_index": 0,
+    "explanation": "'Purchase' تعني (يشتري / شراء)."
+  },
+  {
+    "question": "What does 'Place an order' mean in Lesson 2?",
+    "options": [
+      "يضع طلبية / يطلب منتجاً",
+      "يلغي الرحلة",
+      "يغلق المتجر",
+      "يرتب الغرفة"
+    ],
+    "correct_index": 0,
+    "explanation": "عبارة 'Place an order' تعني (يضع طلبية / يقوم بطلب شراء)."
+  },
+  {
+    "question": "What does 'Transaction' mean in Lesson 2's Shopper's Toolkit?",
+    "options": [
+      "عملية تجارية / معاملة مالية",
+      "موقف سيارات",
+      "مخبز",
+      "خصم"
+    ],
+    "correct_index": 0,
+    "explanation": "كلمة 'Transaction' تعني (عملية تجارية / معاملة مالية)."
+  },
+  {
+    "question": "What does 'Deliver' mean in Lesson 2 ('companies are going to deliver everything instantly')?",
+    "options": [
+      "يوصّل (الطلبات أو البضائع)",
+      "يصنع",
+      "يخزن",
+      "يستبدل"
+    ],
+    "correct_index": 0,
+    "explanation": "الفعل 'Deliver' يعني (يوصّل الطلبات/البضائع)."
+  },
+  {
+    "question": "What do 'Credit card' and 'Parking' mean in Lesson 2?",
+    "options": [
+      "بطاقة ائتمان — موقف سيارات",
+      "نقود ورقية — محطة قطار",
+      "فاتورة — مصعد",
+      "حقيبة — مخرج"
+    ],
+    "correct_index": 0,
+    "explanation": "'Credit card' تعني (بطاقة ائتمان) و'Parking' تعني (موقف سيارات)."
+  },
+  {
+    "question": "What do 'Bookstore' and 'Bakery' mean in Lesson 2?",
+    "options": [
+      "مكتبة (لبيع الكتب) — مخبز",
+      "صيدلية — مستشفى",
+      "ملعب — حديقة",
+      "مصرف — فندق"
+    ],
+    "correct_index": 0,
+    "explanation": "'Bookstore' تعني (مكتبة لبيع الكتب) و'Bakery' تعني (مخبز)."
+  },
+  {
+    "question": "What do 'Old-fashioned' and 'Pretty good' mean in Lesson 2?",
+    "options": [
+      "تقليدي / قديم الطراز — جيد جداً",
+      "حديث / عصري — سيئ للغاية",
+      "رخيص — غالي",
+      "سريع — بطيء"
+    ],
+    "correct_index": 0,
+    "explanation": "'Old-fashioned' تعني (تقليدي / قديم الطراز) و'Pretty good' تعني (جيد جداً)."
+  },
+  {
+    "question": "What does 'Save energy / Save time' mean in Lesson 2 ('Online shopping saves time')?",
+    "options": [
+      "يوفّر الطاقة / يوفّر الوقت",
+      "يضيّع الوقت",
+      "ينفق المال",
+      "ينتظر في الطابور"
+    ],
+    "correct_index": 0,
+    "explanation": "الفعل 'Save' هنا يعني (يوفّر): saves time (يوفّر الوقت)، saves energy (يوفّر الطاقة)."
+  },
+  {
+    "question": "In Lesson 2's E-commerce paragraph, why is 'Online shopping saves time' in the Simple Present while 'Sara is browsing' is in the Present Continuous?",
+    "options": [
+      "'saves time' states a general truth/habit, while 'is browsing' describes an action happening right now.",
+      "Both describe actions happening yesterday.",
+      "'saves time' is a future prediction.",
+      "'is browsing' is a permanent scientific fact."
+    ],
+    "correct_index": 0,
+    "explanation": "الحاضر البسيط ('saves') يُستخدم للحقيقة العامة والعادة، بينما الحاضر المستمر ('is browsing') يُستخدم للحدث الجاري الآن."
+  },
+  {
+    "question": "Which sentence correctly uses 'going to' for a planned shopping action in Lesson 2?",
+    "options": [
+      "I am going to buy a winter sweater tomorrow.",
+      "I going to buy a winter sweater tomorrow.",
+      "I am going buy a winter sweater tomorrow.",
+      "I will going to buy a winter sweater tomorrow."
+    ],
+    "correct_index": 0,
+    "explanation": "التركيبة الصحيحة هي: [Subject + am/is/are + going to + base verb] -> 'I am going to buy...'."
+  },
+  {
+    "question": "Which sentence uses 'Will' for an instant decision in Lesson 2?",
+    "options": [
+      "The line is too long; I will order it online instead.",
+      "The line is too long; I ordering it online.",
+      "The line is too long; I am order it online.",
+      "The line is too long; I will ordered it online."
+    ],
+    "correct_index": 0,
+    "explanation": "نستخدم 'will + المصدر' للقرارات الفورية، مثل: 'I will order it online instead.'."
+  }
+]

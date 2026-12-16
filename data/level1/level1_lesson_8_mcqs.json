@@ -1,0 +1,332 @@
+[
+  {
+    "question": "What do the cooking verbs 'Chop' and 'Grate' mean in Lesson 8 (Level 1)?",
+    "options": [
+      "Chop: يقطّع (إلى قطع) | Grate: يبشر (بالمبشرة)",
+      "Chop: يغلي | Grate: يجمّد",
+      "Chop: يخبز | Grate: يسكب",
+      "Chop: يقلي | Grate: يغسل"
+    ],
+    "correct_index": 0,
+    "explanation": "'Chop' تعني (يقطّع) و'Grate' تعني (يبشر)."
+  },
+  {
+    "question": "What do the cooking verbs 'Beat', 'Brown', and 'Mix' mean in Lesson 8?",
+    "options": [
+      "Beat: يخفق | Brown: يحمّر / يشوّح | Mix: يخلط",
+      "Beat: يبشر | Brown: يقطّع | Mix: يشتري",
+      "Beat: يأكل | Brown: يشرب | Mix: يطبخ بالبخار",
+      "Beat: يزن | Brown: يقيس | Mix: يغسل"
+    ],
+    "correct_index": 0,
+    "explanation": "من أفعال التحضير في الدرس الثامن: Beat (يخفق البيض/الخليط)، Brown (يحمّر اللحم/البصل)، وMix (يخلط المكونات)."
+  },
+  {
+    "question": "What do 'Cucumber', 'Carrot', and 'Onions' mean in Lesson 8's ingredients list?",
+    "options": [
+      "خيار — جزر — بصل",
+      "طماطم — بطاطا — ثوم",
+      "تفاح — موز — برتقال",
+      "لحم بقر — دجاج — سمك"
+    ],
+    "correct_index": 0,
+    "explanation": "'Cucumber' تعني (خيار)، 'Carrot' تعني (جزر)، و'Onions' تعني (بصل)."
+  },
+  {
+    "question": "What do 'Beef', 'Grains', and 'Shredded cheese' mean in Lesson 8?",
+    "options": [
+      "لحم بقر — حبوب / بقوليات — جبن مبشور",
+      "لحم دجاج — فواكه — زبدة",
+      "خبز — عصير — مربى",
+      "دقيق — سكر — ملح"
+    ],
+    "correct_index": 0,
+    "explanation": "'Beef' تعني (لحم بقر)، 'Grains' تعني (حبوب/بقوليات)، و'Shredded cheese' تعني (جبن مبشور)."
+  },
+  {
+    "question": "What do 'Produce', 'Vegetarian', and 'Calories' mean in Lesson 8's nutrition vocabulary?",
+    "options": [
+      "منتجات زراعية طازجة — نباتي — سعرات حرارية",
+      "معلبات — آكل لحوم — فيتامينات",
+      "مخبوزات — طباخ — أوزان",
+      "مشروبات — مطعم — فاتورة"
+    ],
+    "correct_index": 0,
+    "explanation": "'Produce' تعني (منتجات زراعية طازجة)، 'Vegetarian' تعني (نباتي)، و'Calories' تعني (سعرات حرارية)."
+  },
+  {
+    "question": "What do 'Diet', 'Worried about', and 'Good/Bad for you' mean in Lesson 8?",
+    "options": [
+      "حمية غذائية / نظام غذائي — قلق بشأن — مفيد / ضار لصحتك",
+      "وصفة طعام — سعيد بـ — رخيص / غالي",
+      "وجبة إفطار — متفاجئ — سريع / بطيء",
+      "قائمة طعام — غاضب — حلو / مالح"
+    ],
+    "correct_index": 0,
+    "explanation": "'Diet' تعني (حمية/نظام غذائي)، 'Worried about' تعني (قلق بشأن)، و'Good/Bad for you' تعني (مفيد/ضار لك)."
+  },
+  {
+    "question": "How do Count Nouns differ grammatically from Non-count Nouns in Lesson 8?",
+    "options": [
+      "Count nouns have singular and plural forms and take 'a/an' in singular (e.g., 'an apple / apples'); Non-count nouns are always singular, take no plural '-s', and do not take 'a/an' directly (e.g., 'rice', 'sugar', 'coffee').",
+      "Non-count nouns always take '-s' and 'a/an'.",
+      "Count nouns never have a plural form.",
+      "Both take 'a/an' before plural forms."
+    ],
+    "correct_index": 0,
+    "explanation": "الأسماء المعدودة (Count Nouns) لها مفرد وجمع وتأخذ a/an في المفرد، بينما الأسماء غير المعدودة (Non-count Nouns) تعامل دائماً كمفرد ولا تأخذ '-s' ولا 'a/an' مباشرة."
+  },
+  {
+    "question": "Which of the following is a Non-count Noun in Lesson 8?",
+    "options": [
+      "Sugar / Rice / Coffee / Flour",
+      "Apple",
+      "Egg",
+      "Carrot"
+    ],
+    "correct_index": 0,
+    "explanation": "السكر والأرز والقهوة والدقيق أسماء غير معدودة (Non-count Nouns)."
+  },
+  {
+    "question": "What are the correct irregular plurals of 'Child', 'Man', 'Foot', and 'Mouse' in Lesson 8?",
+    "options": [
+      "Children, Men, Feet, Mice",
+      "Childs, Mans, Foots, Mouses",
+      "Childes, Mens, Feets, Mices",
+      "Children, Men, Foots, Mice"
+    ],
+    "correct_index": 0,
+    "explanation": "الجموع الشاذة في الدرس الثامن: Child -> Children، Man -> Men، Foot -> Feet، Mouse -> Mice."
+  },
+  {
+    "question": "How do 'Box', 'City', and 'Potato' form their plurals according to Lesson 8's spelling rules?",
+    "options": [
+      "Box -> Boxes (-es), City -> Cities (consonant + y -> -ies), Potato -> Potatoes (-es)",
+      "Box -> Boxs, City -> Citys, Potato -> Potatos",
+      "Box -> Boxies, City -> Citees, Potato -> Potatoies",
+      "They do not change in the plural."
+    ],
+    "correct_index": 0,
+    "explanation": "قواعد الجمع الخاصة: Box -> Boxes، City -> Cities (حرف ساكن + y يقلب إلى ies)، Potato -> Potatoes."
+  },
+  {
+    "question": "When is 'Some' used according to Lesson 8?",
+    "options": [
+      "In affirmative sentences (e.g., 'I have some apples / some coffee') AND in polite offers/requests ('Would you like some sugar?').",
+      "Only in negative sentences.",
+      "Only with singular count nouns.",
+      "Never in questions of any kind."
+    ],
+    "correct_index": 0,
+    "explanation": "نستخدم 'Some' في الجمل المثبتة، وكذلك في أسئلة العرض والطلب (مثل: Would you like some sugar?)."
+  },
+  {
+    "question": "When is 'Any' used according to Lesson 8?",
+    "options": [
+      "In negative sentences ('I don't have any oranges / any tea') and general questions ('Do you have any rice?').",
+      "In affirmative statements ('I bought any apples').",
+      "Only with non-count nouns.",
+      "Only in offers ('Would you like any tea?')."
+    ],
+    "correct_index": 0,
+    "explanation": "نستخدم 'Any' في الجمل المنفية والأسئلة الاستفسارية العامة."
+  },
+  {
+    "question": "Which container/unit pairs with 'flour' and which pairs with 'bread' in Lesson 8?",
+    "options": [
+      "A bag of flour | A loaf of bread",
+      "A loaf of flour | A tube of bread",
+      "A bottle of flour | A jar of bread",
+      "A bunch of flour | A box of bread"
+    ],
+    "correct_index": 0,
+    "explanation": "وحدات القياس والعبوات في الدرس الثامن: 'Bag of flour' (كيس دقيق) و'Loaf of bread' (رغيف خبز)."
+  },
+  {
+    "question": "Which containers pair with 'bananas/carrots', 'juice', and 'jam' in Lesson 8?",
+    "options": [
+      "A bunch of bananas/carrots | A bottle of juice | A jar of jam",
+      "A jar of bananas | A loaf of juice | A tube of jam",
+      "A tube of bananas | A bunch of juice | A bag of jam",
+      "A box of bananas | A loaf of jam | A bottle of bread"
+    ],
+    "correct_index": 0,
+    "explanation": "في الدرس الثامن: Bunch of bananas/carrots (عنقود موز / ربطة جزر)، Bottle of juice (قارورة عصير)، وJar of jam (مرطبان مربى)."
+  },
+  {
+    "question": "Which containers pair with 'cereal' and 'toothpaste' in Lesson 8?",
+    "options": [
+      "A box of cereal | A tube of toothpaste",
+      "A tube of cereal | A box of toothpaste",
+      "A loaf of cereal | A jar of toothpaste",
+      "A bunch of cereal | A bottle of toothpaste"
+    ],
+    "correct_index": 0,
+    "explanation": "في الدرس الثامن: 'Box of cereal' (علبة رقائق إفطار) و'Tube of toothpaste' (أنبوب معجون أسنان)."
+  },
+  {
+    "question": "When do we use 'How many' vs. 'How much' in Lesson 8?",
+    "options": [
+      "'How many' with plural count nouns ('How many eggs do you need?'); 'How much' with non-count nouns ('How much sugar should I buy?').",
+      "'How much' with count nouns; 'How many' with non-count nouns.",
+      "Both are used only with singular nouns.",
+      "'How many' is used only with liquids."
+    ],
+    "correct_index": 0,
+    "explanation": "نسأل بـ 'How many' عن الأسماء المعدودة (eggs)، وبـ 'How much' عن الأسماء غير المعدودة (sugar)."
+  },
+  {
+    "question": "Which question correctly asks about the quantity of 'eggs' in Lesson 8?",
+    "options": [
+      "How many eggs do you need?",
+      "How much eggs do you need?",
+      "How many egg do you need?",
+      "How much egg do you need?"
+    ],
+    "correct_index": 0,
+    "explanation": "'eggs' اسم معدود جمع، لذا نستخدم معه 'How many': 'How many eggs do you need?'."
+  },
+  {
+    "question": "Which question correctly asks about the quantity of 'sugar' in Lesson 8?",
+    "options": [
+      "How much sugar should I buy?",
+      "How many sugar should I buy?",
+      "How many sugars should I buy?",
+      "How much sugars should I buy?"
+    ],
+    "correct_index": 0,
+    "explanation": "'sugar' اسم غير معدود، لذا نستخدم معه 'How much': 'How much sugar should I buy?'."
+  },
+  {
+    "question": "How are imperative/command sentences formed when writing recipe instructions in Lesson 8?",
+    "options": [
+      "Start directly with the base verb without an explicit subject ('Chop the cucumber', 'Mix the ingredients thoroughly').",
+      "Start with 'You must to chop...'.",
+      "Start with 'Chopping the cucumber...'.",
+      "Start with 'Did chop the cucumber'."
+    ],
+    "correct_index": 0,
+    "explanation": "صيغة الأمر في الوصفات تبدأ بالفعل في المصدر المجرد مباشرة بدون فاعل ظاهر: 'Chop the cucumber'."
+  },
+  {
+    "question": "Which four sequence words are taught in Lesson 8 to organize recipe steps?",
+    "options": [
+      "First, Next, Then, Finally",
+      "Always, Usually, Often, Never",
+      "Yesterday, Today, Tomorrow, Soon",
+      "In, On, At, Between"
+    ],
+    "correct_index": 0,
+    "explanation": "كلمات التسلسل لترتيب خطوات الوصفة في الدرس الثامن: First (أولاً)، Next (التالي)، Then (ثم)، Finally (أخيراً)."
+  },
+  {
+    "question": "Which sentence is a polite offer using 'some' in Lesson 8?",
+    "options": [
+      "Would you like some sugar in your tea?",
+      "Would you like any sugar in your tea?",
+      "Do you have some rice? (general question)",
+      "I don't have some oranges."
+    ],
+    "correct_index": 0,
+    "explanation": "في العرض المهذب ('Would you like...?') نستخدم 'some' وليس 'any'."
+  },
+  {
+    "question": "Which negative sentence correctly uses 'any' in Lesson 8?",
+    "options": [
+      "I don't have any oranges or any tea.",
+      "I don't have some oranges or some tea.",
+      "I have any apples.",
+      "I don't has any tea."
+    ],
+    "correct_index": 0,
+    "explanation": "في الجمل المنفية نستخدم 'any' مع الأسماء المعدودة الجمع ('oranges') وغير المعدودة ('tea')."
+  },
+  {
+    "question": "What does 'Grate the cheese' mean in a recipe step from Lesson 8?",
+    "options": [
+      "ابشر الجبن",
+      "اخفق الجبن",
+      "اسلق الجبن",
+      "جفف الجبن"
+    ],
+    "correct_index": 0,
+    "explanation": "'Grate the cheese' تعني (ابشر الجبن)."
+  },
+  {
+    "question": "What does 'Beat the eggs' mean in Lesson 8?",
+    "options": [
+      "اخفق البيض",
+      "اسلق البيض",
+      "قشّر البيض",
+      "اشترِ البيض"
+    ],
+    "correct_index": 0,
+    "explanation": "'Beat the eggs' تعني (اخفق البيض)."
+  },
+  {
+    "question": "What does 'Brown the beef' mean in Lesson 8?",
+    "options": [
+      "حمّر / شوّح لحم البقر حتى يكتسب لوناً بنياً",
+      "جمّد لحم البقر",
+      "اغسل لحم البقر",
+      "قطّع لحم البقر نيئاً"
+    ],
+    "correct_index": 0,
+    "explanation": "'Brown the beef' تعني (حمّر/شوّح لحم البقر)."
+  },
+  {
+    "question": "Why is 'an apple' correct while 'a rice' is incorrect in Lesson 8?",
+    "options": [
+      "'apple' is a singular count noun (starts with a vowel sound -> 'an'), while 'rice' is a non-count noun that cannot take 'a/an'.",
+      "'rice' is a plural noun.",
+      "'apple' is a non-count noun.",
+      "Both are verbs."
+    ],
+    "correct_index": 0,
+    "explanation": "'apple' اسم معدود مفرد يبدأ بصوت متحرك فيأخذ 'an'، أما 'rice' فاسم غير معدود لا يأخذ أداة التنكير 'a/an'."
+  },
+  {
+    "question": "How can you make 'bread' countable using Lesson 8's container/unit rules?",
+    "options": [
+      "Say 'a loaf of bread' or 'two loaves of bread'.",
+      "Say 'a bread' or 'two breads'.",
+      "Say 'a tube of bread'.",
+      "Say 'a bunch of bread'."
+    ],
+    "correct_index": 0,
+    "explanation": "نستخدم وحدة العد 'loaf' مع الخبز: 'a loaf of bread' (رغيف خبز)."
+  },
+  {
+    "question": "Which sequence word is placed at the last step of a recipe in Lesson 8?",
+    "options": [
+      "Finally",
+      "First",
+      "Next",
+      "Then"
+    ],
+    "correct_index": 0,
+    "explanation": "كلمة 'Finally' (أخيراً) تُستخدم للخطوة الختامية في الوصفة."
+  },
+  {
+    "question": "What does a 'Vegetarian' person NOT eat according to Lesson 8?",
+    "options": [
+      "Meat / Beef",
+      "Produce (vegetables and fruits)",
+      "Grains",
+      "Cucumbers and carrots"
+    ],
+    "correct_index": 0,
+    "explanation": "الشخص النباتي ('Vegetarian') لا يأكل اللحوم ('Meat / Beef')."
+  },
+  {
+    "question": "Which sentence correctly uses an imperative verb with an adverb in Lesson 8?",
+    "options": [
+      "Mix the ingredients thoroughly.",
+      "Mixing the ingredients thoroughly.",
+      "You mixes the ingredients thoroughly.",
+      "To mix the ingredients thoroughly."
+    ],
+    "correct_index": 0,
+    "explanation": "تبدأ جملة الأمر بالفعل المجرد 'Mix': 'Mix the ingredients thoroughly.' (اخلط المكونات جيداً)."
+  }
+]

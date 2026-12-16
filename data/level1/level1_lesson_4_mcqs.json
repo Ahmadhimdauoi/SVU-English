@@ -1,0 +1,332 @@
+[
+  {
+    "question": "What is Golden Rule #1 for modal verbs ('can, could, must, will, should, would') in Lesson 4 (Level 1)?",
+    "options": [
+      "Their form never changes (do NOT add -s, -ed, or -ing to the modal verb).",
+      "Add '-s' when the subject is 'He' or 'She'.",
+      "Add '-ed' in the past tense.",
+      "Add '-ing' in continuous sentences."
+    ],
+    "correct_index": 0,
+    "explanation": "القاعدة الذهبية الأولى للأفعال الناقصة: شكلها ثابت لا يتغير أبداً (لا نضيف لها -s أو -ed أو -ing)."
+  },
+  {
+    "question": "What is Golden Rule #2 for modal verbs in Lesson 4?",
+    "options": [
+      "They are followed directly by a base verb without 'to' (except 'have to' and 'ought to').",
+      "They must always be followed by 'to + verb(-ing)'.",
+      "They must be followed by a past participle (V3).",
+      "They cannot be followed by any verb."
+    ],
+    "correct_index": 0,
+    "explanation": "القاعدة الذهبية الثانية: يأتي بعد الفعل الناقص فعل في المصدر المجرد بدون 'to' (باستثناء have to وought to)."
+  },
+  {
+    "question": "Which sentence follows the modal rules in Lesson 4?",
+    "options": [
+      "She must take this medicine.",
+      "She musts take this medicine.",
+      "She must to take this medicine.",
+      "She must taking this medicine."
+    ],
+    "correct_index": 0,
+    "explanation": "'must' لا يأخذ '-s' ولا يتبعه 'to'، بل يليه الفعل المجرد 'take': 'She must take this medicine.'."
+  },
+  {
+    "question": "How is 'Would like' used in Lesson 4 ('I would like to make an appointment')?",
+    "options": [
+      "To express a polite desire or request (more polite than 'want').",
+      "To express a strict legal obligation.",
+      "To talk about past childhood habits.",
+      "To describe physical inability."
+    ],
+    "correct_index": 0,
+    "explanation": "نستخدم 'Would like' للتعبير عن رغبة أو طلب بأسلوب مهذب (أكثر لباقة من want)."
+  },
+  {
+    "question": "What do 'Can' and 'Can't' express in Lesson 4?",
+    "options": [
+      "Present physical ability or possibility (e.g., 'I can walk', 'I can't move my ankle').",
+      "Past completed actions only.",
+      "Future promises only.",
+      "Medical advice."
+    ],
+    "correct_index": 0,
+    "explanation": "يُستخدم 'Can / Can't' للتعبير عن القدرة أو الإمكانية (أو عدمها) في الحاضر."
+  },
+  {
+    "question": "How is 'Could' used in clinic/everyday conversations in Lesson 4 ('Could you help me, please?')?",
+    "options": [
+      "To make a polite request.",
+      "To give a harsh command.",
+      "To state a guaranteed future prediction.",
+      "To negate a past verb."
+    ],
+    "correct_index": 0,
+    "explanation": "نستخدم 'Could' لتقديم طلب بأسلوب مهذب ولطيف، مثل: 'Could you help me, please?'."
+  },
+  {
+    "question": "How do 'Must' and 'Have to' rank on Lesson 4's Obligation & Advice scale?",
+    "options": [
+      "High Intensity: Strong obligation or strict necessity.",
+      "Medium Intensity: Casual advice.",
+      "Low Intensity: Optional suggestion.",
+      "Zero Intensity: Polite greeting."
+    ],
+    "correct_index": 0,
+    "explanation": "يعبر 'Must' و'Have to' عن درجة إلزام وضرورة قصوى (High Intensity)."
+  },
+  {
+    "question": "How does 'Should' rank on Lesson 4's Obligation & Advice scale?",
+    "options": [
+      "Medium Intensity: Advice, guidance, or a good idea (not a strict order).",
+      "High Intensity: Mandatory hospital law.",
+      "Used only for polite requests.",
+      "Used only for past regrets."
+    ],
+    "correct_index": 0,
+    "explanation": "تُستخدم 'Should' لتقديم نصيحة أو توجيه أو فكرة جيدة (Medium Intensity)."
+  },
+  {
+    "question": "Which sentence shows 'Will' used as an OFFER in Lesson 4?",
+    "options": [
+      "I will help you.",
+      "She will be here soon.",
+      "I won't be late, I promise.",
+      "Will you help me?"
+    ],
+    "correct_index": 0,
+    "explanation": "'I will help you' هي عرض للمساعدة (Offer) باستخدام 'will'."
+  },
+  {
+    "question": "Which sentence shows 'Will' used as a PREDICTION in Lesson 4?",
+    "options": [
+      "She will be here soon.",
+      "I will help you.",
+      "I won't be late, I promise.",
+      "Will you open the door?"
+    ],
+    "correct_index": 0,
+    "explanation": "'She will be here soon' هي تنبؤ مستقبلي (Prediction)."
+  },
+  {
+    "question": "Which sentences show 'Will' used for a PROMISE and a REQUEST in Lesson 4?",
+    "options": [
+      "Promise: 'I won't be late, I promise.' | Request: 'Will you help me?'",
+      "Promise: 'She will be here soon.' | Request: 'I will help you.'",
+      "Both are past tense statements.",
+      "Neither uses a base verb."
+    ],
+    "correct_index": 0,
+    "explanation": "الوعد (Promise): 'I won't be late, I promise.'، والطلب (Request): 'Will you help me?'."
+  },
+  {
+    "question": "What do 'Headache' and 'Cavity' mean in Lesson 4's Symptoms & Illnesses vocabulary?",
+    "options": [
+      "صداع — تسوس الأسنان",
+      "حمى — كسر",
+      "جبيرة — ضمادة",
+      "موعد — فحص عام"
+    ],
+    "correct_index": 0,
+    "explanation": "'Headache' تعني (صداع) و'Cavity' تعني (تسوس الأسنان)."
+  },
+  {
+    "question": "What do 'The flu' and 'Fever / Temperature' mean in Lesson 4?",
+    "options": [
+      "الإنفلونزا — حمى / ارتفاع الحرارة",
+      "جرح — كسر",
+      "عيادة العيون — عيادة الأسنان",
+      "مسروق — قفل"
+    ],
+    "correct_index": 0,
+    "explanation": "'The flu' تعني (الإنفلونزا) و'Fever / Temperature' تعني (حمى / ارتفاع درجة الحرارة)."
+  },
+  {
+    "question": "What do 'Ache / Pain' and 'Vomit / Puke' mean in Lesson 4?",
+    "options": [
+      "ألم / وجع — يتقيأ",
+      "يرتاح — يشرب سوائل",
+      "يلف ضماداً — يضع جبيرة",
+      "يحجز موعداً — يفحص"
+    ],
+    "correct_index": 0,
+    "explanation": "'Ache / Pain' تعني (ألم/وجع) و'Vomit / Puke' تعني (يتقيأ)."
+  },
+  {
+    "question": "What do 'Broken' and 'Cut' mean in Lesson 4's medical injuries vocabulary?",
+    "options": [
+      "مكسور — جرح / قطع",
+      "مزدحم — ممل",
+      "متزوج — بالغ",
+      "سريع — بطيء"
+    ],
+    "correct_index": 0,
+    "explanation": "'Broken' تعني (مكسور) و'Cut' تعني (جرح)."
+  },
+  {
+    "question": "What do 'Appointment', 'Checkup', and 'Health insurance card' mean in Lesson 4?",
+    "options": [
+      "موعد (طبي) — فحص عام — بطاقة التأمين/الضمان الصحي",
+      "مركز الإطفاء — قفل — مسروق",
+      "صداع — إنفلونزا — حمى",
+      "سوائل — مناديل معقمة — جبيرة"
+    ],
+    "correct_index": 0,
+    "explanation": "'Appointment' تعني (موعد)، 'Checkup' تعني (فحص عام)، و'Health insurance card' تعني (بطاقة التأمين الصحي)."
+  },
+  {
+    "question": "What do 'Dental clinic' and 'Eye clinic' mean in Lesson 4?",
+    "options": [
+      "عيادة الأسنان — عيادة العيون",
+      "غرفة العمليات — الصيدلية",
+      "قسم الطوارئ — المختبر",
+      "المستشفى العام — العيادة البيطرية"
+    ],
+    "correct_index": 0,
+    "explanation": "'Dental clinic' تعني (عيادة الأسنان) و'Eye clinic' تعني (عيادة العيون)."
+  },
+  {
+    "question": "What do 'Cast' and 'Wrap a bandage' mean in Lesson 4's Treatments vocabulary?",
+    "options": [
+      "جبيرة — يلف الضماد",
+      "حقنة — قرص دواء",
+      "فحص دم — أشعة",
+      "تسوس — صداع"
+    ],
+    "correct_index": 0,
+    "explanation": "'Cast' تعني (جبيرة) و'Wrap a bandage' تعني (يلف الضماد)."
+  },
+  {
+    "question": "What do 'Antiseptic wipes', 'Electrolyte', and 'Plenty of fluids' mean in Lesson 4?",
+    "options": [
+      "مناديل معقمة/مطهّرة — محلول إلكتروليت/أملاح — الكثير من السوائل",
+      "أدوات جراحية — ضمادات — جبيرة",
+      "فواتير — تذاكر — بطاقة تأمين",
+      "أطعمة مقلية — حلويات — قهوة"
+    ],
+    "correct_index": 0,
+    "explanation": "ضمن مستلزمات العناية في الدرس الرابع: Antiseptic wipes (مناديل معقمة)، Electrolyte (إلكتروليت/أملاح)، وPlenty of fluids (الكثير من السوائل)."
+  },
+  {
+    "question": "Which phrases in Lesson 4 mean the same as 'What seems to be the problem?'",
+    "options": [
+      "'What's the matter?' and 'What's wrong?'",
+      "'Where are you from?' and 'How old are you?'",
+      "'What time is it?' and 'What's the date?'",
+      "'How much does it cost?'"
+    ],
+    "correct_index": 0,
+    "explanation": "تتساوى عبارة 'What seems to be the problem?' في المعنى مع 'What's the matter?' و'What's wrong?' (مما تشكو / ما المشكلة؟)."
+  },
+  {
+    "question": "What does 'I've sprained my ankle' mean in Lesson 4?",
+    "options": [
+      "لقد التوى كاحلي",
+      "لدي تسوس في أسناني",
+      "أشعر بالصداع",
+      "انكسرت ذراعي"
+    ],
+    "correct_index": 0,
+    "explanation": "'I've sprained my ankle' تعني (لقد التوى كاحلي)."
+  },
+  {
+    "question": "What does the idiom 'The flu is going around' mean in Lesson 4?",
+    "options": [
+      "الإنفلونزا منتشرة في كل مكان / بين الناس",
+      "الإنفلونزا انتهت تماماً",
+      "الطبيب غادر العيادة",
+      "الموعد تأجل للغد"
+    ],
+    "correct_index": 0,
+    "explanation": "عبارة 'The flu is going around' تعني (الإنفلونزا منتشرة بكثرة هذه الأيام)."
+  },
+  {
+    "question": "What do 'Awful', 'Serious', and 'Upset' mean in Lesson 4's Patient Status vocabulary?",
+    "options": [
+      "سيء للغاية / فظيع — خطير / جاد — منزعج / مستاء",
+      "سعيد — نشيط — بصحة ممتازة",
+      "مكسور — مجروح — متورم",
+      "سريع — بطيء — متأخر"
+    ],
+    "correct_index": 0,
+    "explanation": "ضمن حالة المريض: Awful تعني (سيء للغاية)، Serious تعني (خطير)، وUpset تعني (منزعج/مستاء)."
+  },
+  {
+    "question": "What do 'Stolen', 'Lock', and 'Fire department' mean in Lesson 4's Emergency Additional Vocab?",
+    "options": [
+      "مسروق — قفل — مركز/إدارة الإطفاء",
+      "مستشفى — صيدلية — إسعاف",
+      "مطار — محطة — جواز سفر",
+      "مخبز — مكتبة — موقف سيارات"
+    ],
+    "correct_index": 0,
+    "explanation": "مصطلحات الطوارئ الإضافية: Stolen (مسروق)، Lock (قفل)، وFire department (مركز/إدارة الإطفاء)."
+  },
+  {
+    "question": "Which sentence is the best advice for someone with a sprained ankle according to Lesson 4?",
+    "options": [
+      "You should rest and wrap a bandage around your ankle.",
+      "You must running five kilometers right now.",
+      "You should to rest today.",
+      "You can't to rest."
+    ],
+    "correct_index": 0,
+    "explanation": "نستخدم 'should + المصدر المجرد' لتقديم النصيحة الطبية: 'You should rest and wrap a bandage...'."
+  },
+  {
+    "question": "Which sentence expresses strong necessity for a broken bone in Lesson 4?",
+    "options": [
+      "Your arm is broken; you must wear a cast.",
+      "Your arm is broken; you must wearing a cast.",
+      "Your arm is broken; you musts wear a cast.",
+      "Your arm is broken; you should to wear a cast."
+    ],
+    "correct_index": 0,
+    "explanation": "مع الكسر نستخدم 'must + المصدر المجرد' للتعبير عن الضرورة القصوى: 'you must wear a cast.'."
+  },
+  {
+    "question": "How do you politely ask to book a dental appointment using Lesson 4's grammar?",
+    "options": [
+      "I would like to make an appointment at the dental clinic.",
+      "I would like make an appointment at the dental clinic.",
+      "I will liking to make an appointment.",
+      "I musts make an appointment."
+    ],
+    "correct_index": 0,
+    "explanation": "الصيغة المهذبة لحجز موعد هي: 'I would like to make an appointment...'."
+  },
+  {
+    "question": "What is the negative form of 'must' when something is prohibited in Lesson 4?",
+    "options": [
+      "must not / mustn't + base verb",
+      "don't must + base verb",
+      "mustn't + to + base verb",
+      "not must + base verb"
+    ],
+    "correct_index": 0,
+    "explanation": "ننفي 'must' بإضافة 'not' بعدها مباشرة (must not / mustn't) متبوعة بالفعل المجرد."
+  },
+  {
+    "question": "What is the negative form of 'should' when advising against an action in Lesson 4?",
+    "options": [
+      "should not / shouldn't + base verb (e.g., 'You shouldn't go to work with a high fever').",
+      "doesn't should + base verb.",
+      "shouldn't + verb(-ing).",
+      "not should + base verb."
+    ],
+    "correct_index": 0,
+    "explanation": "ننفي 'should' بـ 'should not / shouldn't' + الفعل المجرد."
+  },
+  {
+    "question": "In Lesson 4, which modal is used when a patient cannot move their injured foot ('I ___ walk on this ankle')?",
+    "options": [
+      "can't",
+      "musts",
+      "would",
+      "will to"
+    ],
+    "correct_index": 0,
+    "explanation": "نستخدم 'can't' للتعبير عن عدم القدرة الجسدية في الحاضر: 'I can't walk on this ankle.'."
+  }
+]
