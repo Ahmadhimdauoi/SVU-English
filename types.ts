@@ -13,6 +13,7 @@ export interface TestInfo {
   id: string;
   title: string;
   description?: string;
+  category?: 'lesson' | 'model';
   questions: Question[];
 }
 

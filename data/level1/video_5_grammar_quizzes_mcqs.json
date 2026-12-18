@@ -1,0 +1,1256 @@
+[
+  {
+    "question": "Ch1 - 2. We ___ from Syria.",
+    "options": [
+      "A) is",
+      "B) am",
+      "C) are",
+      "D) be"
+    ],
+    "correct_index": 2,
+    "explanation": "مع الضمير الجمع (We) نستخدم (are)."
+  },
+  {
+    "question": "Ch1 - 3. I ___ tired today.",
+    "options": [
+      "A) isn't",
+      "B) aren't",
+      "C) am not",
+      "D) don't"
+    ],
+    "correct_index": 2,
+    "explanation": "صيغة النفي مع الضمير (I) هي (am not) وليس (aren't)."
+  },
+  {
+    "question": "Ch1 - 4. ___ they at home?",
+    "options": [
+      "A) Is",
+      "B) Are",
+      "C) Am",
+      "D) Do"
+    ],
+    "correct_index": 1,
+    "explanation": "مع الضمير الجمع (they) نبدأ السؤال بـ (Are)."
+  },
+  {
+    "question": "Ch1 - 5. The party is ___ Saturday.",
+    "options": [
+      "A) in",
+      "B) at",
+      "C) on",
+      "D) from"
+    ],
+    "correct_index": 2,
+    "explanation": "مع أيام الأسبوع نستخدم حرف الجر (on)."
+  },
+  {
+    "question": "Ch1 - 6. I wake up ___ 7:30.",
+    "options": [
+      "A) in",
+      "B) on",
+      "C) at",
+      "D) to"
+    ],
+    "correct_index": 2,
+    "explanation": "مع الساعة المحددة نستخدم (at)."
+  },
+  {
+    "question": "Ch1 - 7. We go to the beach ___ summer.",
+    "options": [
+      "A) on",
+      "B) at",
+      "C) in",
+      "D) from"
+    ],
+    "correct_index": 2,
+    "explanation": "مع الفصول نستخدم حرف الجر (in)."
+  },
+  {
+    "question": "Ch1 - 8. ___ is a park near my house.",
+    "options": [
+      "A) It",
+      "B) There",
+      "C) This",
+      "D) He"
+    ],
+    "correct_index": 1,
+    "explanation": "للدلالة على الوجود في المفرد نستخدم (There is)."
+  },
+  {
+    "question": "Ch1 - 9. There ___ many shops downtown.",
+    "options": [
+      "A) is",
+      "B) are",
+      "C) am",
+      "D) isn't"
+    ],
+    "correct_index": 1,
+    "explanation": "لأن الاسم (many shops) جمع نستخدم (There are)."
+  },
+  {
+    "question": "Ch1 - 10. ___ there a bank near here?",
+    "options": [
+      "A) Are",
+      "B) Is",
+      "C) Do",
+      "D) Does"
+    ],
+    "correct_index": 1,
+    "explanation": "للسؤال عن المفرد نستخدم (Is there...?)."
+  },
+  {
+    "question": "Ch1 - 11. What time is it? - ___ ten o'clock.",
+    "options": [
+      "A) It's",
+      "B) There's",
+      "C) He's",
+      "D) That"
+    ],
+    "correct_index": 0,
+    "explanation": "للإجابة عن الوقت نستخدم (It's)."
+  },
+  {
+    "question": "Ch1 - 12. Which is correct?",
+    "options": [
+      "A) It's a two-hour ride.",
+      "B) It's a two-hours ride.",
+      "C) It's a two hour ride.",
+      "D) It's a two-hours rides."
+    ],
+    "correct_index": 0,
+    "explanation": "الصفة المركبة قبل الاسم لا تُجمع، لذا الصيغة الصحيحة هي (a two-hour ride)."
+  },
+  {
+    "question": "Ch2 - 13. She ___ online right now.",
+    "options": [
+      "A) shops",
+      "B) is shopping",
+      "C) shopping",
+      "D) shop"
+    ],
+    "correct_index": 1,
+    "explanation": "وجود (right now) يدل على المضارع المستمر: (is + verb-ing)."
+  },
+  {
+    "question": "Ch2 - 14. They ___ looking for a gift.",
+    "options": [
+      "A) is",
+      "B) am",
+      "C) are",
+      "D) do"
+    ],
+    "correct_index": 2,
+    "explanation": "مع الضمير (they) في المضارع المستمر نستخدم (are)."
+  },
+  {
+    "question": "Ch2 - 15. I ___ using my phone now.",
+    "options": [
+      "A) don't",
+      "B) am not",
+      "C) isn't",
+      "D) aren't"
+    ],
+    "correct_index": 1,
+    "explanation": "مع الضمير (I) في المضارع المستمر ننفي بـ (am not + verb-ing)."
+  },
+  {
+    "question": "Ch2 - 16. What is the -ing form of 'write'?",
+    "options": [
+      "A) writeing",
+      "B) writing",
+      "C) writting",
+      "D) writng"
+    ],
+    "correct_index": 1,
+    "explanation": "نحذف حرف (e) الصامت في نهاية الفعل قبل إضافة (ing)."
+  },
+  {
+    "question": "Ch2 - 17. What is the -ing form of 'swim'?",
+    "options": [
+      "A) swiming",
+      "B) swimming",
+      "C) swimiing",
+      "D) swmming"
+    ],
+    "correct_index": 1,
+    "explanation": "الفعل يتكون من ساكن + علة + ساكن، لذا نضاعف الحرف الأخير (m) قبل إضافة (ing)."
+  },
+  {
+    "question": "Ch2 - 18. ___ he buying a jacket?",
+    "options": [
+      "A) Do",
+      "B) Does",
+      "C) Is",
+      "D) Are"
+    ],
+    "correct_index": 2,
+    "explanation": "في المضارع المستمر مع (he) نبدأ السؤال بـ (Is)."
+  },
+  {
+    "question": "Ch2 - 19. I ___ to buy a new laptop tomorrow.",
+    "options": [
+      "A) going",
+      "B) am going",
+      "C) go",
+      "D) am go"
+    ],
+    "correct_index": 1,
+    "explanation": "صيغة المستقبل المخطط هي (am going to + base verb)."
+  },
+  {
+    "question": "Ch2 - 20. She is going to ___ a book.",
+    "options": [
+      "A) orders",
+      "B) ordering",
+      "C) order",
+      "D) ordered"
+    ],
+    "correct_index": 2,
+    "explanation": "بعد (going to) يأتي الفعل الأصلي المجرد (order)."
+  },
+  {
+    "question": "Ch2 - 21. They ___ going to travel next week.",
+    "options": [
+      "A) isn't",
+      "B) aren't",
+      "C) don't",
+      "D) doesn't"
+    ],
+    "correct_index": 1,
+    "explanation": "مع الضمير الجمع (they) ننفي بـ (aren't going to)."
+  },
+  {
+    "question": "Ch2 - 22. Which verb is usually NOT used with -ing?",
+    "options": [
+      "A) shop",
+      "B) want",
+      "C) read",
+      "D) play"
+    ],
+    "correct_index": 1,
+    "explanation": "الفعل (want) من أفعال الحالة ولا يُستخدم عادةً في الأزمنة المستمرة."
+  },
+  {
+    "question": "Ch2 - 23. Which sentence is correct?",
+    "options": [
+      "A) He shopping now.",
+      "B) He is shopping now.",
+      "C) He shops now.",
+      "D) He are shopping now."
+    ],
+    "correct_index": 1,
+    "explanation": "المضارع المستمر يحتاج فعل الكون (is) قبل (shopping)."
+  },
+  {
+    "question": "Ch2 - 24. Which expresses a future plan?",
+    "options": [
+      "A) I'm buying a shirt now.",
+      "B) I'm going to buy a shirt tomorrow.",
+      "C) I buy a shirt.",
+      "D) I bought a shirt."
+    ],
+    "correct_index": 1,
+    "explanation": "نستخدم (going to) للتعبير عن خطة مستقبلية."
+  },
+  {
+    "question": "Ch3 - 25. My father ___ at a bank.",
+    "options": [
+      "A) work",
+      "B) works",
+      "C) working",
+      "D) is work"
+    ],
+    "correct_index": 1,
+    "explanation": "مع الفاعل المفرد (he / my father) في المضارع البسيط نضيف (s) للفعل."
+  },
+  {
+    "question": "Ch3 - 26. She ___ TV every evening.",
+    "options": [
+      "A) watch",
+      "B) watchs",
+      "C) watches",
+      "D) watching"
+    ],
+    "correct_index": 2,
+    "explanation": "الفعل المنتهي بـ (ch) نضيف له (es) مع المفرد الغائب."
+  },
+  {
+    "question": "Ch3 - 27. He ___ English at university.",
+    "options": [
+      "A) study",
+      "B) studys",
+      "C) studies",
+      "D) studes"
+    ],
+    "correct_index": 2,
+    "explanation": "نحول (y) المسبوقة بحرف ساكن إلى (i) ثم نضيف (es)."
+  },
+  {
+    "question": "Ch3 - 28. What is the third person of 'have'?",
+    "options": [
+      "A) haves",
+      "B) has",
+      "C) haved",
+      "D) having"
+    ],
+    "correct_index": 1,
+    "explanation": "الفعل (have) مع المفرد الغائب يصبح (has)."
+  },
+  {
+    "question": "Ch3 - 29. She ___ like coffee.",
+    "options": [
+      "A) don't",
+      "B) doesn't",
+      "C) isn't",
+      "D) aren't"
+    ],
+    "correct_index": 1,
+    "explanation": "نفي المضارع البسيط مع (she) هو (doesn't)."
+  },
+  {
+    "question": "Ch3 - 30. ___ he live with his parents?",
+    "options": [
+      "A) Do",
+      "B) Does",
+      "C) Is",
+      "D) Are"
+    ],
+    "correct_index": 1,
+    "explanation": "للسؤال مع (he) في المضارع البسيط نستخدم (Does)."
+  },
+  {
+    "question": "Ch3 - 31. Does she ___ early?",
+    "options": [
+      "A) wakes up",
+      "B) wake up",
+      "C) woke up",
+      "D) waking up"
+    ],
+    "correct_index": 1,
+    "explanation": "بعد (does) يعود الفعل إلى أصله المجرد (wake up)."
+  },
+  {
+    "question": "Ch3 - 32. She is ___ late. (100%)",
+    "options": [
+      "A) never",
+      "B) always",
+      "C) sometimes",
+      "D) rarely"
+    ],
+    "correct_index": 1,
+    "explanation": "الظرف (always) يعني دائماً بنسبة 100%."
+  },
+  {
+    "question": "Ch3 - 33. They ___ eat breakfast. (0%)",
+    "options": [
+      "A) always",
+      "B) usually",
+      "C) often",
+      "D) never"
+    ],
+    "correct_index": 3,
+    "explanation": "الظرف (never) يعني أبداً بنسبة 0%."
+  },
+  {
+    "question": "Ch3 - 34. Which is correct?",
+    "options": [
+      "A) He always is late.",
+      "B) He is always late.",
+      "C) He late always is.",
+      "D) Always he is late."
+    ],
+    "correct_index": 1,
+    "explanation": "ظرف التكرار يأتي بعد فعل الكون (be)."
+  },
+  {
+    "question": "Ch3 - 35. Which is correct?",
+    "options": [
+      "A) She often visits us.",
+      "B) She visits often us.",
+      "C) She visit often us.",
+      "D) She often visit us."
+    ],
+    "correct_index": 0,
+    "explanation": "ظرف التكرار يأتي قبل الفعل الأساسي."
+  },
+  {
+    "question": "Ch3 - 36. He ___ football on Fridays. (habit)",
+    "options": [
+      "A) is playing",
+      "B) plays",
+      "C) play",
+      "D) playing"
+    ],
+    "correct_index": 1,
+    "explanation": "العادة المتكررة تُصاغ في المضارع البسيط (plays)."
+  },
+  {
+    "question": "Ch4 - 37. She ___ swim very well.",
+    "options": [
+      "A) can",
+      "B) cans",
+      "C) can to",
+      "D) is can"
+    ],
+    "correct_index": 0,
+    "explanation": "الفعل الناقص (can) يتبعه فعل مجرد ولا يأخذ (s)."
+  },
+  {
+    "question": "Ch4 - 38. You ___ sleep early. It's good for you.",
+    "options": [
+      "A) should",
+      "B) shoulds",
+      "C) should to",
+      "D) are should"
+    ],
+    "correct_index": 0,
+    "explanation": "للنصيحة نستخدم (should)."
+  },
+  {
+    "question": "Ch4 - 39. You ___ wear a seat belt. It's the law.",
+    "options": [
+      "A) mustn't",
+      "B) must",
+      "C) may",
+      "D) don't"
+    ],
+    "correct_index": 1,
+    "explanation": "للإلزام القانوني نستخدم (must)."
+  },
+  {
+    "question": "Ch4 - 40. You ___ smoke here. It's forbidden.",
+    "options": [
+      "A) mustn't",
+      "B) don't have to",
+      "C) can",
+      "D) should"
+    ],
+    "correct_index": 0,
+    "explanation": "للمنع والتحريم نستخدم (mustn't)."
+  },
+  {
+    "question": "Ch4 - 41. You ___ come early. The class starts late.",
+    "options": [
+      "A) mustn't",
+      "B) don't have to",
+      "C) can",
+      "D) must"
+    ],
+    "correct_index": 1,
+    "explanation": "عند عدم وجود ضرورة نستخدم (don't have to)."
+  },
+  {
+    "question": "Ch4 - 42. He can ___ English.",
+    "options": [
+      "A) speaks",
+      "B) to speak",
+      "C) speak",
+      "D) speaking"
+    ],
+    "correct_index": 2,
+    "explanation": "بعد (can) يأتي الفعل المجرد (speak)."
+  },
+  {
+    "question": "Ch4 - 43. I ___ answer the phone! (decision now)",
+    "options": [
+      "A) 'll",
+      "B) 'm going to",
+      "C) am",
+      "D) do"
+    ],
+    "correct_index": 0,
+    "explanation": "للقرار اللحظي السريع نستخدم (will / 'll)."
+  },
+  {
+    "question": "Ch4 - 44. Look at those clouds! It ___ rain.",
+    "options": [
+      "A) will",
+      "B) is going to",
+      "C) can",
+      "D) must"
+    ],
+    "correct_index": 1,
+    "explanation": "للتنبؤ المبني على دليل واضح نستخدم (is going to)."
+  },
+  {
+    "question": "Ch4 - 45. It might ___ tomorrow.",
+    "options": [
+      "A) rains",
+      "B) rain",
+      "C) raining",
+      "D) to rain"
+    ],
+    "correct_index": 1,
+    "explanation": "بعد (might) للتعبير عن الاحتمال يأتي الفعل المجرد (rain)."
+  },
+  {
+    "question": "Ch4 - 46. The adjective from 'health' is ___.",
+    "options": [
+      "A) healthy",
+      "B) healthly",
+      "C) healthing",
+      "D) healthive"
+    ],
+    "correct_index": 0,
+    "explanation": "تتكون الصفة من الاسم (health) بإضافة (y) فتصبح (healthy)."
+  },
+  {
+    "question": "Ch4 - 47. The adjective from 'sun' is ___.",
+    "options": [
+      "A) suny",
+      "B) sunny",
+      "C) sunning",
+      "D) sunly"
+    ],
+    "correct_index": 1,
+    "explanation": "نضاعف الحرف الأخير (n) ثم نضيف (y) فتصبح (sunny)."
+  },
+  {
+    "question": "Ch4 - 48. Which is correct?",
+    "options": [
+      "A) He can to swim.",
+      "B) He cans swim.",
+      "C) He can swim.",
+      "D) He can swims."
+    ],
+    "correct_index": 2,
+    "explanation": "بعد (can) يأتي الفعل الأصلي المجرد بدون (to) أو (s)."
+  },
+  {
+    "question": "Ch5 - 49. I ___ at home yesterday.",
+    "options": [
+      "A) was",
+      "B) were",
+      "C) am",
+      "D) did"
+    ],
+    "correct_index": 0,
+    "explanation": "في الماضي البسيط مع (I) نستخدم (was)."
+  },
+  {
+    "question": "Ch5 - 50. They ___ happy last night.",
+    "options": [
+      "A) wasn't",
+      "B) weren't",
+      "C) didn't",
+      "D) aren't"
+    ],
+    "correct_index": 1,
+    "explanation": "نفي فعل الكون في الماضي مع (they) هو (weren't)."
+  },
+  {
+    "question": "Ch5 - 51. ___ she angry?",
+    "options": [
+      "A) Was",
+      "B) Were",
+      "C) Did",
+      "D) Is"
+    ],
+    "correct_index": 0,
+    "explanation": "للسؤال مع (she) في الماضي نستخدم (Was)."
+  },
+  {
+    "question": "Ch5 - 52. The past of 'play' is ___.",
+    "options": [
+      "A) played",
+      "B) plaied",
+      "C) playd",
+      "D) plays"
+    ],
+    "correct_index": 0,
+    "explanation": "الحرف (y) مسبوق بحرف علة لذا نضيف (ed) مباشرة."
+  },
+  {
+    "question": "Ch5 - 53. The past of 'carry' is ___.",
+    "options": [
+      "A) carryed",
+      "B) carried",
+      "C) carrid",
+      "D) carred"
+    ],
+    "correct_index": 1,
+    "explanation": "نحول (y) المسبوقة بساكن إلى (i) ثم نضيف (ed)."
+  },
+  {
+    "question": "Ch5 - 54. The past of 'plan' is ___.",
+    "options": [
+      "A) planed",
+      "B) planned",
+      "C) plant",
+      "D) planning"
+    ],
+    "correct_index": 1,
+    "explanation": "نضاعف الحرف الساكن الأخير (n) ثم نضيف (ed)."
+  },
+  {
+    "question": "Ch5 - 55. 'Wanted' ends with the sound ___.",
+    "options": [
+      "A) /t/",
+      "B) /d/",
+      "C) /id/",
+      "D) /s/"
+    ],
+    "correct_index": 2,
+    "explanation": "الفعل المنتهي بـ (t) أو (d) يُنطق مقطعه الأخير (/id/)."
+  },
+  {
+    "question": "Ch5 - 56. I ___ call him last night.",
+    "options": [
+      "A) didn't",
+      "B) don't",
+      "C) wasn't",
+      "D) isn't"
+    ],
+    "correct_index": 0,
+    "explanation": "النفي في الماضي البسيط للأفعال الأساسية هو (didn't + base verb)."
+  },
+  {
+    "question": "Ch5 - 57. Did she ___ you?",
+    "options": [
+      "A) called",
+      "B) call",
+      "C) calls",
+      "D) calling"
+    ],
+    "correct_index": 1,
+    "explanation": "بعد (did) يعود الفعل إلى أصله المجرد (call)."
+  },
+  {
+    "question": "Ch5 - 58. Tom is my friend. I called ___.",
+    "options": [
+      "A) he",
+      "B) his",
+      "C) him",
+      "D) her"
+    ],
+    "correct_index": 2,
+    "explanation": "ضمير المفعول به للمذكر المفرد هو (him)."
+  },
+  {
+    "question": "Ch5 - 59. They invited ___ to the party. (we)",
+    "options": [
+      "A) we",
+      "B) our",
+      "C) us",
+      "D) ours"
+    ],
+    "correct_index": 2,
+    "explanation": "ضمير المفعول به من (we) هو (us)."
+  },
+  {
+    "question": "Ch5 - 60. What did you do? is a ___ question.",
+    "options": [
+      "A) information",
+      "B) yes/no",
+      "C) negative",
+      "D) future"
+    ],
+    "correct_index": 0,
+    "explanation": "وجود أداة الاستفهام (What) يجعله سؤال معلومات (information question)."
+  },
+  {
+    "question": "Ch6 - 61. I ___ to school yesterday.",
+    "options": [
+      "A) goed",
+      "B) went",
+      "C) gone",
+      "D) go"
+    ],
+    "correct_index": 1,
+    "explanation": "الماضي الشاذ للفعل (go) هو (went)."
+  },
+  {
+    "question": "Ch6 - 62. She ___ a letter last week.",
+    "options": [
+      "A) writed",
+      "B) wrote",
+      "C) written",
+      "D) write"
+    ],
+    "correct_index": 1,
+    "explanation": "الماضي الشاذ للفعل (write) هو (wrote)."
+  },
+  {
+    "question": "Ch6 - 63. We ___ pizza last night.",
+    "options": [
+      "A) eated",
+      "B) ate",
+      "C) eaten",
+      "D) eat"
+    ],
+    "correct_index": 1,
+    "explanation": "الماضي الشاذ للفعل (eat) هو (ate)."
+  },
+  {
+    "question": "Ch6 - 64. He didn't ___ the answer.",
+    "options": [
+      "A) knew",
+      "B) know",
+      "C) known",
+      "D) knows"
+    ],
+    "correct_index": 1,
+    "explanation": "بعد (didn't) يعود الفعل إلى أصله المجرد (know)."
+  },
+  {
+    "question": "Ch6 - 65. I like tea. — Me ___.",
+    "options": [
+      "A) either",
+      "B) too",
+      "C) neither",
+      "D) not"
+    ],
+    "correct_index": 1,
+    "explanation": "مع الجمل المثبتة نستخدم (too)."
+  },
+  {
+    "question": "Ch6 - 66. She can't swim. — I can't, ___.",
+    "options": [
+      "A) too",
+      "B) either",
+      "C) also",
+      "D) not"
+    ],
+    "correct_index": 1,
+    "explanation": "مع الجمل المنفية نستخدم (either)."
+  },
+  {
+    "question": "Ch6 - 72. She looks ___.",
+    "options": [
+      "A) tiredy",
+      "B) tired",
+      "C) tire",
+      "D) tiring up"
+    ],
+    "correct_index": 1,
+    "explanation": "بعد الفعل (look) لوصف الشعور نستخدم الصفة (tired)."
+  },
+  {
+    "question": "Ch7 - 73. I ___ when you called.",
+    "options": [
+      "A) sleep",
+      "B) was sleeping",
+      "C) slept",
+      "D) am sleeping"
+    ],
+    "correct_index": 1,
+    "explanation": "الحدث الطويل المستمر في الماضي يُصاغ بـ (was + verb-ing)."
+  },
+  {
+    "question": "Ch7 - 74. We ___ studying at 7.",
+    "options": [
+      "A) was",
+      "B) were",
+      "C) did",
+      "D) are"
+    ],
+    "correct_index": 1,
+    "explanation": "مع الضمير (we) في الماضي المستمر نستخدم (were)."
+  },
+  {
+    "question": "Ch7 - 75. He ___ working. He was resting.",
+    "options": [
+      "A) wasn't",
+      "B) weren't",
+      "C) didn't",
+      "D) isn't"
+    ],
+    "correct_index": 0,
+    "explanation": "نفي الماضي المستمر مع (he) هو (wasn't)."
+  },
+  {
+    "question": "Ch7 - 76. ___ they playing outside?",
+    "options": [
+      "A) Was",
+      "B) Were",
+      "C) Did",
+      "D) Are"
+    ],
+    "correct_index": 1,
+    "explanation": "للسؤال في الماضي المستمر مع (they) نستخدم (Were)."
+  },
+  {
+    "question": "Ch7 - 77. What ___ you doing at 9?",
+    "options": [
+      "A) was",
+      "B) were",
+      "C) did",
+      "D) are"
+    ],
+    "correct_index": 1,
+    "explanation": "مع الضمير (you) في الماضي المستمر نستخدم (were)."
+  },
+  {
+    "question": "Ch7 - 78. Where ___ she going?",
+    "options": [
+      "A) was",
+      "B) were",
+      "C) did",
+      "D) is"
+    ],
+    "correct_index": 0,
+    "explanation": "مع الضمير (she) في الماضي المستمر نستخدم (was)."
+  },
+  {
+    "question": "Ch7 - 79. I was reading ___ he came.",
+    "options": [
+      "A) while",
+      "B) when",
+      "C) during",
+      "D) if"
+    ],
+    "correct_index": 1,
+    "explanation": "قبل الفعل القصير في الماضي البسيط (he came) نستخدم (when)."
+  },
+  {
+    "question": "Ch7 - 80. ___ she was cooking, I was cleaning.",
+    "options": [
+      "A) When",
+      "B) While",
+      "C) If",
+      "D) Because of"
+    ],
+    "correct_index": 1,
+    "explanation": "لربط حدثين طويلين متزامنين في الماضي المستمر نستخدم (While)."
+  },
+  {
+    "question": "Ch7 - 81. Choose the correct sentence.",
+    "options": [
+      "A) I was cooking when the phone rang.",
+      "B) I cooked when the phone was ringing.",
+      "C) I was cook when the phone rang.",
+      "D) I am cooking when the phone rang."
+    ],
+    "correct_index": 0,
+    "explanation": "الحدث الطويل (was cooking) مستمر والحدث القاطع (rang) ماضٍ بسيط."
+  },
+  {
+    "question": "Ch7 - 82. Which is a past continuous question?",
+    "options": [
+      "A) Did he sleep?",
+      "B) Was he sleeping?",
+      "C) Is he sleeping?",
+      "D) Does he sleep?"
+    ],
+    "correct_index": 1,
+    "explanation": "صيغة سؤال الماضي المستمر هي (Was/Were + subject + verb-ing?)."
+  },
+  {
+    "question": "Ch7 - 83. Which is correct?",
+    "options": [
+      "A) They was working.",
+      "B) They were working.",
+      "C) They working.",
+      "D) They did working."
+    ],
+    "correct_index": 1,
+    "explanation": "الضمير الجمع (they) يأخذ (were)."
+  },
+  {
+    "question": "Ch7 - 84. Last summer I ___ at a hospital when I met a doctor.",
+    "options": [
+      "A) work",
+      "B) was working",
+      "C) am working",
+      "D) works"
+    ],
+    "correct_index": 1,
+    "explanation": "الحدث الطويل المستمر هو (was working)."
+  },
+  {
+    "question": "Ch8 - 85. I have ___ apples.",
+    "options": [
+      "A) some",
+      "B) much",
+      "C) a",
+      "D) an"
+    ],
+    "correct_index": 0,
+    "explanation": "في الجمل المثبتة مع الاسم الجمع المعدود نستخدم (some)."
+  },
+  {
+    "question": "Ch8 - 86. We don't have ___ bread.",
+    "options": [
+      "A) some",
+      "B) any",
+      "C) a",
+      "D) an"
+    ],
+    "correct_index": 1,
+    "explanation": "في الجمل المنفية نستخدم (any)."
+  },
+  {
+    "question": "Ch8 - 87. Do you have ___ milk?",
+    "options": [
+      "A) some",
+      "B) a",
+      "C) any",
+      "D) an"
+    ],
+    "correct_index": 2,
+    "explanation": "في السؤال نستخدم (any)."
+  },
+  {
+    "question": "Ch8 - 88. Which is uncountable?",
+    "options": [
+      "A) egg",
+      "B) apple",
+      "C) rice",
+      "D) banana"
+    ],
+    "correct_index": 2,
+    "explanation": "كلمة (rice) غير معدودة."
+  },
+  {
+    "question": "Ch8 - 89. How ___ sugar do you want?",
+    "options": [
+      "A) many",
+      "B) much",
+      "C) few",
+      "D) a"
+    ],
+    "correct_index": 1,
+    "explanation": "لأن (sugar) غير معدود نسأل بـ (How much)."
+  },
+  {
+    "question": "Ch8 - 90. How ___ students are there?",
+    "options": [
+      "A) much",
+      "B) many",
+      "C) a lot",
+      "D) little"
+    ],
+    "correct_index": 1,
+    "explanation": "لأن (students) معدود جمع نسأل بـ (How many)."
+  },
+  {
+    "question": "Ch8 - 91. I drink a ___ of water.",
+    "options": [
+      "A) glass",
+      "B) slice",
+      "C) loaf",
+      "D) bag"
+    ],
+    "correct_index": 0,
+    "explanation": "الوحدة المناسبة للماء هي كوب (a glass of water)."
+  },
+  {
+    "question": "Ch8 - 92. She ate a ___ of pizza.",
+    "options": [
+      "A) slice",
+      "B) cup",
+      "C) bottle",
+      "D) carton"
+    ],
+    "correct_index": 0,
+    "explanation": "الوحدة المناسبة للبيتزا هي شريحة (a slice of pizza)."
+  },
+  {
+    "question": "Ch8 - 93. He bought a ___ of milk.",
+    "options": [
+      "A) carton",
+      "B) loaf",
+      "C) slice",
+      "D) piece"
+    ],
+    "correct_index": 0,
+    "explanation": "الوحدة المناسبة للحليب هي علبة كرتون (a carton of milk)."
+  },
+  {
+    "question": "Ch8 - 94. ___, cut the tomatoes. ___, add salt.",
+    "options": [
+      "A) First / Then",
+      "B) Finally / First",
+      "C) Then / First",
+      "D) Next / First"
+    ],
+    "correct_index": 0,
+    "explanation": "الترتيب المنطقي للخطوات هو (First / Then)."
+  },
+  {
+    "question": "Ch8 - 95. Which is an instruction?",
+    "options": [
+      "A) Stir the soup.",
+      "B) He stirs the soup.",
+      "C) He is stirring.",
+      "D) They stirred."
+    ],
+    "correct_index": 0,
+    "explanation": "جملة الأمر تبدأ بالفعل المجرد مباشرة (Stir the soup.)."
+  },
+  {
+    "question": "Ch8 - 96. Which is correct?",
+    "options": [
+      "A) I have a rice.",
+      "B) I have some rice.",
+      "C) I have rices.",
+      "D) I have many rice."
+    ],
+    "correct_index": 1,
+    "explanation": "الاسم (rice) غير معدود فيأخذ (some) ولا يُجمع."
+  },
+  {
+    "question": "Ch9 - 97. The lesson was ___.",
+    "options": [
+      "A) bored",
+      "B) boring",
+      "C) bore",
+      "D) boringly"
+    ],
+    "correct_index": 1,
+    "explanation": "نصف الدرس المسبّب للملل بالصفة المنتهية بـ (-ing): (boring)."
+  },
+  {
+    "question": "Ch9 - 98. I'm ___ about the trip.",
+    "options": [
+      "A) excited",
+      "B) exciting",
+      "C) excite",
+      "D) excites"
+    ],
+    "correct_index": 0,
+    "explanation": "نصف شعور الشخص بالصفة المنتهية بـ (-ed): (excited)."
+  },
+  {
+    "question": "Ch9 - 99. The news was ___.",
+    "options": [
+      "A) surprised",
+      "B) surprising",
+      "C) surprise",
+      "D) surprises"
+    ],
+    "correct_index": 1,
+    "explanation": "الأخبار مسبّبة للمفاجأة فنستخدم (surprising)."
+  },
+  {
+    "question": "Ch9 - 100. She is ___ than her sister.",
+    "options": [
+      "A) tall",
+      "B) taller",
+      "C) tallest",
+      "D) more tall"
+    ],
+    "correct_index": 1,
+    "explanation": "المقارنة بين اثنين بصفة قصيرة تكون بإضافة (er): (taller than)."
+  },
+  {
+    "question": "Ch9 - 101. This film is ___ than that one.",
+    "options": [
+      "A) interesting",
+      "B) more interesting",
+      "C) most interesting",
+      "D) interestinger"
+    ],
+    "correct_index": 1,
+    "explanation": "المقارنة بين اثنين بصفة طويلة تكون بـ (more + الصفة + than)."
+  },
+  {
+    "question": "Ch9 - 102. He is ___ than me.",
+    "options": [
+      "A) happyer",
+      "B) happier",
+      "C) more happy",
+      "D) happiest"
+    ],
+    "correct_index": 1,
+    "explanation": "نحول (y) إلى (i) ثم نضيف (er) فتصبح (happier)."
+  },
+  {
+    "question": "Ch9 - 103. The comparative of 'good' is ___.",
+    "options": [
+      "A) gooder",
+      "B) better",
+      "C) best",
+      "D) more good"
+    ],
+    "correct_index": 1,
+    "explanation": "الصفة (good) شاذة ومقارنتها (better)."
+  },
+  {
+    "question": "Ch9 - 104. She is the ___ girl in my class.",
+    "options": [
+      "A) smart",
+      "B) smarter",
+      "C) smartest",
+      "D) most smart"
+    ],
+    "correct_index": 2,
+    "explanation": "صيغة التفضيل للصفة القصيرة هي (the smartest)."
+  },
+  {
+    "question": "Ch9 - 105. This is the ___ expensive hotel.",
+    "options": [
+      "A) more",
+      "B) most",
+      "C) very",
+      "D) best"
+    ],
+    "correct_index": 1,
+    "explanation": "صيغة التفضيل للصفة الطويلة هي (the most + adj)."
+  },
+  {
+    "question": "Ch9 - 106. The superlative of 'bad' is ___.",
+    "options": [
+      "A) badest",
+      "B) worst",
+      "C) worse",
+      "D) most bad"
+    ],
+    "correct_index": 1,
+    "explanation": "الصفة (bad) شاذة وتفضيلها المطلق (the worst)."
+  },
+  {
+    "question": "Ch9 - 107. The beach ___ beautiful.",
+    "options": [
+      "A) is",
+      "B) does",
+      "C) has",
+      "D) goes"
+    ],
+    "correct_index": 0,
+    "explanation": "قبل الصفة نستخدم فعل الكون (is)."
+  },
+  {
+    "question": "Ch9 - 108. We went ___ last weekend.",
+    "options": [
+      "A) camping",
+      "B) to camp",
+      "C) camp",
+      "D) camps"
+    ],
+    "correct_index": 0,
+    "explanation": "التعبير الصحيح مع الأنشطة هو (go camping)."
+  },
+  {
+    "question": "Ch10 - 109. The past participle of 'take' is ___.",
+    "options": [
+      "A) took",
+      "B) taken",
+      "C) taked",
+      "D) taking"
+    ],
+    "correct_index": 1,
+    "explanation": "التصريف الثالث للفعل (take) هو (taken)."
+  },
+  {
+    "question": "Ch10 - 110. The past participle of 'do' is ___.",
+    "options": [
+      "A) did",
+      "B) done",
+      "C) doed",
+      "D) doing"
+    ],
+    "correct_index": 1,
+    "explanation": "التصريف الثالث للفعل (do) هو (done)."
+  },
+  {
+    "question": "Ch10 - 111. I have ___ this movie.",
+    "options": [
+      "A) saw",
+      "B) seen",
+      "C) see",
+      "D) seeing"
+    ],
+    "correct_index": 1,
+    "explanation": "بعد (have) يأتي التصريف الثالث (seen)."
+  },
+  {
+    "question": "Ch10 - 112. She ___ finished her homework.",
+    "options": [
+      "A) have",
+      "B) has",
+      "C) is",
+      "D) did"
+    ],
+    "correct_index": 1,
+    "explanation": "مع الضمير (she) في المضارع التام نستخدم (has)."
+  },
+  {
+    "question": "Ch10 - 113. They ___ lived here for years.",
+    "options": [
+      "A) has",
+      "B) have",
+      "C) is",
+      "D) are"
+    ],
+    "correct_index": 1,
+    "explanation": "مع الضمير (they) في المضارع التام نستخدم (have)."
+  },
+  {
+    "question": "Ch10 - 114. I haven't eaten ___.",
+    "options": [
+      "A) yet",
+      "B) ever",
+      "C) since",
+      "D) for"
+    ],
+    "correct_index": 0,
+    "explanation": "تُستخدم (yet) في نهاية الجملة المنفية في المضارع التام."
+  },
+  {
+    "question": "Ch10 - 115. ___ you ever visited Egypt?",
+    "options": [
+      "A) Did",
+      "B) Have",
+      "C) Are",
+      "D) Do"
+    ],
+    "correct_index": 1,
+    "explanation": "السؤال بوجود (ever) يكون في المضارع التام: (Have you ever + p.p.?)."
+  },
+  {
+    "question": "Ch10 - 116. He has worked here ___ 2018.",
+    "options": [
+      "A) for",
+      "B) since",
+      "C) in",
+      "D) ago"
+    ],
+    "correct_index": 1,
+    "explanation": "مع نقطة بداية زمنية محددة (2018) نستخدم (since)."
+  },
+  {
+    "question": "Ch10 - 117. She has worked here ___ ten years.",
+    "options": [
+      "A) since",
+      "B) for",
+      "C) from",
+      "D) at"
+    ],
+    "correct_index": 1,
+    "explanation": "مع المدة الزمنية (ten years) نستخدم (for)."
+  },
+  {
+    "question": "Ch10 - 118. English ___ in many countries.",
+    "options": [
+      "A) speaks",
+      "B) is spoken",
+      "C) spoke",
+      "D) speaking"
+    ],
+    "correct_index": 1,
+    "explanation": "الجملة مبنية للمجهول في الحاضر البسيط: (is + spoken)."
+  },
+  {
+    "question": "Ch10 - 119. The window ___ by the boy yesterday.",
+    "options": [
+      "A) broke",
+      "B) was broken",
+      "C) is breaking",
+      "D) has break"
+    ],
+    "correct_index": 1,
+    "explanation": "الجملة مبنية للمجهول في الماضي البسيط: (was + broken)."
+  },
+  {
+    "question": "Ch10 - 120. Which is correct?",
+    "options": [
+      "A) I have visited Paris in 2019.",
+      "B) I visited Paris in 2019.",
+      "C) I have visit Paris.",
+      "D) I did visited Paris."
+    ],
+    "correct_index": 1,
+    "explanation": "وجود سنة ماضية محددة (in 2019) يستوجب الماضي البسيط (visited)."
+  }
+]

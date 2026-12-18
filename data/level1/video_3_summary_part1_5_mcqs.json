@@ -1,0 +1,673 @@
+[
+  {
+    "question": "Ch1 - 1. Mariko ___ from Japan.",
+    "options": [
+      "a. be",
+      "b. am",
+      "c. is",
+      "d. are"
+    ],
+    "correct_index": 2,
+    "explanation": "مع الفاعل المفرد (Mariko) نستخدم (is)."
+  },
+  {
+    "question": "Ch1 - 2. We ___ students at Fisher College.",
+    "options": [
+      "a. are",
+      "b. am",
+      "c. is",
+      "d. be"
+    ],
+    "correct_index": 0,
+    "explanation": "مع الضمير الجمع (We) نستخدم (are)."
+  },
+  {
+    "question": "Ch1 - 3. I ___ from Syria.",
+    "options": [
+      "a. are",
+      "b. is",
+      "c. am",
+      "d. be"
+    ],
+    "correct_index": 2,
+    "explanation": "مع الضمير (I) نستخدم (am)."
+  },
+  {
+    "question": "Ch1 - 4. Which sentence is correct?",
+    "options": [
+      "a. He aren't a student.",
+      "b. He not is a student.",
+      "c. He isn't a student.",
+      "d. He am not a student."
+    ],
+    "correct_index": 2,
+    "explanation": "النفي مع (he) هو (he isn't / he is not)."
+  },
+  {
+    "question": "Ch1 - 5. ___ your roommate Korean?",
+    "options": [
+      "a. Is",
+      "b. Do",
+      "c. Am",
+      "d. Are"
+    ],
+    "correct_index": 0,
+    "explanation": "السؤال يبدأ بالفعل المساعد (Is) لأن الفاعل (roommate) مفرد."
+  },
+  {
+    "question": "Ch1 - 6. ___ are you from? I'm from Turkey.",
+    "options": [
+      "a. Who",
+      "b. Where",
+      "c. When",
+      "d. What"
+    ],
+    "correct_index": 1,
+    "explanation": "للسؤال عن المكان نستخدم (Where)."
+  },
+  {
+    "question": "Ch1 - 7. 'How old is he?' The correct answer is ___.",
+    "options": [
+      "a. He is my roommate.",
+      "b. He is in New York.",
+      "c. He is fine, thanks.",
+      "d. He is twenty-five."
+    ],
+    "correct_index": 3,
+    "explanation": "السؤال (How old) يسأل عن العمر والإجابة هي (He is twenty-five)."
+  },
+  {
+    "question": "Ch1 - 8. 'What's the weather like?' The best answer is:",
+    "options": [
+      "a. There's cloudy.",
+      "b. It's cloudy and cool.",
+      "c. He's cloudy and cool.",
+      "d. It's eight o'clock."
+    ],
+    "correct_index": 1,
+    "explanation": "لوصف الطقس نستخدم (It's cloudy and cool)."
+  },
+  {
+    "question": "Ch1 - 9. My birthday is ___ September 20th.",
+    "options": [
+      "a. to",
+      "b. on",
+      "c. in",
+      "d. at"
+    ],
+    "correct_index": 1,
+    "explanation": "نستخدم حرف الجر (on) مع التواريخ والأيام."
+  },
+  {
+    "question": "Ch1 - 10. Alex was born ___ July.",
+    "options": [
+      "a. to",
+      "b. on",
+      "c. in",
+      "d. at"
+    ],
+    "correct_index": 2,
+    "explanation": "نستخدم حرف الجر (in) مع الأشهر والفصول والسنوات."
+  },
+  {
+    "question": "Ch1 - 11. The party is ___ 8:30 until midnight.",
+    "options": [
+      "a. in",
+      "b. on",
+      "c. from",
+      "d. at"
+    ],
+    "correct_index": 2,
+    "explanation": "للبداية والنهاية نستخدم (from ... until/to ...)."
+  },
+  {
+    "question": "Ch1 - 12. There ___ many banks downtown.",
+    "options": [
+      "a. am",
+      "b. is",
+      "c. are",
+      "d. be"
+    ],
+    "correct_index": 2,
+    "explanation": "لأن الاسم (banks) جمع نستخدم (There are)."
+  },
+  {
+    "question": "Ch1 - 13. Choose the correct negative sentence.",
+    "options": [
+      "a. There isn't a post office nearby.",
+      "b. There not is a post office nearby.",
+      "c. There don't a post office nearby.",
+      "d. There aren't a post office nearby."
+    ],
+    "correct_index": 0,
+    "explanation": "مع المفرد ننفي بـ (There isn't) وليس (There aren't)."
+  },
+  {
+    "question": "Ch1 - 14. A megacity is ___.",
+    "options": [
+      "a. a very, very large city",
+      "b. a small town",
+      "c. the capital of a country",
+      "d. a city with no people"
+    ],
+    "correct_index": 0,
+    "explanation": "المعنى يقول أن (megacity) يعني مدينة كبيرة جداً جداً."
+  },
+  {
+    "question": "Ch1 - 15. What is the main idea of the article 'Monster Cities'?",
+    "options": [
+      "a. Why people love small towns",
+      "b. The problems of megacities",
+      "c. The best cities for tourists",
+      "d. The number of small cities"
+    ],
+    "correct_index": 1,
+    "explanation": "المقال يتحدث عن مشاكل المدن الضخمة (megacities)."
+  },
+  {
+    "question": "Ch1 - 16. Which city has the highest population density in the chart?",
+    "options": [
+      "a. Los Angeles",
+      "b. Hong Kong",
+      "c. Tokyo-Yokohama",
+      "d. Seoul"
+    ],
+    "correct_index": 1,
+    "explanation": "كثافة (Hong Kong) هي 247,004، وهي الأعلى في الجدول المذكور."
+  },
+  {
+    "question": "Ch2 - 1. He ___ for a parking space right now.",
+    "options": [
+      "a. look",
+      "b. looks",
+      "c. is looking",
+      "d. looked"
+    ],
+    "correct_index": 2,
+    "explanation": "الإشارة (right now) تدل على المضارع المستمر (is looking)."
+  },
+  {
+    "question": "Ch2 - 2. They ___ shopping at the mall at the moment.",
+    "options": [
+      "a. are",
+      "b. is",
+      "c. am",
+      "d. be"
+    ],
+    "correct_index": 0,
+    "explanation": "مضارع مستمر مع الضمير (They) يأخذ الفعل المساعد (are)."
+  },
+  {
+    "question": "Ch2 - 3. She ___ working today. (negative)",
+    "options": [
+      "a. isn't",
+      "b. don't",
+      "c. doesn't",
+      "d. aren't"
+    ],
+    "correct_index": 0,
+    "explanation": "النفي في المضارع المستمر مع (she) هو (isn't + verb-ing)."
+  },
+  {
+    "question": "Ch2 - 4. What is the correct -ing form of 'drive'?",
+    "options": [
+      "a. driveing",
+      "b. driving",
+      "c. driviing",
+      "d. drivng"
+    ],
+    "correct_index": 1,
+    "explanation": "الفعل المنتهي بـ (e) نحذفها عند إضافة (ing)."
+  },
+  {
+    "question": "Ch2 - 5. What is the correct -ing form of 'shop'?",
+    "options": [
+      "a. shoping",
+      "b. shopping",
+      "c. shpping",
+      "d. shopiing"
+    ],
+    "correct_index": 1,
+    "explanation": "حرف ساكن + علة + ساكن: نضاعف الحرف الساكن الأخير (p)."
+  },
+  {
+    "question": "Ch2 - 6. The cafe is ___ from the bank. They are on opposite sides of the street.",
+    "options": [
+      "a. across",
+      "b. between",
+      "c. under",
+      "d. near"
+    ],
+    "correct_index": 0,
+    "explanation": "للدلالة على أن شيئين على جهتين متقابلتين من الشارع نستخدم (across from)."
+  },
+  {
+    "question": "Ch2 - 7. The Internet is ___ to continue to grow.",
+    "options": [
+      "a. go",
+      "b. going",
+      "c. goes",
+      "d. gone"
+    ],
+    "correct_index": 1,
+    "explanation": "صيغة المستقبل بـ (going to) هي (be + going to + base verb)."
+  },
+  {
+    "question": "Ch2 - 8. Jeff Bezos started Amazon.com in a ___.",
+    "options": [
+      "a. mall",
+      "b. garage",
+      "c. bank",
+      "d. school"
+    ],
+    "correct_index": 1,
+    "explanation": "حسب النص، بدأ جيف بيزوس موقع أمازون في مرآب (garage)."
+  },
+  {
+    "question": "Ch2 - 9. 'Window-shopping' means ___.",
+    "options": [
+      "a. buying online",
+      "b. looking at store windows without buying",
+      "c. looking for parking",
+      "d. returning gifts"
+    ],
+    "correct_index": 1,
+    "explanation": "مصطلح (window-shopping) يعني التفرج على الواجهات دون شراء."
+  },
+  {
+    "question": "Ch2 - 10. What is the past form of 'sell'?",
+    "options": [
+      "a. selled",
+      "b. sold",
+      "c. sell",
+      "d. solded"
+    ],
+    "correct_index": 1,
+    "explanation": "الفعل (sell) شاذ وتصريفه الثاني في الماضي هو (sold)."
+  },
+  {
+    "question": "Ch2 - 11. In fast speech, 'I don't know' sounds like ___.",
+    "options": [
+      "a. I dunno",
+      "b. I gonna",
+      "c. I wanna",
+      "d. I hafta"
+    ],
+    "correct_index": 0,
+    "explanation": "تختصر عبارة (I don't know) في الكلام السريع إلى (I dunno)."
+  },
+  {
+    "question": "Ch3 - 1. My sister ___ at a bank.",
+    "options": [
+      "a. work",
+      "b. works",
+      "c. working",
+      "d. is work"
+    ],
+    "correct_index": 1,
+    "explanation": "الفاعل مفرد غائب (my sister) لذلك يأخذ الفعل في المضارع البسيط (s)."
+  },
+  {
+    "question": "Ch3 - 2. He ___ a problem with his car.",
+    "options": [
+      "a. have",
+      "b. haves",
+      "c. has",
+      "d. having"
+    ],
+    "correct_index": 2,
+    "explanation": "مع الضمير (he) يتحول الفعل (have) إلى (has)."
+  },
+  {
+    "question": "Ch3 - 3. She ___ the dishes every evening.",
+    "options": [
+      "a. do",
+      "b. doing",
+      "c. does",
+      "d. dos"
+    ],
+    "correct_index": 2,
+    "explanation": "الفعل (do) مع (she) في المضارع البسيط يصبح (does)."
+  },
+  {
+    "question": "Ch3 - 4. My father ___ TV after dinner.",
+    "options": [
+      "a. watch",
+      "b. watchs",
+      "c. watches",
+      "d. watching"
+    ],
+    "correct_index": 2,
+    "explanation": "الفعل المنتهي بـ (ch) نضيف له (es) مع المفرد الغائب."
+  },
+  {
+    "question": "Ch3 - 5. They ___ study on weekends. (negative)",
+    "options": [
+      "a. doesn't",
+      "b. don't",
+      "c. isn't",
+      "d. aren't"
+    ],
+    "correct_index": 1,
+    "explanation": "مع الضمير (they) ننفي في المضارع البسيط بـ (don't + الفعل الأصلي)."
+  },
+  {
+    "question": "Ch3 - 6. ___ your brother live with your parents?",
+    "options": [
+      "a. Do",
+      "b. Does",
+      "c. Is",
+      "d. Are"
+    ],
+    "correct_index": 1,
+    "explanation": "لأن الفاعل (your brother) مفرد نستخدم (Does) للسؤال."
+  },
+  {
+    "question": "Ch3 - 7. Which sentence has the correct word order?",
+    "options": [
+      "a. I go sometimes to bed late.",
+      "b. I sometimes go to bed late.",
+      "c. Sometimes I am go to bed late.",
+      "d. I go to bed sometimes late."
+    ],
+    "correct_index": 1,
+    "explanation": "ظرف التكرار (sometimes) يأتي قبل الفعل الرئيسي (go)."
+  },
+  {
+    "question": "Ch3 - 8. An extended family includes ___.",
+    "options": [
+      "a. only parents and children",
+      "b. grandparents, uncles, aunts and cousins",
+      "c. no relatives",
+      "d. only friends"
+    ],
+    "correct_index": 1,
+    "explanation": "الأسرة الممتدة (extended family) تشمل الأجداد والأعمام والعمات والأخوال والخالات."
+  },
+  {
+    "question": "Ch3 - 9. A single-parent family has ___.",
+    "options": [
+      "a. one parent",
+      "b. two parents",
+      "c. no children",
+      "d. ten people"
+    ],
+    "correct_index": 0,
+    "explanation": "الأسرة ذات الوالد الوحيد (single-parent) فيها والد واحد فقط."
+  },
+  {
+    "question": "Ch3 - 10. Which sentence is correct?",
+    "options": [
+      "a. She doesn't washes dishes.",
+      "b. She doesn't wash dishes.",
+      "c. She don't wash dishes.",
+      "d. She not wash dishes."
+    ],
+    "correct_index": 1,
+    "explanation": "بعد (doesn't) يعود الفعل إلى أصله بدون (s/es)."
+  },
+  {
+    "question": "Ch3 - 11. Right now, she ___ tennis.",
+    "options": [
+      "a. plays",
+      "b. is playing",
+      "c. play",
+      "d. does play"
+    ],
+    "correct_index": 1,
+    "explanation": "عبارة (right now) تدل على المضارع المستمر (is playing)."
+  },
+  {
+    "question": "Ch4 - 1. She ___ swim very well.",
+    "options": [
+      "a. cans",
+      "b. can",
+      "c. can to",
+      "d. is can"
+    ],
+    "correct_index": 1,
+    "explanation": "الفعل المساعد (can) لا يأخذ (s) ولا يأتي بعده (to)."
+  },
+  {
+    "question": "Ch4 - 2. ___ you help me, please? (polite request)",
+    "options": [
+      "a. Could",
+      "b. Does",
+      "c. Is",
+      "d. Do"
+    ],
+    "correct_index": 0,
+    "explanation": "للطلب المهذب نستخدم صيغة (Could you...?)."
+  },
+  {
+    "question": "Ch4 - 3. I ___ like to make an appointment.",
+    "options": [
+      "a. will",
+      "b. would",
+      "c. do",
+      "d. am"
+    ],
+    "correct_index": 1,
+    "explanation": "التعبير الصحيح هو (I would like / I'd like)."
+  },
+  {
+    "question": "Ch4 - 4. You ___ see a doctor today. It is necessary.",
+    "options": [
+      "a. must",
+      "b. don't have to",
+      "c. can't",
+      "d. would"
+    ],
+    "correct_index": 0,
+    "explanation": "للتعبير عن الإلزام والضرورة نستخدم (must)."
+  },
+  {
+    "question": "Ch4 - 5. You ___ come tomorrow. It's not necessary.",
+    "options": [
+      "a. must",
+      "b. don't have to",
+      "c. should",
+      "d. can't"
+    ],
+    "correct_index": 1,
+    "explanation": "عندما يكون الشيء غير ضروري نستخدم (don't have to)."
+  },
+  {
+    "question": "Ch4 - 6. You are tired. You ___ sleep more. (advice)",
+    "options": [
+      "a. must",
+      "b. should",
+      "c. will",
+      "d. shouldn't"
+    ],
+    "correct_index": 1,
+    "explanation": "لإعطاء نصيحة إيجابية نستخدم (should)."
+  },
+  {
+    "question": "Ch4 - 7. The phone is ringing. I ___ answer it.",
+    "options": [
+      "a. will",
+      "b. am going",
+      "c. wills",
+      "d. would to"
+    ],
+    "correct_index": 0,
+    "explanation": "للقرار اللحظي السريع نستخدم (will + الفعل المجرد)."
+  },
+  {
+    "question": "Ch4 - 8. Which sentence is correct?",
+    "options": [
+      "a. She wills help.",
+      "b. She will help.",
+      "c. She will to help.",
+      "d. She is will help."
+    ],
+    "correct_index": 1,
+    "explanation": "بعد (will) يأتي الفعل الأصلي المجرد بدون (s) أو (to)."
+  },
+  {
+    "question": "Ch4 - 9. Which adjective comes from the noun 'sleep'?",
+    "options": [
+      "a. sleepy",
+      "b. sleeper",
+      "c. sleeping",
+      "d. slept"
+    ],
+    "correct_index": 0,
+    "explanation": "نضيف (y) للاسم لتكوين الصفة: (sleep -> sleepy)."
+  },
+  {
+    "question": "Ch4 - 10. A 'sleep deficit' is like ___.",
+    "options": [
+      "a. a credit card debt",
+      "b. a nap",
+      "c. money in the bank",
+      "d. a remedy"
+    ],
+    "correct_index": 0,
+    "explanation": "حسب النص، نقص النوم يشبه دين بطاقة الائتمان ويجب سداده."
+  },
+  {
+    "question": "Ch4 - 11. Which sentence is correct?",
+    "options": [
+      "a. People should to sleep eight hours.",
+      "b. People should sleep eight hours.",
+      "c. People should sleeps eight hours.",
+      "d. People should sleeping eight hours."
+    ],
+    "correct_index": 1,
+    "explanation": "بعد (should) يأتي الفعل المجرد مباشرة."
+  },
+  {
+    "question": "Ch5 - 1. Where ___ you yesterday?",
+    "options": [
+      "a. was",
+      "b. were",
+      "c. did",
+      "d. are"
+    ],
+    "correct_index": 1,
+    "explanation": "في الماضي البسيط مع الضمير (you) نستخدم (were)."
+  },
+  {
+    "question": "Ch5 - 2. He ___ happy yesterday. He was very sad.",
+    "options": [
+      "a. wasn't",
+      "b. weren't",
+      "c. didn't",
+      "d. isn't"
+    ],
+    "correct_index": 0,
+    "explanation": "نفي فعل الكون في الماضي مع (he) هو (wasn't)."
+  },
+  {
+    "question": "Ch5 - 3. They ___ late for class.",
+    "options": [
+      "a. was",
+      "b. were",
+      "c. did",
+      "d. be"
+    ],
+    "correct_index": 1,
+    "explanation": "مع الضمير الجمع (they) نستخدم (were)."
+  },
+  {
+    "question": "Ch5 - 4. What is the past form of 'work'?",
+    "options": [
+      "a. worked",
+      "b. workd",
+      "c. workt",
+      "d. works"
+    ],
+    "correct_index": 0,
+    "explanation": "الفعل (work) منتظم فنضيف له (ed) ليصبح (worked)."
+  },
+  {
+    "question": "Ch5 - 5. What is the past form of 'live'?",
+    "options": [
+      "a. lived",
+      "b. livd",
+      "c. liveed",
+      "d. lives"
+    ],
+    "correct_index": 0,
+    "explanation": "الفعل المنتهي بـ (e) نضيف له (d) فقط ليصبح (lived)."
+  },
+  {
+    "question": "Ch5 - 6. What is the past form of 'study'?",
+    "options": [
+      "a. studyed",
+      "b. studied",
+      "c. studyd",
+      "d. studies"
+    ],
+    "correct_index": 1,
+    "explanation": "حرف ساكن + y: نحول (y) إلى (i) ثم نضيف (ed)."
+  },
+  {
+    "question": "Ch5 - 7. What is the past form of 'stop'?",
+    "options": [
+      "a. stoped",
+      "b. stopped",
+      "c. stopt",
+      "d. stopping"
+    ],
+    "correct_index": 1,
+    "explanation": "حرف ساكن + علة + ساكن: نضاعف الحرف الساكن الأخير قبل إضافة (ed)."
+  },
+  {
+    "question": "Ch5 - 8. She ___ call me last night.",
+    "options": [
+      "a. not",
+      "b. didn't",
+      "c. doesn't",
+      "d. wasn't"
+    ],
+    "correct_index": 1,
+    "explanation": "النفي في الماضي البسيط للأفعال الأساسية هو (didn't + base verb)."
+  },
+  {
+    "question": "Ch5 - 9. ___ you call him yesterday?",
+    "options": [
+      "a. Did",
+      "b. Do",
+      "c. Were",
+      "d. Was"
+    ],
+    "correct_index": 0,
+    "explanation": "السؤال في الماضي البسيط مع فعل أساسي يبدأ بـ (Did)."
+  },
+  {
+    "question": "Ch5 - 10. According to Tannen, girls play in ___.",
+    "options": [
+      "a. large groups with a leader",
+      "b. small groups or with a best friend",
+      "c. teams",
+      "d. alone"
+    ],
+    "correct_index": 1,
+    "explanation": "حسب النص، الفتيات يلعبن في مجموعات صغيرة أو مع صديقة مقربة."
+  },
+  {
+    "question": "Ch5 - 11. Which is a polite refusal?",
+    "options": [
+      "a. I'd love to.",
+      "b. I'm sorry, I can't. I have to work.",
+      "c. Sure!",
+      "d. Let's go."
+    ],
+    "correct_index": 1,
+    "explanation": "الرفض المهذب يكون بالاعتذار ثم ذكر السبب: (I'm sorry, I can't. I have to work.)."
+  },
+  {
+    "question": "Ch5 - 12. Maria is my friend. I invited ___ to my party.",
+    "options": [
+      "a. she",
+      "b. her",
+      "c. hers",
+      "d. him"
+    ],
+    "correct_index": 1,
+    "explanation": "ضمير المفعول به للمفرد المؤنث هو (her)."
+  }
+]

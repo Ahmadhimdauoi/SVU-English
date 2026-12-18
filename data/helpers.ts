@@ -6,8 +6,15 @@ export interface JSONQuestion {
   choices?: string[];
   correctIndex?: number;
   correct_index?: number;
+  correctAnswer?: number | string;
   answer?: string;
   explanation?: string;
+}
+
+const OPTION_PREFIX_RE = /^[a-dA-D][.)]\s+/;
+
+function cleanOptionText(option: string): string {
+  return String(option).replace(OPTION_PREFIX_RE, '').trim();
 }
 
 export function convertJSONQuestions(
@@ -18,16 +25,29 @@ export function convertJSONQuestions(
 ): Question[] {
   const flatJson: JSONQuestion[] = json.flat(Infinity);
   return flatJson.map((q, idx) => {
-    const opts = q.options || q.choices || [];
+    const rawOpts = q.options || q.choices || [];
+    const opts = rawOpts.map(cleanOptionText);
+
     let answer = "";
     if (typeof q.answer === "string") {
-      answer = q.answer;
+      answer = cleanOptionText(q.answer);
+    } else if (typeof q.correctAnswer === "string") {
+      answer = cleanOptionText(q.correctAnswer);
     } else {
-      const correctIdx = q.correctIndex !== undefined ? q.correctIndex : q.correct_index;
-      if (correctIdx !== undefined && opts && opts[correctIdx] !== undefined) {
+      const correctIdx =
+        q.correctIndex !== undefined
+          ? q.correctIndex
+          : q.correct_index !== undefined
+          ? q.correct_index
+          : typeof q.correctAnswer === "number"
+          ? q.correctAnswer
+          : undefined;
+
+      if (correctIdx !== undefined && opts[correctIdx] !== undefined) {
         answer = opts[correctIdx];
       }
     }
+
     return {
       id: startId + idx,
       difficulty_label: difficultyLabel,
@@ -40,19 +60,41 @@ export function convertJSONQuestions(
   });
 }
 
+function getQuestionSignature(q: Question): string {
+  const normalizedQ = q.question
+    .replace(/^(Ch\d+\s*-\s*\d+\.\s*|Q\d+\.\s*)/i, '')
+    .trim()
+    .toLowerCase();
+  const sortedOpts = q.options
+    .map((o) => o.trim().toLowerCase())
+    .sort()
+    .join('|');
+  return `${normalizedQ}||${sortedOpts}`;
+}
+
 /**
- * Combines lesson tests into a single comprehensive question bank with unique IDs
- * and preserves each question's source lesson title as its topic.
+ * Combines lesson/model tests into a single deduplicated comprehensive question bank
+ * with unique IDs and preserves each question's source title as its topic.
  */
 export function buildComprehensiveQuestions(lessonTests: TestInfo[]): Question[] {
+  const seen = new Set<string>();
+  const result: Question[] = [];
   let nextId = 1;
-  return lessonTests.flatMap((test) =>
-    test.questions.map((q) => ({
-      ...q,
-      id: nextId++,
-      topic: q.topic || test.title,
-    }))
-  );
+
+  for (const test of lessonTests) {
+    for (const q of test.questions) {
+      const sig = getQuestionSignature(q);
+      if (seen.has(sig)) continue;
+      seen.add(sig);
+      result.push({
+        ...q,
+        id: nextId++,
+        topic: q.topic || test.title,
+      });
+    }
+  }
+
+  return result;
 }
 
 function fisherYatesShuffle<T>(items: T[]): T[] {

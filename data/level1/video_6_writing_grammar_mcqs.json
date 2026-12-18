@@ -1,0 +1,398 @@
+[
+  {
+    "question": "Q1. Which sentence is correct?",
+    "options": [
+      "A) I student.",
+      "B) I am student.",
+      "C) I am a student.",
+      "D) Student I am."
+    ],
+    "correct_index": 2,
+    "explanation": "الجملة الإنجليزية تحتاج فاعلاً وفعل كون وأداة تنكير (a) قبل الاسم المفرد المعدود."
+  },
+  {
+    "question": "Q2. What is the correct word order?",
+    "options": [
+      "A) Verb + subject",
+      "B) Subject + verb + object",
+      "C) Object + subject + verb",
+      "D) Subject + object + verb"
+    ],
+    "correct_index": 1,
+    "explanation": "الترتيب الأساسي للجملة الخبرية في الإنجليزية هو: فاعل + فعل + مفعول به."
+  },
+  {
+    "question": "Q3. She ___ happy.",
+    "options": [
+      "A) am",
+      "B) are",
+      "C) is",
+      "D) be"
+    ],
+    "correct_index": 2,
+    "explanation": "الضمير المفرد الغائب (She) يأخذ فعل الكون (is)."
+  },
+  {
+    "question": "Q4. Which sentence has correct capital letters and punctuation?",
+    "options": [
+      "A) ali lives in cairo.",
+      "B) Ali lives in cairo.",
+      "C) All lives in Cairo.",
+      "D) Ali lives in Cairo."
+    ],
+    "correct_index": 3,
+    "explanation": "تُكتب أسماء الأشخاص والمدن بحرف كبير وتُختم الجملة الخبرية بنقطة."
+  },
+  {
+    "question": "Q5. Put in order: eats / apples / Ali.",
+    "options": [
+      "A) Ali eats apples.",
+      "B) Apples eats Ali.",
+      "C) Eats Ali apples.",
+      "D) Ali apples eats."
+    ],
+    "correct_index": 0,
+    "explanation": "الترتيب الصحيح: الفاعل (Ali) ثم الفعل (eats) ثم المفعول به (apples)."
+  },
+  {
+    "question": "Q6. My mother's son is my ___.",
+    "options": [
+      "A) uncle",
+      "B) brother",
+      "C) cousin",
+      "D) father"
+    ],
+    "correct_index": 1,
+    "explanation": "ابن الأم هو الأخ (brother)."
+  },
+  {
+    "question": "Q7. We sleep in the ___.",
+    "options": [
+      "A) kitchen",
+      "B) bedroom",
+      "C) garden",
+      "D) classroom"
+    ],
+    "correct_index": 1,
+    "explanation": "النوم يكون في غرفة النوم (bedroom)."
+  },
+  {
+    "question": "Q8. I have ___ apple.",
+    "options": [
+      "A) a",
+      "B) an",
+      "C) the",
+      "D) two"
+    ],
+    "correct_index": 1,
+    "explanation": "نستخدم (an) قبل الاسم المفرد المعدود المبدوء بصوت علة مثل (apple)."
+  },
+  {
+    "question": "Q9. He ___ to school every day.",
+    "options": [
+      "A) going",
+      "B) go",
+      "C) goes",
+      "D) went"
+    ],
+    "correct_index": 2,
+    "explanation": "في المضارع البسيط مع (He) نضيف (es) للفعل (go) ليصبح (goes)."
+  },
+  {
+    "question": "Q10. What do you usually do in the morning?",
+    "options": [
+      "A) I have dinner.",
+      "B) I sleep at midnight.",
+      "C) I have breakfast.",
+      "D) I have snowball."
+    ],
+    "correct_index": 2,
+    "explanation": "النشاط المناسب للصباح هو تناول الفطور (I have breakfast)."
+  },
+  {
+    "question": "Q11. I like tea ___ coffee.",
+    "options": [
+      "A) but",
+      "B) or",
+      "C) so",
+      "D) because"
+    ],
+    "correct_index": 1,
+    "explanation": "تُستخدم (or) للتخيير أو الربط بين خيارين في الجملة."
+  },
+  {
+    "question": "Q12. The bag is old, ___ it is nice.",
+    "options": [
+      "A) and",
+      "B) because",
+      "C) but",
+      "D) so"
+    ],
+    "correct_index": 2,
+    "explanation": "تُستخدم (but) لربط فكرتين متناقضتين."
+  },
+  {
+    "question": "Q13. I drink water ___ I am thirsty.",
+    "options": [
+      "A) but",
+      "B) because",
+      "C) so",
+      "D) then"
+    ],
+    "correct_index": 1,
+    "explanation": "تُستخدم (because) لبيان السبب."
+  },
+  {
+    "question": "Q14. Do you want tea ___ juice?",
+    "options": [
+      "A) and",
+      "B) but",
+      "C) or",
+      "D) so"
+    ],
+    "correct_index": 2,
+    "explanation": "في السؤال التخييري نستخدم (or)."
+  },
+  {
+    "question": "Q15. Which word starts a list of steps?",
+    "options": [
+      "A) Finally",
+      "B) First",
+      "C) Because",
+      "D) But"
+    ],
+    "correct_index": 1,
+    "explanation": "نبدأ سرد الخطوات بكلمة (First)."
+  },
+  {
+    "question": "Q16. Which spelling is correct?",
+    "options": [
+      "A) frend",
+      "B) friend",
+      "C) fren",
+      "D) freind"
+    ],
+    "correct_index": 1,
+    "explanation": "الهجاء الصحيح لكلمة صديق هو (friend)."
+  },
+  {
+    "question": "Q17. Which letter is a vowel?",
+    "options": [
+      "A) b",
+      "B) t",
+      "C) e",
+      "D) m"
+    ],
+    "correct_index": 2,
+    "explanation": "الحرف (e) من أحرف العلة (a, e, i, o, u)."
+  },
+  {
+    "question": "Q18. Which word needs a capital letter?",
+    "options": [
+      "A) book",
+      "B) pen",
+      "C) monday",
+      "D) table"
+    ],
+    "correct_index": 2,
+    "explanation": "أيام الأسبوع مثل (Monday) تُكتب دائماً بحرف كبير."
+  },
+  {
+    "question": "Q19. Which spelling is correct?",
+    "options": [
+      "A) famly",
+      "B) family",
+      "C) famile",
+      "D) famely"
+    ],
+    "correct_index": 1,
+    "explanation": "الهجاء الصحيح لكلمة عائلة هو (family)."
+  },
+  {
+    "question": "Q20. On a form, 'Surname' means ___.",
+    "options": [
+      "A) family name",
+      "B) first name",
+      "C) age",
+      "D) phone"
+    ],
+    "correct_index": 0,
+    "explanation": "كلمة (Surname) تعني اسم العائلة أو اللقب."
+  },
+  {
+    "question": "Q21. How can you start an email to a friend?",
+    "options": [
+      "A) Hi Sami,",
+      "B) Dear Sir,",
+      "C) See you,",
+      "D) Goodbye,"
+    ],
+    "correct_index": 0,
+    "explanation": "التحية المناسبة لبدء بريد إلكتروني لصديق هي (Hi Sami,)."
+  },
+  {
+    "question": "Q22. Where do you usually write 'The weather is nice'?",
+    "options": [
+      "A) On a receipt",
+      "B) On a postcard",
+      "C) On a shopping list",
+      "D) On a ticket"
+    ],
+    "correct_index": 1,
+    "explanation": "وصف الطقس والرحلة يُكتب عادةً في البطاقة البريدية (postcard)."
+  },
+  {
+    "question": "Q23. Which is a good text message?",
+    "options": [
+      "A) I am late sorry.",
+      "B) Dear Sir or Madam",
+      "C) Late sorry on.",
+      "D) Hello sir text."
+    ],
+    "correct_index": 1,
+    "explanation": "حسب مفتاح الإجابات في الملخص، الخيار المعتمد في النموذج هو (B) رغم أن الصياغة رسمية للرسائل أكثر منها للرسائل النصية القصيرة."
+  },
+  {
+    "question": "Q24. 'Date of birth' asks for ___.",
+    "options": [
+      "A) today's date",
+      "B) your city",
+      "C) the day you were born",
+      "D) your job"
+    ],
+    "correct_index": 2,
+    "explanation": "عبارة (Date of birth) تعني تاريخ الميلاد أي اليوم الذي وُلدت فيه."
+  },
+  {
+    "question": "Rule - Capitalization: Which word is ALWAYS capitalized in English?",
+    "options": [
+      "A) i",
+      "B) I",
+      "C) my",
+      "D) me"
+    ],
+    "correct_index": 1,
+    "explanation": "ضمير المتكلم (I) يُكتب دائماً بحرف كبير أينما ورد في الجملة."
+  },
+  {
+    "question": "Rule - Punctuation: Which mark ends a question?",
+    "options": [
+      "A) Full stop (.)",
+      "B) Comma (,)",
+      "C) Question mark (?)",
+      "D) Apostrophe (')"
+    ],
+    "correct_index": 2,
+    "explanation": "تُختم الجملة الاستفهامية بعلامة الاستفهام (?)."
+  },
+  {
+    "question": "Rule - Apostrophe: What is the contraction of 'I am'?",
+    "options": [
+      "A) I'm",
+      "B) Im",
+      "C) I's",
+      "D) Am'i"
+    ],
+    "correct_index": 0,
+    "explanation": "نستخدم الفاصلة العليا (apostrophe) للاختصار: (I am -> I'm)."
+  },
+  {
+    "question": "Rule - Parts of Speech: Which word is an adjective?",
+    "options": [
+      "A) quickly",
+      "B) happy",
+      "C) go",
+      "D) book"
+    ],
+    "correct_index": 1,
+    "explanation": "كلمة (happy) صفة تصف الاسم، بينما (quickly) ظرف و(go) فعل و(book) اسم."
+  },
+  {
+    "question": "Rule - Verb 'be' negative: Which sentence is INCORRECT?",
+    "options": [
+      "A) I am not tired.",
+      "B) They aren't here.",
+      "C) She isn't a teacher.",
+      "D) He aren't happy."
+    ],
+    "correct_index": 3,
+    "explanation": "الفاعل المفرد (He) يأخذ (isn't) وليس (aren't)."
+  },
+  {
+    "question": "Rule - Present Simple negative: She ___ like coffee.",
+    "options": [
+      "A) don't",
+      "B) doesn't",
+      "C) isn't",
+      "D) aren't"
+    ],
+    "correct_index": 1,
+    "explanation": "في المضارع البسيط ننفي مع المفرد الغائب (She) بـ (doesn't + الفعل المجرد)."
+  },
+  {
+    "question": "Rule - There is / There are: There ___ three chairs in that room.",
+    "options": [
+      "A) is",
+      "B) are",
+      "C) am",
+      "D) was"
+    ],
+    "correct_index": 1,
+    "explanation": "الاسم (three chairs) جمع، لذا نستخدم (There are)."
+  },
+  {
+    "question": "Rule - Present Continuous: What are you ___?",
+    "options": [
+      "A) do",
+      "B) does",
+      "C) doing",
+      "D) did"
+    ],
+    "correct_index": 2,
+    "explanation": "بعد (are + subject) في المضارع المستمر نستخدم الفعل مضافاً له (ing)."
+  },
+  {
+    "question": "Rule - Past Simple: Which verb is irregular?",
+    "options": [
+      "A) played",
+      "B) walked",
+      "C) went",
+      "D) watched"
+    ],
+    "correct_index": 2,
+    "explanation": "الفعل (went) ماضٍ شاذ للفعل (go)، بينما بقية الأفعال منتظمة بإضافة (ed)."
+  },
+  {
+    "question": "Rule - Prepositions of Time: We have English classes ___ Monday.",
+    "options": [
+      "A) in",
+      "B) on",
+      "C) at",
+      "D) to"
+    ],
+    "correct_index": 1,
+    "explanation": "نستخدم (on) مع أيام الأسبوع، و(in) مع الأشهر/السنوات/الفصول، و(at) مع الساعات."
+  },
+  {
+    "question": "Rule - Plural Nouns: What is the plural of 'child'?",
+    "options": [
+      "A) childs",
+      "B) childes",
+      "C) children",
+      "D) childrens"
+    ],
+    "correct_index": 2,
+    "explanation": "كلمة (child) جمعها شاذ وهو (children)."
+  },
+  {
+    "question": "Rule - Common Mistakes: Which sentence is correct?",
+    "options": [
+      "A) I have 20 years.",
+      "B) I am 20 years old.",
+      "C) I am 20 year.",
+      "D) I have 20 old."
+    ],
+    "correct_index": 1,
+    "explanation": "للتعبير عن العمر في الإنجليزية نستخدم فعل الكون (be) وليس (have)."
+  }
+]

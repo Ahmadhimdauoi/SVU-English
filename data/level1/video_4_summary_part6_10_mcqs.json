@@ -1,0 +1,596 @@
+[
+  {
+    "question": "Ch6 - 1. What is the past of \"go\"?",
+    "options": [
+      "A) goed",
+      "B) went",
+      "C) gone",
+      "D) going"
+    ],
+    "correct_index": 1,
+    "explanation": "الفعل (go) فعل شاذ وتصريفه في الماضي البسيط هو (went)."
+  },
+  {
+    "question": "Ch6 - 2. I ___ a strange dream last night.",
+    "options": [
+      "A) have",
+      "B) had",
+      "C) has",
+      "D) haved"
+    ],
+    "correct_index": 1,
+    "explanation": "وجود (last night) يدل على الماضي البسيط، وماضي الفعل (have) هو (had)."
+  },
+  {
+    "question": "Ch6 - 3. She didn't ___ well.",
+    "options": [
+      "A) slept",
+      "B) sleep",
+      "C) sleeps",
+      "D) sleeping"
+    ],
+    "correct_index": 1,
+    "explanation": "بعد (didn't) في الماضي البسيط يأتي الفعل الأصلي المجرد (sleep)."
+  },
+  {
+    "question": "Ch6 - 4. I don't like coffee. - I don't ___.",
+    "options": [
+      "A) too",
+      "B) either",
+      "C) also",
+      "D) not"
+    ],
+    "correct_index": 1,
+    "explanation": "في الجمل المنفية للتعبير عن «وأنا أيضاً لا»، نستخدم (either)."
+  },
+  {
+    "question": "Ch6 - 5. I like tea. - I do, ___.",
+    "options": [
+      "A) too",
+      "B) either",
+      "C) neither",
+      "D) not"
+    ],
+    "correct_index": 0,
+    "explanation": "في الجمل المثبتة للتعبير عن «وأنا أيضاً»، نستخدم (too)."
+  },
+  {
+    "question": "Ch6 - 6. I ___ play football when I was a child.",
+    "options": [
+      "A) use to",
+      "B) used to",
+      "C) using to",
+      "D) uses to"
+    ],
+    "correct_index": 1,
+    "explanation": "للتعبير عن عادة في الماضي نستخدم (used to + الفعل المجرد)."
+  },
+  {
+    "question": "Ch6 - 7. Which sentence is correct?",
+    "options": [
+      "A) She didn't use to wake up early.",
+      "B) She didn't used to wake up early.",
+      "C) She not used to wake up.",
+      "D) She didn't uses to wake up."
+    ],
+    "correct_index": 0,
+    "explanation": "عند النفي بـ (didn't) تعود (used to) إلى أصلها المجرد (use to)."
+  },
+  {
+    "question": "Ch6 - 8. I enjoy ___ books before bed.",
+    "options": [
+      "A) to read",
+      "B) reading",
+      "C) read",
+      "D) reads"
+    ],
+    "correct_index": 1,
+    "explanation": "الفعل (enjoy) يتبعه دائماً صيغة المصدر مع (ing) أي (verb-ing)."
+  },
+  {
+    "question": "Ch6 - 9. She wants ___ a doctor.",
+    "options": [
+      "A) being",
+      "B) to be",
+      "C) been",
+      "D) be"
+    ],
+    "correct_index": 1,
+    "explanation": "الفعل (want) يتبعه دائماً (to + الفعل المجرد)."
+  },
+  {
+    "question": "Ch6 - 10. According to Repair Theory, the body makes more ___ during sleep.",
+    "options": [
+      "A) growth hormone",
+      "B) energy only",
+      "C) dreams",
+      "D) sugar"
+    ],
+    "correct_index": 0,
+    "explanation": "حسب نظرية الإصلاح (Repair Theory)، ينتج الجسم المزيد من هرمون النمو (growth hormone) أثناء النوم."
+  },
+  {
+    "question": "Ch6 - 11. Which number has stress on the last syllable?",
+    "options": [
+      "A) thirty",
+      "B) forty",
+      "C) thirteen",
+      "D) fifty"
+    ],
+    "correct_index": 2,
+    "explanation": "الأرقام المنتهية بـ (-teen) يكون التشديد (stress) فيها على المقطع الأخير."
+  },
+  {
+    "question": "Ch7 - 1. I ___ TV at 8 p.m. yesterday.",
+    "options": [
+      "A) watch",
+      "B) was watching",
+      "C) watched",
+      "D) am watching"
+    ],
+    "correct_index": 1,
+    "explanation": "تحديد وقت معين في الماضي (at 8 p.m. yesterday) يستوجب الماضي المستمر (was + verb-ing)."
+  },
+  {
+    "question": "Ch7 - 2. They ___ working when I called.",
+    "options": [
+      "A) was",
+      "B) were",
+      "C) did",
+      "D) are"
+    ],
+    "correct_index": 1,
+    "explanation": "الضمير الجمع (They) في الماضي المستمر يأخذ (were)."
+  },
+  {
+    "question": "Ch7 - 3. She ___ sleeping at 10 o'clock.",
+    "options": [
+      "A) wasn't",
+      "B) weren't",
+      "C) didn't",
+      "D) isn't"
+    ],
+    "correct_index": 0,
+    "explanation": "نفي الماضي المستمر مع الضمير المفرد (She) هو (wasn't)."
+  },
+  {
+    "question": "Ch7 - 4. ___ you studying at 5?",
+    "options": [
+      "A) Was",
+      "B) Were",
+      "C) Did",
+      "D) Do"
+    ],
+    "correct_index": 1,
+    "explanation": "مع الضمير (you) في الماضي المستمر نبدأ السؤال بـ (Were)."
+  },
+  {
+    "question": "Ch7 - 5. I was cooking ___ the phone rang.",
+    "options": [
+      "A) while",
+      "B) when",
+      "C) during",
+      "D) because"
+    ],
+    "correct_index": 1,
+    "explanation": "يأتي الفعل القصير (الماضي البسيط: the phone rang) بعد (when)."
+  },
+  {
+    "question": "Ch7 - 6. ___ I was reading, he was cooking.",
+    "options": [
+      "A) When",
+      "B) While",
+      "C) If",
+      "D) But"
+    ],
+    "correct_index": 1,
+    "explanation": "لربط حدثين طويلين متزامنين في الماضي المستمر نستخدم (While)."
+  },
+  {
+    "question": "Ch7 - 7. Which is a job interview question?",
+    "options": [
+      "A) What experience do you have?",
+      "B) Where is the post office?",
+      "C) How old is your cat?",
+      "D) What's the weather like?"
+    ],
+    "correct_index": 0,
+    "explanation": "السؤال عن الخبرة العملية (What experience do you have?) هو سؤال مقابلة عمل."
+  },
+  {
+    "question": "Ch7 - 8. A person who gives time to help others is a ___.",
+    "options": [
+      "A) reporter",
+      "B) volunteer",
+      "C) dentist",
+      "D) designer"
+    ],
+    "correct_index": 1,
+    "explanation": "الشخص الذي يعطي وقته لمساعدة الآخرين هو المتطوع (volunteer)."
+  },
+  {
+    "question": "Ch7 - 9. Andy Lipkis started TreePeople in ___.",
+    "options": [
+      "A) 1974",
+      "B) 1962",
+      "C) 1990",
+      "D) 2000"
+    ],
+    "correct_index": 0,
+    "explanation": "حسب النص، أسس آندي ليبكيس منظمة TreePeople عام 1974."
+  },
+  {
+    "question": "Ch7 - 10. What does \"part-time\" mean?",
+    "options": [
+      "A) دوام كامل",
+      "B) دوام جزئي",
+      "C) عمل ليلي",
+      "D) إجازة"
+    ],
+    "correct_index": 1,
+    "explanation": "عبارة (part-time) تعني العمل بدوام جزئي."
+  },
+  {
+    "question": "Ch8 - 1. The opposite of \"raw\" is ___.",
+    "options": [
+      "A) cooked",
+      "B) fat",
+      "C) slim",
+      "D) ugly"
+    ],
+    "correct_index": 0,
+    "explanation": "عكس كلمة نيء (raw) هو مطبوخ (cooked)."
+  },
+  {
+    "question": "Ch8 - 2. I don't have ___ sugar.",
+    "options": [
+      "A) some",
+      "B) any",
+      "C) a",
+      "D) an"
+    ],
+    "correct_index": 1,
+    "explanation": "في الجمل المنفية مع الأسماء غير المعدودة نستخدم (any)."
+  },
+  {
+    "question": "Ch8 - 3. There is ___ milk in the fridge.",
+    "options": [
+      "A) some",
+      "B) many",
+      "C) a",
+      "D) an"
+    ],
+    "correct_index": 0,
+    "explanation": "في الجمل المثبتة مع الأسماء غير المعدودة مثل (milk) نستخدم (some)."
+  },
+  {
+    "question": "Ch8 - 4. How ___ eggs do you need?",
+    "options": [
+      "A) much",
+      "B) many",
+      "C) a lot",
+      "D) little"
+    ],
+    "correct_index": 1,
+    "explanation": "الاسم (eggs) معدود جمع، لذا نسأل بـ (How many)."
+  },
+  {
+    "question": "Ch8 - 5. How ___ water do you drink?",
+    "options": [
+      "A) many",
+      "B) much",
+      "C) few",
+      "D) some"
+    ],
+    "correct_index": 1,
+    "explanation": "الاسم (water) غير معدود، لذا نسأل بـ (How much)."
+  },
+  {
+    "question": "Ch8 - 6. I'd like a ___ of tea.",
+    "options": [
+      "A) cup",
+      "B) slice",
+      "C) loaf",
+      "D) bag"
+    ],
+    "correct_index": 0,
+    "explanation": "وحدة القياس المناسبة للشاي هي كوب (a cup of tea)."
+  },
+  {
+    "question": "Ch8 - 7. She bought a ___ of bread.",
+    "options": [
+      "A) loaf",
+      "B) glass",
+      "C) bottle",
+      "D) can"
+    ],
+    "correct_index": 0,
+    "explanation": "وحدة القياس المناسبة للخبز هي رغيف (a loaf of bread)."
+  },
+  {
+    "question": "Ch8 - 8. Which word means \"to cook in an oven\"?",
+    "options": [
+      "A) boil",
+      "B) bake",
+      "C) fry",
+      "D) chop"
+    ],
+    "correct_index": 1,
+    "explanation": "الطبخ في الفرن أو الخبز يُعبَّر عنه بالفعل (bake)."
+  },
+  {
+    "question": "Ch8 - 9. ___, wash the vegetables. ___, cut them.",
+    "options": [
+      "A) First / Next",
+      "B) Finally / First",
+      "C) Then / First",
+      "D) Next / Finally"
+    ],
+    "correct_index": 0,
+    "explanation": "لترتيب الخطوات نبدأ بـ (First) ثم نتبعها بـ (Next)."
+  },
+  {
+    "question": "Ch8 - 10. According to the text, about ___ of dieters regain the weight.",
+    "options": [
+      "A) 50%",
+      "B) 75%",
+      "C) 95%",
+      "D) 10%"
+    ],
+    "correct_index": 2,
+    "explanation": "حسب النص، حوالي 95% من متبعي الحمية يستعيدون الوزن."
+  },
+  {
+    "question": "Ch8 - 11. Which sentence is an instruction?",
+    "options": [
+      "A) She adds the salt.",
+      "B) Add the salt.",
+      "C) She is adding salt.",
+      "D) They added salt."
+    ],
+    "correct_index": 1,
+    "explanation": "جملة الأمر/التعليمات تبدأ بالفعل المجرد مباشرة: (Add the salt.)."
+  },
+  {
+    "question": "Ch9 - 1. The movie was ___. I fell asleep.",
+    "options": [
+      "A) bored",
+      "B) boring",
+      "C) bore",
+      "D) boringly"
+    ],
+    "correct_index": 1,
+    "explanation": "نصف الفيلم بأنه مسبّب للملل باستخدام الصفة المنتهية بـ (-ing) أي (boring)."
+  },
+  {
+    "question": "Ch9 - 2. I am ___ in history.",
+    "options": [
+      "A) interested",
+      "B) interesting",
+      "C) interest",
+      "D) interests"
+    ],
+    "correct_index": 0,
+    "explanation": "نصف شعور الشخص بالاهتمام باستخدام الصفة المنتهية بـ (-ed) أي (interested)."
+  },
+  {
+    "question": "Ch9 - 3. Tokyo is ___ than my city.",
+    "options": [
+      "A) big",
+      "B) bigger",
+      "C) biggest",
+      "D) more big"
+    ],
+    "correct_index": 1,
+    "explanation": "المقارنة بين اثنين بصفة قصيرة (big) تتطلب مضاعفة الحرف الأخير وإضافة (er) -> (bigger)."
+  },
+  {
+    "question": "Ch9 - 4. This hotel is ___ than that one.",
+    "options": [
+      "A) more expensive",
+      "B) expensiver",
+      "C) most expensive",
+      "D) expensive"
+    ],
+    "correct_index": 0,
+    "explanation": "المقارنة بين اثنين بصفة طويلة (expensive) تتطلب استخدام (more + الصفة + than)."
+  },
+  {
+    "question": "Ch9 - 5. She is the ___ girl in the class.",
+    "options": [
+      "A) tall",
+      "B) taller",
+      "C) tallest",
+      "D) most tall"
+    ],
+    "correct_index": 2,
+    "explanation": "صيغة التفضيل المطلق للصفة القصيرة (tall) هي (the tallest)."
+  },
+  {
+    "question": "Ch9 - 6. What is the comparative of \"bad\"?",
+    "options": [
+      "A) worse",
+      "B) badder",
+      "C) worst",
+      "D) more bad"
+    ],
+    "correct_index": 0,
+    "explanation": "الصفة (bad) شاذة، ومقارنتها (worse)."
+  },
+  {
+    "question": "Ch9 - 7. Which is the superlative of \"good\"?",
+    "options": [
+      "A) gooder",
+      "B) the best",
+      "C) better",
+      "D) the goodest"
+    ],
+    "correct_index": 1,
+    "explanation": "الصفة (good) شاذة، وصيغة التفضيل المطلق منها هي (the best)."
+  },
+  {
+    "question": "Ch9 - 8. We want to go ___ in the mountains last weekend.",
+    "options": [
+      "A) hiking",
+      "B) to hike",
+      "C) hike",
+      "D) hikes"
+    ],
+    "correct_index": 0,
+    "explanation": "بعد الفعل (go) مع الأنشطة الرياضية والترفيهية نستخدم صيغة (verb-ing) -> (go hiking)."
+  },
+  {
+    "question": "Ch9 - 9. Orcas live in ___.",
+    "options": [
+      "A) families",
+      "B) factories",
+      "C) caves",
+      "D) deserts"
+    ],
+    "correct_index": 0,
+    "explanation": "حسب النص، حيتان الأوركا (Orcas) تعيش في عائلات (families)."
+  },
+  {
+    "question": "Ch9 - 10. Which postcard ending is correct?",
+    "options": [
+      "A) See you soon, Ali",
+      "B) Dear Sara, Ali",
+      "C) We are in Cairo, you soon",
+      "D) Ah, See you"
+    ],
+    "correct_index": 0,
+    "explanation": "الخاتمة الصحيحة للبطاقة البريدية هي (See you soon, Ali)."
+  },
+  {
+    "question": "Ch10 - 1. Trees ___ CO2 from the air.",
+    "options": [
+      "A) absorb",
+      "B) absorbs",
+      "C) absorbing",
+      "D) absorbed to"
+    ],
+    "correct_index": 0,
+    "explanation": "الفاعل (Trees) جمع، لذا نستخدم الفعل في الحاضر البسيط بدون (s): (absorb)."
+  },
+  {
+    "question": "Ch10 - 2. What is the past participle of \"eat\"?",
+    "options": [
+      "A) ate",
+      "B) eaten",
+      "C) eated",
+      "D) eating"
+    ],
+    "correct_index": 1,
+    "explanation": "التصريف الثالث (past participle) للفعل (eat) هو (eaten)."
+  },
+  {
+    "question": "Ch10 - 3. What is the past participle of \"write\"?",
+    "options": [
+      "A) wrote",
+      "B) writed",
+      "C) written",
+      "D) writing"
+    ],
+    "correct_index": 2,
+    "explanation": "التصريف الثالث للفعل (write) هو (written)."
+  },
+  {
+    "question": "Ch10 - 4. I ___ visited Paris.",
+    "options": [
+      "A) has",
+      "B) have",
+      "C) is",
+      "D) am"
+    ],
+    "correct_index": 1,
+    "explanation": "مع الضمير (I) في المضارع التام نستخدم الفعل المساعد (have)."
+  },
+  {
+    "question": "Ch10 - 5. She ___ lived here since 2015.",
+    "options": [
+      "A) have",
+      "B) has",
+      "C) is",
+      "D) did"
+    ],
+    "correct_index": 1,
+    "explanation": "مع الضمير المفرد (She) في المضارع التام نستخدم (has)."
+  },
+  {
+    "question": "Ch10 - 6. I have lived here ___ five years.",
+    "options": [
+      "A) since",
+      "B) for",
+      "C) from",
+      "D) at"
+    ],
+    "correct_index": 1,
+    "explanation": "مع المدة الزمنية (five years) نستخدم (for)."
+  },
+  {
+    "question": "Ch10 - 7. I have lived here ___ 2015.",
+    "options": [
+      "A) for",
+      "B) since",
+      "C) in",
+      "D) ago"
+    ],
+    "correct_index": 1,
+    "explanation": "مع نقطة البداية الزمنية المحددة (2015) نستخدم (since)."
+  },
+  {
+    "question": "Ch10 - 8. ___ you ever eaten sushi?",
+    "options": [
+      "A) Did",
+      "B) Have",
+      "C) Are",
+      "D) Do"
+    ],
+    "correct_index": 1,
+    "explanation": "السؤال بوجود (ever) يكون في المضارع التام ويبدأ مع (you) بـ (Have)."
+  },
+  {
+    "question": "Ch10 - 9. The book ___ by Tom.",
+    "options": [
+      "A) wrote",
+      "B) was written",
+      "C) is writing",
+      "D) has write"
+    ],
+    "correct_index": 1,
+    "explanation": "الجملة مبنية للمجهول (وجود by Tom) في الماضي، فتُصاغ بـ (was written)."
+  },
+  {
+    "question": "Ch10 - 10. Which is a clean energy source?",
+    "options": [
+      "A) coal",
+      "B) oil",
+      "C) wind",
+      "D) wood"
+    ],
+    "correct_index": 2,
+    "explanation": "طاقة الرياح (wind) هي مصدر طاقة نظيف مقارنة بالفحم والنفط والخشب."
+  },
+  {
+    "question": "Ch10 - 11. About how much CO2 does one tree absorb a year?",
+    "options": [
+      "A) 10 pounds",
+      "B) 1 pound",
+      "C) 1000 pounds",
+      "D) a ton"
+    ],
+    "correct_index": 0,
+    "explanation": "حسب النص، تمتص الشجرة الواحدة حوالي 10 باوندات (10 pounds) من CO2 سنوياً."
+  },
+  {
+    "question": "Ch10 - 12. Why do women in Guatemala walk for hours?",
+    "options": [
+      "A) to find wood for cooking",
+      "B) to go to school",
+      "C) to find oil",
+      "D) to sell trees"
+    ],
+    "correct_index": 0,
+    "explanation": "لأن الأشجار قُطعت، تضطر النساء في غواتيمالا للمشي لساعات لإيجاد حطب للطبخ."
+  }
+]

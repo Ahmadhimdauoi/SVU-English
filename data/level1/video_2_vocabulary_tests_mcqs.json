@@ -1,0 +1,607 @@
+[
+  {
+    "question": "Ch1 - 1. What is the meaning of \"Hometown\"?",
+    "options": [
+      "a. مسقط الرأس / موطن",
+      "b. الحيوانات الأليفة",
+      "c. مدينة صغيرة على شاطئ",
+      "d. مدينة كبيرة"
+    ],
+    "correct_index": 0,
+    "explanation": "كلمة (Hometown) تعني مسقط الرأس أو الموطن الذي نشأ فيه الشخص."
+  },
+  {
+    "question": "Ch1 - 2. What is the meaning of \"Public transportations\"?",
+    "options": [
+      "a. مواصلات عامة",
+      "b. ركاب في القطار",
+      "c. بعد مدرسة",
+      "d. سكة حديدية"
+    ],
+    "correct_index": 0,
+    "explanation": "عبارة (Public transportations) تعني وسائل المواصلات العامة."
+  },
+  {
+    "question": "Ch1 - 3. What is the meaning of \"Avenue\"?",
+    "options": [
+      "a. شارع",
+      "b. جادة (مشجرة عريضة)",
+      "c. إشارة ممنوع",
+      "d. مدينة صغيرة"
+    ],
+    "correct_index": 1,
+    "explanation": "كلمة (Avenue) تعني جادة أو شارع عريض مشجّر."
+  },
+  {
+    "question": "Ch1 - 4. What is the meaning of \"Dull\"?",
+    "options": [
+      "a. ممل",
+      "b. حديقة",
+      "c. مزدحم",
+      "d. متوسط"
+    ],
+    "correct_index": 0,
+    "explanation": "الصفة (Dull) تعني ممل أو غير مشوّق."
+  },
+  {
+    "question": "Ch1 - 5. What is the meaning of \"Queue\"?",
+    "options": [
+      "a. انتظار",
+      "b. محطة",
+      "c. قطار الركاب",
+      "d. طابور"
+    ],
+    "correct_index": 3,
+    "explanation": "كلمة (Queue) تعني طابور أو صف انتظار."
+  },
+  {
+    "question": "Ch1 - 11. I miss my ___. It is a small and quiet town.",
+    "options": [
+      "a. ferry",
+      "b. hometown",
+      "c. avenue",
+      "d. crowded"
+    ],
+    "correct_index": 1,
+    "explanation": "المعنى المطلوب هو (مسقط رأسي) لذلك نختار (hometown)."
+  },
+  {
+    "question": "Ch1 - 12. The ___ of Damascus is more than two million people.",
+    "options": [
+      "a. population",
+      "b. airfare",
+      "c. railway",
+      "d. subway"
+    ],
+    "correct_index": 0,
+    "explanation": "عدد سكان دمشق يُعبّر عنه بكلمة (population)."
+  },
+  {
+    "question": "Ch1 - 13. We crossed the river by ___.",
+    "options": [
+      "a. flight",
+      "b. zone",
+      "c. ferry",
+      "d. avenue"
+    ],
+    "correct_index": 2,
+    "explanation": "عبور النهر يتم بواسطة العبّارة (ferry)."
+  },
+  {
+    "question": "Ch1 - 15. The city centre is very ___ at 8 a.m. because everybody goes to work.",
+    "options": [
+      "a. medium-sized",
+      "b. divided",
+      "c. dull",
+      "d. crowded"
+    ],
+    "correct_index": 3,
+    "explanation": "عند الساعة الثامنة صباحاً يكون وسط المدينة مزدحماً جداً (crowded)."
+  },
+  {
+    "question": "Ch2 - 1. What is the meaning of \"Pretty good\"?",
+    "options": [
+      "a. جيد جداً / إلى حد كبير",
+      "b. لا أعرف الأكل",
+      "c. ليس بجيد أبداً",
+      "d. كبير أو ضخم"
+    ],
+    "correct_index": 0,
+    "explanation": "عبارة (Pretty good) تعني جيد جداً أو جيد إلى حد كبير."
+  },
+  {
+    "question": "Ch2 - 2. What is the meaning of \"Energy\"?",
+    "options": [
+      "a. طاقة",
+      "b. يجمع أشياء",
+      "c. جيد جداً",
+      "d. ضوء"
+    ],
+    "correct_index": 0,
+    "explanation": "كلمة (Energy) تعني طاقة."
+  },
+  {
+    "question": "Ch2 - 4. What is the meaning of \"Old-fashioned\"?",
+    "options": [
+      "a. قديم الطراز / تقليدي",
+      "b. معمار",
+      "c. مدهش",
+      "d. عصري"
+    ],
+    "correct_index": 0,
+    "explanation": "الصفة (Old-fashioned) تعني قديم الطراز أو تقليدي."
+  },
+  {
+    "question": "Ch2 - 6. What is the meaning of \"Bakery\"?",
+    "options": [
+      "a. مخبز",
+      "b. مكان للأغذية",
+      "c. بقالية صغيرة",
+      "d. مخبر"
+    ],
+    "correct_index": 0,
+    "explanation": "كلمة (Bakery) تعني مخبز."
+  },
+  {
+    "question": "Ch2 - 11. I like to go ___ at the mall on weekends.",
+    "options": [
+      "a. parking",
+      "b. shopping",
+      "c. energy",
+      "d. brand"
+    ],
+    "correct_index": 1,
+    "explanation": "التعبير الصحيح هو (go shopping) أي الذهاب للتسوق."
+  },
+  {
+    "question": "Ch2 - 12. You can buy fresh bread from the ___.",
+    "options": [
+      "a. mall",
+      "b. sweater",
+      "c. bakery",
+      "d. bookstore"
+    ],
+    "correct_index": 2,
+    "explanation": "الخبز الطازج يُشترى من المخبز (bakery)."
+  },
+  {
+    "question": "Ch2 - 13. I need cash, so I will ___ some money from the ATM.",
+    "options": [
+      "a. go shopping",
+      "b. take out",
+      "c. window shop",
+      "d. have no money"
+    ],
+    "correct_index": 1,
+    "explanation": "سحب المال من الصراف الآلي يُعبَّر عنه بالفعل المركّب (take out)."
+  },
+  {
+    "question": "Ch3 - 1. What is the meaning of \"Homesick\"?",
+    "options": [
+      "a. مشتاق لوطنه",
+      "b. يعتني",
+      "c. محق",
+      "d. يخاف"
+    ],
+    "correct_index": 0,
+    "explanation": "كلمة (Homesick) تعني الحنين أو الاشتياق إلى الوطن."
+  },
+  {
+    "question": "Ch3 - 2. What is the meaning of \"Miss\"?",
+    "options": [
+      "a. يفقد",
+      "b. يضرب",
+      "c. يشتاق إلى",
+      "d. يحاول"
+    ],
+    "correct_index": 2,
+    "explanation": "الفعل (Miss) في سياق الأصدقاء والعائلة يعني يشتاق إلى."
+  },
+  {
+    "question": "Ch3 - 4. What is the meaning of \"Repair\"?",
+    "options": [
+      "a. يصلح",
+      "b. يهدم",
+      "c. يكسر",
+      "d. يبني"
+    ],
+    "correct_index": 0,
+    "explanation": "الفعل (Repair) يعني يُصلح شيئاً معطّلاً."
+  },
+  {
+    "question": "Ch3 - 10. What is the meaning of \"Freckles\"?",
+    "options": [
+      "a. حبوب",
+      "b. نمش على الوجه",
+      "c. رمد",
+      "d. تجاعيد"
+    ],
+    "correct_index": 1,
+    "explanation": "كلمة (Freckles) تعني النمش الموجود على الوجه."
+  },
+  {
+    "question": "Ch3 - 11. I feel ___; I miss my country and my family.",
+    "options": [
+      "a. blond",
+      "b. homesick",
+      "c. repair",
+      "d. guts"
+    ],
+    "correct_index": 1,
+    "explanation": "بسبب اشتياقه لبلده وعائلته فهو يشعر بالحنين للوطن (homesick)."
+  },
+  {
+    "question": "Ch3 - 13. She has red hair and ___ on her face.",
+    "options": [
+      "a. freckles",
+      "b. emails",
+      "c. guts",
+      "d. letters"
+    ],
+    "correct_index": 0,
+    "explanation": "وجود نمش على الوجه يُعبَّر عنه بكلمة (freckles)."
+  },
+  {
+    "question": "Ch4 - 1. What is the meaning of \"Awful\"?",
+    "options": [
+      "a. جميل",
+      "b. سيئ جداً / فظيع",
+      "c. مريض",
+      "d. مفيد"
+    ],
+    "correct_index": 1,
+    "explanation": "الصفة (Awful) تعني سيئ جداً أو فظيع."
+  },
+  {
+    "question": "Ch4 - 4. What is the meaning of \"Temperature\"?",
+    "options": [
+      "a. حرارة",
+      "b. صداع",
+      "c. مكسور",
+      "d. نظام غذائي"
+    ],
+    "correct_index": 0,
+    "explanation": "كلمة (Temperature) تعني درجة الحرارة أو الحمى."
+  },
+  {
+    "question": "Ch4 - 5. What is the meaning of \"Cast\"?",
+    "options": [
+      "a. جبيرة",
+      "b. جرح",
+      "c. حكة",
+      "d. طبيب أسنان"
+    ],
+    "correct_index": 0,
+    "explanation": "كلمة (Cast) في السياق الطبي تعني جبيرة (للكسر)."
+  },
+  {
+    "question": "Ch4 - 9. What is the meaning of \"Dental clinic\"?",
+    "options": [
+      "a. عيادة أسنان",
+      "b. غرفة الطوارئ",
+      "c. قسم الأشعة",
+      "d. صيدلية"
+    ],
+    "correct_index": 0,
+    "explanation": "عبارة (Dental clinic) تعني عيادة أسنان."
+  },
+  {
+    "question": "Ch4 - 13. You must ___ a bandage around the cut.",
+    "options": [
+      "a. wrap",
+      "b. lock",
+      "c. guess",
+      "d. wait"
+    ],
+    "correct_index": 0,
+    "explanation": "لف الضمادة حول الجرح يُعبَّر عنه بالفعل (wrap)."
+  },
+  {
+    "question": "Ch4 - 14. The flu is going ___; many students are sick.",
+    "options": [
+      "a. around",
+      "b. off",
+      "c. over",
+      "d. up"
+    ],
+    "correct_index": 0,
+    "explanation": "التعبير (going around) يعني منتشر أو سائد بين الناس."
+  },
+  {
+    "question": "Ch5 - 5. What is the meaning of \"Matchmaker\"?",
+    "options": [
+      "a. وسيط الزواج / خطابة",
+      "b. أب",
+      "c. أم",
+      "d. قريب"
+    ],
+    "correct_index": 0,
+    "explanation": "كلمة (Matchmaker) تعني وسيط الزواج أو الخاطبة."
+  },
+  {
+    "question": "Ch5 - 8. What is the meaning of \"Apologetic\"?",
+    "options": [
+      "a. معتذر",
+      "b. غاضب",
+      "c. سعيد",
+      "d. حزين"
+    ],
+    "correct_index": 0,
+    "explanation": "الصفة (Apologetic) تعني معتذر أو يشعر بالأسف."
+  },
+  {
+    "question": "Ch5 - 11. In some cultures, a ___ helps people find a husband or a wife.",
+    "options": [
+      "a. cast",
+      "b. matchmaker",
+      "c. date",
+      "d. arrange"
+    ],
+    "correct_index": 1,
+    "explanation": "الشخص الذي يساعد في التوفيق للزواج هو (matchmaker)."
+  },
+  {
+    "question": "Ch5 - 14. He was very ___ for being late.",
+    "options": [
+      "a. cross-cultural",
+      "b. arranged",
+      "c. apologetic",
+      "d. matchmaker"
+    ],
+    "correct_index": 2,
+    "explanation": "كان معتذراً جداً لتأخره، لذا نستخدم الصفة (apologetic)."
+  },
+  {
+    "question": "Ch6 - 3. What is the meaning of \"Nap\"?",
+    "options": [
+      "a. قيلولة",
+      "b. كابوس",
+      "c. حلم",
+      "d. أرق"
+    ],
+    "correct_index": 0,
+    "explanation": "كلمة (Nap) تعني قيلولة قصيرة أثناء النهار."
+  },
+  {
+    "question": "Ch6 - 6. What is the meaning of \"Nightmare\"?",
+    "options": [
+      "a. قيلولة",
+      "b. كابوس",
+      "c. بحث",
+      "d. فائدة"
+    ],
+    "correct_index": 1,
+    "explanation": "كلمة (Nightmare) تعني كابوس أو حلم مزعج."
+  },
+  {
+    "question": "Ch6 - 11. I took a short ___ after lunch.",
+    "options": [
+      "a. party",
+      "b. research",
+      "c. nap",
+      "d. review"
+    ],
+    "correct_index": 2,
+    "explanation": "أخذ قيلولة قصيرة بعد الغداء يُعبَّر عنه بـ (nap)."
+  },
+  {
+    "question": "Ch6 - 12. I had a terrible ___ and woke up scared.",
+    "options": [
+      "a. nightmare",
+      "b. nap",
+      "c. benefit",
+      "d. gear"
+    ],
+    "correct_index": 0,
+    "explanation": "الحلم المريع الذي يوقظ الشخص خائفاً هو (nightmare)."
+  },
+  {
+    "question": "Ch6 - 13. Lack of sleep can ___ your health.",
+    "options": [
+      "a. embrace",
+      "b. review",
+      "c. affect",
+      "d. stay"
+    ],
+    "correct_index": 2,
+    "explanation": "قلة النوم يمكن أن تؤثر على الصحة (affect)."
+  },
+  {
+    "question": "Ch7 - 6. What is the meaning of \"Part-time\"?",
+    "options": [
+      "a. دوام كامل",
+      "b. دوام جزئي",
+      "c. عاطل عن العمل",
+      "d. مدير"
+    ],
+    "correct_index": 1,
+    "explanation": "عبارة (Part-time) تعني عمل بدوام جزئي."
+  },
+  {
+    "question": "Ch7 - 7. What is the meaning of \"Experience\"?",
+    "options": [
+      "a. خبرة",
+      "b. شهادة",
+      "c. راتب",
+      "d. جدول"
+    ],
+    "correct_index": 0,
+    "explanation": "كلمة (Experience) تعني خبرة عمل."
+  },
+  {
+    "question": "Ch7 - 10. What is the meaning of \"Schedule\"?",
+    "options": [
+      "a. جدول مواعيد",
+      "b. راتب",
+      "c. وظيفة",
+      "d. مقابلة"
+    ],
+    "correct_index": 0,
+    "explanation": "كلمة (Schedule) تعني جدول مواعيد أو برنامج عمل."
+  },
+  {
+    "question": "Ch7 - 17. Please send your ___ with your application.",
+    "options": [
+      "a. resume",
+      "b. mammal",
+      "c. plant",
+      "d. figure"
+    ],
+    "correct_index": 0,
+    "explanation": "السيرة الذاتية التي تُرسل مع طلب التوظيف هي (resume)."
+  },
+  {
+    "question": "Ch7 - 19. A person who studies physics is a ___.",
+    "options": [
+      "a. economist",
+      "b. biologist",
+      "c. physicist",
+      "d. accountant"
+    ],
+    "correct_index": 2,
+    "explanation": "الشخص الذي يدرس الفيزياء يُسمى فيزيائياً (physicist)."
+  },
+  {
+    "question": "Ch8 - 3. What is the meaning of \"Vegetarian\"?",
+    "options": [
+      "a. نباتي",
+      "b. لحوم",
+      "c. دهون",
+      "d. حلويات"
+    ],
+    "correct_index": 0,
+    "explanation": "كلمة (Vegetarian) تعني الشخص النباتي الذي لا يأكل اللحوم."
+  },
+  {
+    "question": "Ch8 - 4. What is the meaning of \"Calories\"?",
+    "options": [
+      "a. سعرات حرارية",
+      "b. فيتامينات",
+      "c. معادن",
+      "d. سكريات"
+    ],
+    "correct_index": 0,
+    "explanation": "كلمة (Calories) تعني السعرات الحرارية."
+  },
+  {
+    "question": "Ch8 - 13. My sister is a ___; she doesn't eat meat.",
+    "options": [
+      "a. cucumber",
+      "b. calorie",
+      "c. vegetarian",
+      "d. recipe"
+    ],
+    "correct_index": 2,
+    "explanation": "بما أنها لا تأكل اللحم فهي نباتية (vegetarian)."
+  },
+  {
+    "question": "Ch8 - 14. Wash the ___ thoroughly before you eat them.",
+    "options": [
+      "a. cucumbers",
+      "b. calories",
+      "c. recipes",
+      "d. fries"
+    ],
+    "correct_index": 0,
+    "explanation": "غسل الخيار جيداً قبل أكله يُعبَّر عنه بـ (cucumbers)."
+  },
+  {
+    "question": "Ch9 - 4. What is the meaning of \"Luggage\"?",
+    "options": [
+      "a. أمتعة السفر",
+      "b. تذكرة",
+      "c. خريطة",
+      "d. جواز سفر"
+    ],
+    "correct_index": 0,
+    "explanation": "كلمة (Luggage) تعني أمتعة أو حقائب السفر."
+  },
+  {
+    "question": "Ch9 - 10. What is the meaning of \"Round ticket\"?",
+    "options": [
+      "a. تذكرة ذهاب فقط",
+      "b. تذكرة ذهاب وعودة",
+      "c. تأشيرة",
+      "d. جواز سفر"
+    ],
+    "correct_index": 1,
+    "explanation": "عبارة (Round ticket) تعني تذكرة ذهاب وعودة."
+  },
+  {
+    "question": "Ch9 - 12. We got a flat tire, so we used the ___ one.",
+    "options": [
+      "a. spare",
+      "b. freezing",
+      "c. rugged",
+      "d. direct"
+    ],
+    "correct_index": 0,
+    "explanation": "الإطار الاحتياطي يُسمى (spare)."
+  },
+  {
+    "question": "Ch9 - 13. The ___ in the mountains is beautiful.",
+    "options": [
+      "a. scenery",
+      "b. equipment",
+      "c. fare",
+      "d. luggage"
+    ],
+    "correct_index": 0,
+    "explanation": "المناظر الطبيعية في الجبال تُسمى (scenery)."
+  },
+  {
+    "question": "Ch10 - 1. What is the meaning of \"Pollution\"?",
+    "options": [
+      "a. تلوث",
+      "b. نظافة",
+      "c. بيئة",
+      "d. طبيعة"
+    ],
+    "correct_index": 0,
+    "explanation": "كلمة (Pollution) تعني التلوث البيئي."
+  },
+  {
+    "question": "Ch10 - 4. What is the meaning of \"Species\"?",
+    "options": [
+      "a. أنواع (فصائل)",
+      "b. غابات",
+      "c. محيطات",
+      "d. أنهار"
+    ],
+    "correct_index": 0,
+    "explanation": "كلمة (Species) تعني الأنواع أو الفصائل الحية."
+  },
+  {
+    "question": "Ch10 - 11. Factories cause air ___.",
+    "options": [
+      "a. species",
+      "b. pollution",
+      "c. stream",
+      "d. cattle"
+    ],
+    "correct_index": 1,
+    "explanation": "المصانع تسبب تلوث الهواء (air pollution)."
+  },
+  {
+    "question": "Ch10 - 14. My car ran out of ___ on the highway.",
+    "options": [
+      "a. stream",
+      "b. trash",
+      "c. gasoline",
+      "d. cattle"
+    ],
+    "correct_index": 2,
+    "explanation": "نفاد الوقود/البنزين من السيارة يُعبَّر عنه بـ (gasoline)."
+  },
+  {
+    "question": "Ch10 - 15. Plastic bottles are ___; we can use them again.",
+    "options": [
+      "a. car-less",
+      "b. aware",
+      "c. toxic",
+      "d. recyclable"
+    ],
+    "correct_index": 3,
+    "explanation": "القابلة لإعادة التدوير والاستخدام مرة أخرى هي (recyclable)."
+  }
+]

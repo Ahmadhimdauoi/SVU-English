@@ -1,0 +1,442 @@
+[
+  {
+    "question": "Did Danni drive the car last night? ما الكلمة المناسبة لتكوين السؤال في الماضي البسيط؟",
+    "options": [
+      "Did",
+      "Has",
+      "Was",
+      "It"
+    ],
+    "correctAnswer": 0,
+    "explanation": "نستخدم Did لتكوين السؤال في زمن الماضي البسيط مع الفعل بصيغته الأساسية drive، ولا نستخدم Has أو Was هنا."
+  },
+  {
+    "question": "I ___ a wonderful house when I lived in Spain.",
+    "options": [
+      "had",
+      "have",
+      "did",
+      "do"
+    ],
+    "correctAnswer": 0,
+    "explanation": "الحدث وقع في الماضي وانتهى، كما يدل lived؛ لذلك نستخدم الماضي البسيط had."
+  },
+  {
+    "question": "She ___ the cup on the table before she went to bed.",
+    "options": [
+      "put",
+      "puts",
+      "putted",
+      "putting"
+    ],
+    "correctAnswer": 0,
+    "explanation": "الفعل put من الأفعال الشاذة التي لا يتغير شكلها في الماضي؛ لذلك تبقى put."
+  },
+  {
+    "question": "I forgot my mug outside and it ___ during last night's snow storm.",
+    "options": [
+      "froze",
+      "freeze",
+      "freezed",
+      "freezing"
+    ],
+    "correctAnswer": 0,
+    "explanation": "الحدث وقع في الماضي، والماضي الصحيح للفعل freeze هو froze، وليس freezed."
+  },
+  {
+    "question": "My colleague ___ take a lot of breaks during the week when the manager was away.",
+    "options": [
+      "uses to",
+      "used to",
+      "doesn't use",
+      "didn't used to"
+    ],
+    "correctAnswer": 1,
+    "explanation": "نستخدم used to للتعبير عن عادة كانت تحدث في الماضي. وبعدها يأتي الفعل بصيغته الأساسية."
+  },
+  {
+    "question": "I ___ in an expensive hotel while I was touring in Malaysia.",
+    "options": [
+      "am not staying",
+      "wasn't staying",
+      "wasn't stayed",
+      "didn't staying"
+    ],
+    "correctAnswer": 1,
+    "explanation": "نستخدم الماضي المستمر was/were + verb-ing لوصف حدث كان مستمرًا في وقت محدد في الماضي؛ لذلك الإجابة wasn't staying."
+  },
+  {
+    "question": "___ you listening to music last night? I couldn't sleep well.",
+    "options": [
+      "Did",
+      "Were",
+      "Was",
+      "Are"
+    ],
+    "correctAnswer": 1,
+    "explanation": "السؤال عن فعل مستمر في وقت ماضٍ، لذلك نستخدم Were مع الفاعل you، ثم الفعل المنتهي بـ ing."
+  },
+  {
+    "question": "Sarah, do you have ___ empty bags? — Yes, I have some.",
+    "options": [
+      "a",
+      "any",
+      "some",
+      "a & b"
+    ],
+    "correctAnswer": 1,
+    "explanation": "نستخدم any غالبًا في الأسئلة عند الاستفسار عن وجود شيء، بينما جاءت some في الإجابة المثبتة."
+  },
+  {
+    "question": "Sarah, do you need any soap? — No, I don't need ___.",
+    "options": [
+      "a",
+      "any",
+      "some",
+      "a & b"
+    ],
+    "correctAnswer": 1,
+    "explanation": "نستخدم any في النفي مع الأسماء غير المعدودة مثل soap؛ لذلك نقول I don't need any."
+  },
+  {
+    "question": "Would you like ___?",
+    "options": [
+      "some juice",
+      "any juice",
+      "a juice",
+      "a & b"
+    ],
+    "correctAnswer": 0,
+    "explanation": "نستخدم some عادةً في عروض الضيافة والطلبات المهذبة، مثل Would you like some juice?"
+  },
+  {
+    "question": "I still have a ___ of bread.",
+    "options": [
+      "jar",
+      "bunch",
+      "loaf",
+      "tube"
+    ],
+    "correctAnswer": 2,
+    "explanation": "التعبير الصحيح هو a loaf of bread، أي رغيف خبز."
+  },
+  {
+    "question": "Dubai is a ___ city.",
+    "options": [
+      "fascinated",
+      "fascinating",
+      "fascinate",
+      "fascinates"
+    ],
+    "correctAnswer": 1,
+    "explanation": "نستخدم fascinating لوصف الشيء الذي يثير الاهتمام أو الإعجاب. أما fascinated فتصف شعور الشخص."
+  },
+  {
+    "question": "My parents were very ___ with my final score.",
+    "options": [
+      "disappoint",
+      "disappointing",
+      "disappointed",
+      "disappoints"
+    ],
+    "correctAnswer": 2,
+    "explanation": "نستخدم disappointed لوصف شعور الوالدين؛ لأنهما يشعران بخيبة الأمل. أما disappointing فتصف الشيء الذي يسببها."
+  },
+  {
+    "question": "Being a firefighter is ___ being a nurse.",
+    "options": [
+      "more dangerous than",
+      "dangerouser than",
+      "more dangerous",
+      "most dangerous than"
+    ],
+    "correctAnswer": 0,
+    "explanation": "في المقارنة بين شيئين نستخدم more + adjective + than مع الصفات الطويلة، ولذلك نقول more dangerous than."
+  },
+  {
+    "question": "Sarah is ___ mom in the world.",
+    "options": [
+      "more greater",
+      "the great",
+      "the most greatest",
+      "the greatest"
+    ],
+    "correctAnswer": 3,
+    "explanation": "هذه مقارنة تفضيلية بين شخص وجميع أفراد مجموعة؛ نستخدم the + الصيغة التفضيلية. والصيغة الصحيحة هي the greatest."
+  },
+  {
+    "question": "Technology ___ us to do a lot of tasks.",
+    "options": [
+      "has helped",
+      "helped",
+      "helping",
+      "have helped"
+    ],
+    "correctAnswer": 0,
+    "explanation": "نستخدم المضارع التام has + past participle مع الفاعل المفرد Technology. والتصريف الثالث من help هو helped."
+  },
+  {
+    "question": "Sandra has ___ her finger.",
+    "options": [
+      "cutted",
+      "cuts",
+      "cut",
+      "cutting"
+    ],
+    "correctAnswer": 2,
+    "explanation": "بعد has نستخدم التصريف الثالث. والفعل cut من الأفعال التي تتطابق صيغها الأساسية والماضية والتصريف الثالث."
+  },
+  {
+    "question": "The Internet ___ developed many years ago.",
+    "options": [
+      "is developed",
+      "was developed",
+      "developed",
+      "will be developed"
+    ],
+    "correctAnswer": 1,
+    "explanation": "الجملة مبنية للمجهول وتتحدث عن حدث وقع في الماضي؛ لذلك نستخدم was + past participle."
+  },
+  {
+    "question": "Which sentence describes a habit that existed in the past but does not necessarily continue now?",
+    "options": [
+      "I use to walk to school.",
+      "I used to walk to school.",
+      "I am used walk to school.",
+      "I was use to walk to school."
+    ],
+    "correctAnswer": 1,
+    "explanation": "تُستخدم used to + الفعل الأساسي للتعبير عن عادة أو حالة كانت موجودة في الماضي."
+  },
+  {
+    "question": "Choose the correct negative form of: She used to play tennis.",
+    "options": [
+      "She didn't used to play tennis.",
+      "She doesn't used to play tennis.",
+      "She didn't use to play tennis.",
+      "She wasn't use to play tennis."
+    ],
+    "correctAnswer": 2,
+    "explanation": "بعد did أو didn't يعود الفعل إلى صورته الأساسية؛ لذلك نقول didn't use to وليس didn't used to."
+  },
+  {
+    "question": "While I ___ dinner, the phone rang.",
+    "options": [
+      "cooked",
+      "was cooking",
+      "am cooking",
+      "have cooked"
+    ],
+    "correctAnswer": 1,
+    "explanation": "الفعل was cooking كان مستمرًا عندما وقع الحدث القصير phone rang؛ لذلك نستخدم الماضي المستمر مع while."
+  },
+  {
+    "question": "When the teacher arrived, the students ___.",
+    "options": [
+      "were talking",
+      "talk",
+      "are talking",
+      "has talked"
+    ],
+    "correctAnswer": 0,
+    "explanation": "نستخدم الماضي المستمر للفعل الذي كان جاريًا عند وقوع حدث آخر في الماضي: were + talking."
+  },
+  {
+    "question": "Choose the correct sentence.",
+    "options": [
+      "I didn't went to school yesterday.",
+      "I don't went to school yesterday.",
+      "I didn't go to school yesterday.",
+      "I wasn't go to school yesterday."
+    ],
+    "correctAnswer": 2,
+    "explanation": "في النفي بالماضي البسيط نستخدم didn't ثم الفعل بصيغته الأساسية go."
+  },
+  {
+    "question": "Which sentence is in the present perfect tense?",
+    "options": [
+      "She visited London last year.",
+      "She has visited London.",
+      "She is visiting London now.",
+      "She visits London every year."
+    ],
+    "correctAnswer": 1,
+    "explanation": "يتكون المضارع التام من have أو has متبوعًا بالتصريف الثالث للفعل؛ لذلك has visited هو المضارع التام."
+  },
+  {
+    "question": "Choose the correct form: They ___ finished their homework.",
+    "options": [
+      "has",
+      "have",
+      "are",
+      "was"
+    ],
+    "correctAnswer": 1,
+    "explanation": "نستخدم have مع الفاعل الجمع They في المضارع التام، ثم التصريف الثالث finished."
+  },
+  {
+    "question": "Choose the correct passive form: The room ___ every day.",
+    "options": [
+      "cleans",
+      "is cleaned",
+      "cleaned",
+      "is cleaning"
+    ],
+    "correctAnswer": 1,
+    "explanation": "الجملة مبنية للمجهول في المضارع البسيط؛ وصيغتها am/is/are + past participle. لذلك نقول is cleaned."
+  },
+  {
+    "question": "Choose the correct passive form: The letters ___ yesterday.",
+    "options": [
+      "were sent",
+      "are sent",
+      "sent",
+      "have sending"
+    ],
+    "correctAnswer": 0,
+    "explanation": "وجود yesterday يدل على الماضي، والجملة مبنية للمجهول؛ لذلك نستخدم were + التصريف الثالث sent."
+  },
+  {
+    "question": "Choose the correct article: I saw ___ elephant at the zoo.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "correctAnswer": 1,
+    "explanation": "نستخدم an قبل الاسم المفرد المعدود الذي يبدأ بصوت علّة. وكلمة elephant تبدأ بصوت علّة."
+  },
+  {
+    "question": "Which noun is uncountable?",
+    "options": [
+      "apple",
+      "chair",
+      "information",
+      "bottle"
+    ],
+    "correctAnswer": 2,
+    "explanation": "كلمة information اسم غير معدود في الإنجليزية، فلا نقول an information أو informations في الاستعمال المعتاد."
+  },
+  {
+    "question": "Choose the correct quantifier: There isn't ___ milk in the fridge.",
+    "options": [
+      "many",
+      "much",
+      "a few",
+      "several"
+    ],
+    "correctAnswer": 1,
+    "explanation": "نستخدم much مع الأسماء غير المعدودة مثل milk، وخصوصًا في النفي والسؤال."
+  },
+  {
+    "question": "Choose the correct quantifier: There are ___ students in the classroom.",
+    "options": [
+      "much",
+      "a little",
+      "many",
+      "any"
+    ],
+    "correctAnswer": 2,
+    "explanation": "نستخدم many مع الأسماء المعدودة بصيغة الجمع مثل students."
+  },
+  {
+    "question": "Which adjective describes the feeling of a person?",
+    "options": [
+      "boring",
+      "bored",
+      "interest",
+      "exciting"
+    ],
+    "correctAnswer": 1,
+    "explanation": "تصف bored شعور الشخص بالملل، بينما boring تصف الشيء الذي يسبب الملل."
+  },
+  {
+    "question": "The film was so ___ that I fell asleep.",
+    "options": [
+      "bored",
+      "boring",
+      "bore",
+      "bores"
+    ],
+    "correctAnswer": 1,
+    "explanation": "نستخدم boring لوصف الفيلم لأنه هو الذي تسبب في الملل، لا لوصف شعور الشخص."
+  },
+  {
+    "question": "Choose the correct comparative form of 'good'.",
+    "options": [
+      "gooder",
+      "more good",
+      "best",
+      "better"
+    ],
+    "correctAnswer": 3,
+    "explanation": "good صفة شاذة؛ صيغة المقارنة منها better، وصيغة التفضيل the best."
+  },
+  {
+    "question": "Choose the correct superlative form of 'bad'.",
+    "options": [
+      "worse",
+      "the worse",
+      "the worst",
+      "baddest"
+    ],
+    "correctAnswer": 2,
+    "explanation": "bad صفة شاذة؛ المقارنة worse والتفضيل the worst."
+  },
+  {
+    "question": "Choose the correct question: You were at home yesterday.",
+    "options": [
+      "Did you were at home yesterday?",
+      "Were you at home yesterday?",
+      "Are you at home yesterday?",
+      "Was you at home yesterday?"
+    ],
+    "correctAnswer": 1,
+    "explanation": "عند السؤال باستخدام فعل be في الماضي نضع were قبل الفاعل مع you، ولا نستخدم did معه."
+  },
+  {
+    "question": "Choose the correct question word: ___ do you live?",
+    "options": [
+      "When",
+      "Where",
+      "Who",
+      "Why"
+    ],
+    "correctAnswer": 1,
+    "explanation": "نستخدم Where للسؤال عن المكان؛ لذلك Where do you live? تعني أين تسكن؟"
+  },
+  {
+    "question": "Choose the correct question word: ___ did you leave early?",
+    "options": [
+      "Why",
+      "Where",
+      "Who",
+      "How many"
+    ],
+    "correctAnswer": 0,
+    "explanation": "نستخدم Why للسؤال عن السبب، وتكون الإجابة عادةً بتوضيح السبب."
+  },
+  {
+    "question": "Choose the correct question word: ___ books do you have?",
+    "options": [
+      "How much",
+      "How many",
+      "How long",
+      "How often"
+    ],
+    "correctAnswer": 1,
+    "explanation": "نستخدم How many مع الأسماء المعدودة بصيغة الجمع مثل books."
+  },
+  {
+    "question": "Choose the correct question word: ___ water do you drink every day?",
+    "options": [
+      "How many",
+      "How much",
+      "How often",
+      "How long"
+    ],
+    "correctAnswer": 1,
+    "explanation": "نستخدم How much مع الأسماء غير المعدودة مثل water للسؤال عن الكمية."
+  }
+]

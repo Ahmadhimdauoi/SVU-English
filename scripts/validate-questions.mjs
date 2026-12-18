@@ -72,7 +72,9 @@ for (const filePath of jsonFiles) {
     if (!Array.isArray(opts) || opts.length < 2) {
       errors.push(`${label}: Must have at least 2 options`);
     } else {
-      const cleaned = opts.map((o) => String(o).trim());
+      const cleaned = opts.map((o) =>
+        String(o).replace(/^[a-dA-D][.)]\s+/, '').trim()
+      );
       if (cleaned.some((o) => o.length === 0)) {
         errors.push(`${label}: Contains an empty option`);
       }
@@ -80,10 +82,25 @@ for (const filePath of jsonFiles) {
         errors.push(`${label}: Contains duplicate options`);
       }
 
-      const correctIdx = q.correctIndex ?? q.correct_index;
-      if (typeof q.answer === 'string') {
-        if (!opts.includes(q.answer)) {
-          errors.push(`${label}: String "answer" not found in options`);
+      const correctIdx =
+        q.correctIndex !== undefined
+          ? q.correctIndex
+          : q.correct_index !== undefined
+          ? q.correct_index
+          : typeof q.correctAnswer === 'number'
+          ? q.correctAnswer
+          : undefined;
+      const stringAnswer =
+        typeof q.answer === 'string'
+          ? q.answer
+          : typeof q.correctAnswer === 'string'
+          ? q.correctAnswer
+          : undefined;
+
+      if (stringAnswer !== undefined) {
+        const cleanedAns = stringAnswer.replace(/^[a-dA-D][.)]\s+/, '').trim();
+        if (!cleaned.includes(cleanedAns)) {
+          errors.push(`${label}: String answer not found in options`);
         }
       } else if (
         typeof correctIdx !== 'number' ||
@@ -91,7 +108,7 @@ for (const filePath of jsonFiles) {
         correctIdx < 0 ||
         correctIdx >= opts.length
       ) {
-        errors.push(`${label}: Invalid or out-of-range correct_index (${correctIdx})`);
+        errors.push(`${label}: Invalid or out-of-range answer index (${correctIdx})`);
       }
     }
 

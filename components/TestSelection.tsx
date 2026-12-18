@@ -15,6 +15,8 @@ interface TestSelectionProps {
 
 const QUICK_COMPREHENSIVE_LIMIT = 30;
 
+type CategoryFilter = "all" | "lesson" | "model";
+
 const TestSelection: React.FC<TestSelectionProps> = ({
   levelId,
   levelTitle,
@@ -26,7 +28,19 @@ const TestSelection: React.FC<TestSelectionProps> = ({
   onBack,
 }) => {
   const [searchQuery, setSearchQuery] = useState("");
+  const [categoryFilter, setCategoryFilter] = useState<CategoryFilter>("all");
   const levelProgress = useMemo(() => getLevelProgress(levelId), [levelId]);
+
+  const hasModels = useMemo(
+    () => tests.some((t) => t.category === "model"),
+    [tests]
+  );
+
+  const categoryCounts = useMemo(() => {
+    const lessons = tests.filter((t) => t.id !== "comprehensive" && t.category !== "model").length;
+    const models = tests.filter((t) => t.category === "model").length;
+    return { all: tests.length, lessons, models };
+  }, [tests]);
 
   // Sort tests so that "الاختبار الشامل" (comprehensive) comes first
   const sortedTests = [...tests].sort((a, b) => {
@@ -35,8 +49,14 @@ const TestSelection: React.FC<TestSelectionProps> = ({
     return 0;
   });
 
-  // Filter tests based on query across title and description
+  // Filter tests based on category and query across title and description
   const filteredTests = sortedTests.filter((test) => {
+    if (hasModels && categoryFilter === "lesson") {
+      if (test.id === "comprehensive" || test.category === "model") return false;
+    } else if (hasModels && categoryFilter === "model") {
+      if (test.category !== "model") return false;
+    }
+
     const q = searchQuery.trim().toLowerCase();
     if (!q) return true;
     return (
@@ -150,10 +170,10 @@ const TestSelection: React.FC<TestSelectionProps> = ({
       </div>
 
       {/* Search Input Bar */}
-      <div className="w-full max-w-md mb-6 relative px-2 sm:px-0">
+      <div className="w-full max-w-md mb-4 relative px-2 sm:px-0">
         <input
           type="text"
-          placeholder="ابحث عن درس أو قاعدة (مثال: الماضي، التجارة، أفعال)..."
+          placeholder="ابحث عن درس أو نموذج أو قاعدة (مثال: المفردات، الكتابة)..."
           value={searchQuery}
           onChange={(e) => setSearchQuery(e.target.value)}
           className="w-full px-5 py-3 pr-11 text-slate-800 bg-white border-2 border-slate-200 focus:border-blue-900 rounded-xl focus:outline-none transition-all text-right shadow-sm placeholder:text-slate-400 font-semibold text-sm sm:text-base"
@@ -176,6 +196,31 @@ const TestSelection: React.FC<TestSelectionProps> = ({
           </button>
         )}
       </div>
+
+      {hasModels && (
+        <div className="flex flex-wrap justify-center gap-2 mb-6" dir="rtl">
+          {(
+            [
+              { id: "all", label: `الكل (${categoryCounts.all})` },
+              { id: "lesson", label: `الدروس (${categoryCounts.lessons})` },
+              { id: "model", label: `النماذج والمراجعات (${categoryCounts.models})` },
+            ] as const
+          ).map((tab) => (
+            <button
+              key={tab.id}
+              type="button"
+              onClick={() => setCategoryFilter(tab.id)}
+              className={`px-4 py-1.5 rounded-full text-xs sm:text-sm font-bold transition-all ${
+                categoryFilter === tab.id
+                  ? "bg-blue-900 text-white shadow-sm"
+                  : "bg-white border border-slate-200 text-slate-600 hover:bg-slate-50"
+              }`}
+            >
+              {tab.label}
+            </button>
+          ))}
+        </div>
+      )}
 
       {filteredTests.length > 0 ? (
         <div className="grid grid-cols-1 md:grid-cols-2 gap-3 sm:gap-4 w-full max-w-4xl animate-in fade-in slide-in-from-bottom-4 duration-500">
@@ -273,11 +318,15 @@ const TestSelection: React.FC<TestSelectionProps> = ({
                       </span>
                     )}
                   </div>
-                  {isComprehensive && (
+                  {isComprehensive ? (
                     <span className="bg-amber-400 text-blue-950 px-2 py-0.5 text-[9px] sm:text-[10px] font-black rounded uppercase tracking-wider animate-pulse">
                       موصى به
                     </span>
-                  )}
+                  ) : test.category === "model" ? (
+                    <span className="bg-indigo-50 text-indigo-700 border border-indigo-200 px-2 py-0.5 text-[10px] font-bold rounded">
+                      نموذج إضافي
+                    </span>
+                  ) : null}
                 </div>
                 <div>
                   <h3 className="text-lg sm:text-xl font-bold mb-1.5 sm:mb-2 group-hover:-translate-x-1 transition-transform">
