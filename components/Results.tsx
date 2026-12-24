@@ -1,15 +1,24 @@
 import React, { useState, useMemo } from 'react';
 import { TestResult, Question } from '../types';
+import { CoursePromo } from './CoursePromo';
 
 interface ResultsProps {
   result: TestResult;
   questions: Question[];
+  levelId?: number | null;
   onRestart: () => void;
+  onOpenPromo?: () => void;
 }
 
 type ReviewFilter = 'all' | 'wrong' | 'skipped' | 'correct';
 
-const Results: React.FC<ResultsProps> = ({ result, questions, onRestart }) => {
+const Results: React.FC<ResultsProps> = ({
+  result,
+  questions,
+  levelId,
+  onRestart,
+  onOpenPromo,
+}) => {
   const [reviewMode, setReviewMode] = useState(false);
   const [filter, setFilter] = useState<ReviewFilter>('all');
 
@@ -50,62 +59,71 @@ const Results: React.FC<ResultsProps> = ({ result, questions, onRestart }) => {
   return (
     <div className="max-w-4xl mx-auto w-full pb-10 sm:pb-20">
       {!reviewMode ? (
-        <div className="bg-white rounded-2xl sm:rounded-3xl shadow-xl overflow-hidden border border-slate-100">
-          <div className="bg-blue-900 py-8 px-4 sm:py-12 sm:px-8 text-center text-white">
-            <h2 className="text-sm sm:text-base md:text-lg uppercase tracking-widest font-bold opacity-80 mb-2">Test Completed</h2>
-            <div className="text-5xl sm:text-6xl md:text-8xl font-black mb-3 sm:mb-4 flex items-center justify-center gap-1">
-              {result.score}<span className="text-xl sm:text-2xl opacity-60">/{result.total}</span>
+        <>
+          <div className="bg-white rounded-2xl sm:rounded-3xl shadow-xl overflow-hidden border border-slate-100">
+            <div className="bg-blue-900 py-8 px-4 sm:py-12 sm:px-8 text-center text-white">
+              <h2 className="text-sm sm:text-base md:text-lg uppercase tracking-widest font-bold opacity-80 mb-2">Test Completed</h2>
+              <div className="text-5xl sm:text-6xl md:text-8xl font-black mb-3 sm:mb-4 flex items-center justify-center gap-1">
+                {result.score}<span className="text-xl sm:text-2xl opacity-60">/{result.total}</span>
+              </div>
+              <p className="text-xl sm:text-2xl font-bold mb-4 sm:mb-6">
+                {result.grade} Level ({result.percentage}%)
+              </p>
+              <div className="w-full max-w-xs sm:max-w-md mx-auto h-2 sm:h-3 bg-white/20 rounded-full overflow-hidden">
+                <div className="h-full bg-emerald-400" style={{ width: `${result.percentage}%` }} />
+              </div>
             </div>
-            <p className="text-xl sm:text-2xl font-bold mb-4 sm:mb-6">
-              {result.grade} Level ({result.percentage}%)
-            </p>
-            <div className="w-full max-w-xs sm:max-w-md mx-auto h-2 sm:h-3 bg-white/20 rounded-full overflow-hidden">
-              <div className="h-full bg-emerald-400" style={{ width: `${result.percentage}%` }} />
+
+            <div className="p-6 sm:p-10 text-center">
+              <h3 className="text-xl sm:text-2xl font-bold text-slate-800 mb-2">Performance Summary</h3>
+              <p className="text-sm sm:text-base md:text-lg text-slate-600 mb-6 sm:mb-8">
+                {getPerformanceMessage()}
+              </p>
+
+              <div className="grid grid-cols-3 gap-3 max-w-md mx-auto mb-8 text-center" dir="rtl">
+                <div className="p-3 rounded-xl bg-emerald-50 border border-emerald-100">
+                  <div className="text-lg sm:text-2xl font-black text-emerald-700">{counts.correct}</div>
+                  <div className="text-xs font-bold text-emerald-600">صحيحة</div>
+                </div>
+                <div className="p-3 rounded-xl bg-red-50 border border-red-100">
+                  <div className="text-lg sm:text-2xl font-black text-red-700">{counts.wrong}</div>
+                  <div className="text-xs font-bold text-red-600">خاطئة</div>
+                </div>
+                <div className="p-3 rounded-xl bg-slate-50 border border-slate-200">
+                  <div className="text-lg sm:text-2xl font-black text-slate-700">{counts.skipped}</div>
+                  <div className="text-xs font-bold text-slate-500">متروكة</div>
+                </div>
+              </div>
+
+              <div className="flex flex-col sm:flex-row gap-3 sm:gap-4 justify-center">
+                <button
+                  type="button"
+                  onClick={() => {
+                    setFilter(counts.wrong > 0 ? 'wrong' : 'all');
+                    setReviewMode(true);
+                  }}
+                  className="px-6 py-3 sm:px-8 sm:py-4 border-2 border-slate-200 text-slate-700 font-bold rounded-xl hover:bg-slate-50 transition-all active:scale-95 text-sm sm:text-base"
+                >
+                  Review Answers
+                </button>
+                <button
+                  type="button"
+                  onClick={onRestart}
+                  className="px-6 py-3 sm:px-8 sm:py-4 bg-blue-900 text-white font-bold rounded-xl shadow-lg hover:bg-blue-800 transition-all active:scale-95 text-sm sm:text-base"
+                >
+                  Back to Tests
+                </button>
+              </div>
             </div>
           </div>
 
-          <div className="p-6 sm:p-10 text-center">
-            <h3 className="text-xl sm:text-2xl font-bold text-slate-800 mb-2">Performance Summary</h3>
-            <p className="text-sm sm:text-base md:text-lg text-slate-600 mb-6 sm:mb-8">
-              {getPerformanceMessage()}
-            </p>
-
-            <div className="grid grid-cols-3 gap-3 max-w-md mx-auto mb-8 text-center" dir="rtl">
-              <div className="p-3 rounded-xl bg-emerald-50 border border-emerald-100">
-                <div className="text-lg sm:text-2xl font-black text-emerald-700">{counts.correct}</div>
-                <div className="text-xs font-bold text-emerald-600">صحيحة</div>
-              </div>
-              <div className="p-3 rounded-xl bg-red-50 border border-red-100">
-                <div className="text-lg sm:text-2xl font-black text-red-700">{counts.wrong}</div>
-                <div className="text-xs font-bold text-red-600">خاطئة</div>
-              </div>
-              <div className="p-3 rounded-xl bg-slate-50 border border-slate-200">
-                <div className="text-lg sm:text-2xl font-black text-slate-700">{counts.skipped}</div>
-                <div className="text-xs font-bold text-slate-500">متروكة</div>
-              </div>
-            </div>
-
-            <div className="flex flex-col sm:flex-row gap-3 sm:gap-4 justify-center">
-              <button
-                type="button"
-                onClick={() => {
-                  setFilter(counts.wrong > 0 ? 'wrong' : 'all');
-                  setReviewMode(true);
-                }}
-                className="px-6 py-3 sm:px-8 sm:py-4 border-2 border-slate-200 text-slate-700 font-bold rounded-xl hover:bg-slate-50 transition-all active:scale-95 text-sm sm:text-base"
-              >
-                Review Answers
-              </button>
-              <button
-                type="button"
-                onClick={onRestart}
-                className="px-6 py-3 sm:px-8 sm:py-4 bg-blue-900 text-white font-bold rounded-xl shadow-lg hover:bg-blue-800 transition-all active:scale-95 text-sm sm:text-base"
-              >
-                Back to Tests
-              </button>
-            </div>
-          </div>
-        </div>
+          <CoursePromo
+            variant="results"
+            levelId={levelId}
+            percentage={result.percentage}
+            onOpenDetails={onOpenPromo}
+          />
+        </>
       ) : (
         <div className="space-y-6 px-1 sm:px-0">
           <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-4 text-right sm:text-left">

@@ -1,12 +1,14 @@
 
 import React, { useState } from 'react';
+import { CoursePromo } from './CoursePromo';
 
 interface WelcomeScreenProps {
   onStart: (level: number) => void;
   levelCounts: Record<number, number>;
+  onOpenPromo?: () => void;
 }
 
-const WelcomeScreen: React.FC<WelcomeScreenProps> = ({ onStart, levelCounts }) => {
+const WelcomeScreen: React.FC<WelcomeScreenProps> = ({ onStart, levelCounts, onOpenPromo }) => {
   const [showLevels, setShowLevels] = useState(false);
 
   const levels = [
@@ -79,7 +81,9 @@ const WelcomeScreen: React.FC<WelcomeScreenProps> = ({ onStart, levelCounts }) =
         </div>
       )}
       
-      <p className="mt-12 text-sm text-slate-400">
+      <CoursePromo variant="welcome" onOpenDetails={onOpenPromo} />
+
+      <p className="mt-10 text-sm text-slate-400">
         SVU Academic Standard • Precise Level Evaluation
       </p>
     </div>

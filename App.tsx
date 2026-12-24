@@ -4,6 +4,7 @@ import WelcomeScreen from "./components/WelcomeScreen";
 import TestSelection from "./components/TestSelection";
 import Quiz from "./components/Quiz";
 import Results from "./components/Results";
+import { CoursePromoModal } from "./components/CoursePromo";
 import { prepareQuizQuestions } from "./data/helpers";
 import { saveTestProgress } from "./utils/storage";
 
@@ -21,6 +22,7 @@ const App: React.FC = () => {
   const [testResult, setTestResult] = useState<TestResult | null>(null);
   const [selectedLevelId, setSelectedLevelId] = useState<number | null>(null);
   const [selectedTest, setSelectedTest] = useState<TestInfo | null>(null);
+  const [promoOpen, setPromoOpen] = useState(false);
   const [quizSettings, setQuizSettings] = useState<QuizSettings>({
     mode: "exam",
     shuffleQuestions: false,
@@ -184,15 +186,21 @@ const App: React.FC = () => {
   return (
     <div className="min-h-screen bg-slate-50 flex flex-col">
       <header className="bg-white border-b border-slate-200 py-3 sm:py-4 px-4 md:px-6 flex justify-between items-center sticky top-0 z-50">
-        <div className="flex items-center gap-3">
+        <button
+          type="button"
+          onClick={() => {
+            if (appState !== "QUIZ") resetToWelcome();
+          }}
+          className="flex items-center gap-3 text-left"
+        >
           <div className="bg-blue-900 p-2 rounded-lg text-white font-black text-xl">
             SVU
           </div>
           <span className="font-bold text-slate-800 hidden sm:inline">
             English Placement Simulator
           </span>
-        </div>
-        {appState === "QUIZ" && (
+        </button>
+        {appState === "QUIZ" ? (
           <button
             onClick={() => {
               if (
@@ -203,12 +211,28 @@ const App: React.FC = () => {
             className="text-sm font-bold text-red-500 hover:bg-red-50 px-3 py-1 rounded transition-colors">
             Quit Test
           </button>
+        ) : (
+          <button
+            type="button"
+            onClick={() => setPromoOpen(true)}
+            dir="rtl"
+            className="inline-flex items-center gap-2 px-3 sm:px-4 py-1.5 sm:py-2 rounded-full bg-amber-400 hover:bg-amber-300 text-blue-950 font-black text-xs sm:text-sm shadow-sm transition-all active:scale-95"
+          >
+            <span>انضم لكورس SVU</span>
+            <span className="hidden sm:inline bg-blue-950 text-amber-300 px-2 py-0.5 rounded-full text-[11px]">
+              500 ل.س
+            </span>
+          </button>
         )}
       </header>
 
       <main className="flex-grow flex items-start justify-center pt-8 pb-12 px-4 md:px-8 w-full max-w-7xl mx-auto">
         {appState === "WELCOME" && (
-          <WelcomeScreen onStart={selectLevel} levelCounts={levelCounts} />
+          <WelcomeScreen
+            onStart={selectLevel}
+            levelCounts={levelCounts}
+            onOpenPromo={() => setPromoOpen(true)}
+          />
         )}
         {appState === "TEST_SELECTION" && selectedLevelId && (
           <TestSelection
@@ -233,10 +257,19 @@ const App: React.FC = () => {
           <Results
             result={testResult}
             questions={activeQuestions}
+            levelId={selectedLevelId}
             onRestart={resetToTestSelection}
+            onOpenPromo={() => setPromoOpen(true)}
           />
         )}
       </main>
+
+      <CoursePromoModal
+        isOpen={promoOpen}
+        onClose={() => setPromoOpen(false)}
+        levelId={selectedLevelId}
+        percentage={testResult?.percentage}
+      />
 
       <footer className="py-6 text-center text-slate-400 text-sm border-t border-slate-200 bg-white">
         &copy; {new Date().getFullYear()} SVU Placement Test Simulation
