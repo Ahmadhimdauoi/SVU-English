@@ -39,9 +39,12 @@ const WelcomeScreen: React.FC<WelcomeScreenProps> = ({ onStart, levelCounts, onO
       {!showLevels ? (
         <button
           onClick={() => setShowLevels(true)}
-          className="px-8 py-3.5 sm:px-10 sm:py-4 bg-blue-900 text-white font-bold rounded-lg shadow-xl shadow-blue-900/20 hover:bg-blue-800 transition-all transform hover:-translate-y-1 active:scale-95 text-base sm:text-lg"
+          className="inline-flex items-center gap-2.5 px-8 py-3.5 sm:px-10 sm:py-4 bg-blue-900 text-white font-bold rounded-lg shadow-xl shadow-blue-900/20 hover:bg-blue-800 transition-all transform hover:-translate-y-1 active:scale-95 text-base sm:text-lg"
         >
-          Start Test Selection
+          <span>Start Test Selection</span>
+          <span className="bg-emerald-400 text-emerald-950 text-xs sm:text-sm font-black px-2.5 py-0.5 rounded-full uppercase tracking-wide">
+            Free
+          </span>
         </button>
       ) : (
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 w-full max-w-4xl animate-in fade-in slide-in-from-bottom-4 duration-500">
