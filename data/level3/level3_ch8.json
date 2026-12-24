@@ -1,0 +1,385 @@
+{
+  "level": 3,
+  "chapter": 8,
+  "title": "Quotations, Generalizations and Adjective Clauses",
+  "total_questions": 29,
+  "questions": [
+    {
+      "chapter": 8,
+      "type": "grammar",
+      "question": "A direct quotation ___.",
+      "options": [
+        "A) repeats the speaker's exact words in quotation marks",
+        "B) changes the tenses",
+        "C) always uses that",
+        "D) reports the idea without quotation marks"
+      ],
+      "correct_index": 0,
+      "explanation": "الاقتباس المباشر ينقل كلام المتحدث حرفياً بين علامات اقتباس."
+    },
+    {
+      "chapter": 8,
+      "type": "grammar",
+      "question": "He said, \"I don't want to take a lot of medicine.\" Which is the indirect speech?",
+      "options": [
+        "A) He said I don't want to take a lot of medicine.",
+        "B) He said he doesn't wanted to take a lot of medicine.",
+        "C) He said he won't want a lot of medicine.",
+        "D) He said he didn't want to take a lot of medicine."
+      ],
+      "correct_index": 3,
+      "explanation": "في الكلام المنقول نحذف علامات الاقتباس ونغير الضمير ونرجع بالزمن خطوة للخلف."
+    },
+    {
+      "chapter": 8,
+      "type": "grammar",
+      "question": "She said, \"I have never gone to a faith healer.\" → She said she ___ never gone to a faith healer.",
+      "options": [
+        "A) had",
+        "B) have",
+        "C) has",
+        "D) was"
+      ],
+      "correct_index": 0,
+      "explanation": "الحاضر التام (have gone) يتحول إلى الماضي التام (had gone) في الكلام المنقول."
+    },
+    {
+      "chapter": 8,
+      "type": "grammar",
+      "question": "He said, \"I will call you.\" → He said he ___ call me.",
+      "options": [
+        "A) can",
+        "B) did",
+        "C) will",
+        "D) would"
+      ],
+      "correct_index": 3,
+      "explanation": "تتحول will إلى would في الكلام المنقول."
+    },
+    {
+      "chapter": 8,
+      "type": "grammar",
+      "question": "Which sentence is a correct generalization (uncountable noun)?",
+      "options": [
+        "A) Modern medicine helps many people.",
+        "B) The modern medicine helps many people.",
+        "C) Modern medicines helps many people.",
+        "D) A modern medicine helps many people."
+      ],
+      "correct_index": 0,
+      "explanation": "في التعميمات مع الأسماء غير المعدودة لا نستخدم أداة تعريف أو تنكير."
+    },
+    {
+      "chapter": 8,
+      "type": "grammar",
+      "question": "Which article do we usually NOT use in general statements?",
+      "options": [
+        "A) a",
+        "B) no article",
+        "C) an",
+        "D) the"
+      ],
+      "correct_index": 3,
+      "explanation": "عادةً لا نستخدم أداة التعريف the في الجمل العامة والتعميمات."
+    },
+    {
+      "chapter": 8,
+      "type": "grammar",
+      "question": "The woman thanked the doctor ___ treatment had cured her.",
+      "options": [
+        "A) which",
+        "B) who",
+        "C) where",
+        "D) whose"
+      ],
+      "correct_index": 3,
+      "explanation": "نستخدم whose للملكية لتحل محل his/her/their ويتبعها الاسم مباشرة."
+    },
+    {
+      "chapter": 8,
+      "type": "grammar",
+      "question": "Which clause cannot use 'that'?",
+      "options": [
+        "A) restrictive",
+        "B) both",
+        "C) neither",
+        "D) non-restrictive"
+      ],
+      "correct_index": 3,
+      "explanation": "لا يجوز استخدام that في جمل الوصل غير المقيدة (المفصولة بفواصل)."
+    },
+    {
+      "chapter": 8,
+      "type": "grammar",
+      "question": "The 1950s were a time ___ doctors still made house calls.",
+      "options": [
+        "A) when",
+        "B) whose",
+        "C) where",
+        "D) who"
+      ],
+      "correct_index": 0,
+      "explanation": "نستخدم when بعد الأسماء الدالة على الزمن."
+    },
+    {
+      "chapter": 8,
+      "type": "grammar",
+      "question": "Ancient Egypt was a place ___ people used garlic frequently for medicine.",
+      "options": [
+        "A) whose",
+        "B) who",
+        "C) where",
+        "D) when"
+      ],
+      "correct_index": 2,
+      "explanation": "نستخدم where بعد الأسماء الدالة على المكان."
+    },
+    {
+      "chapter": 8,
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Breakthrough",
+      "options": [
+        "A) major discovery",
+        "B) small mistake",
+        "C) long delay",
+        "D) old habit"
+      ],
+      "correct_index": 0,
+      "explanation": "اكتشاف كبير = major discovery"
+    },
+    {
+      "chapter": 8,
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Xenotransplant",
+      "options": [
+        "A) blood test",
+        "B) x-ray",
+        "C) vaccine",
+        "D) transplant from another species"
+      ],
+      "correct_index": 3,
+      "explanation": "زراعة عضو من نوع آخر = transplant from another species"
+    },
+    {
+      "chapter": 8,
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Surgery",
+      "options": [
+        "A) medicine",
+        "B) diet",
+        "C) operation",
+        "D) exercise"
+      ],
+      "correct_index": 2,
+      "explanation": "عملية جراحية = operation"
+    },
+    {
+      "chapter": 8,
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Concerns",
+      "options": [
+        "A) pleases",
+        "B) worries",
+        "C) amuses",
+        "D) bores"
+      ],
+      "correct_index": 1,
+      "explanation": "يقلق = worries"
+    },
+    {
+      "chapter": 8,
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Conception",
+      "options": [
+        "A) start of pregnancy",
+        "B) birth",
+        "C) illness",
+        "D) adoption"
+      ],
+      "correct_index": 0,
+      "explanation": "بداية الحمل = start of pregnancy"
+    },
+    {
+      "chapter": 8,
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Bio-synthetics",
+      "options": [
+        "A) natural herbs",
+        "B) plastic toys",
+        "C) computer programs",
+        "D) artificial organs"
+      ],
+      "correct_index": 3,
+      "explanation": "أعضاء اصطناعية = artificial organs"
+    },
+    {
+      "chapter": 8,
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Fertility",
+      "options": [
+        "A) sickness",
+        "B) old age",
+        "C) ability to reproduce",
+        "D) weakness"
+      ],
+      "correct_index": 2,
+      "explanation": "الخصوبة = ability to reproduce"
+    },
+    {
+      "chapter": 8,
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Supply (n)",
+      "options": [
+        "A) demand",
+        "B) stock",
+        "C) shortage",
+        "D) waste"
+      ],
+      "correct_index": 1,
+      "explanation": "مخزون = stock"
+    },
+    {
+      "chapter": 8,
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Triplets",
+      "options": [
+        "A) three babies born together",
+        "B) two babies",
+        "C) three friends",
+        "D) four seasons"
+      ],
+      "correct_index": 0,
+      "explanation": "توأم ثلاثي = three babies born together"
+    },
+    {
+      "chapter": 8,
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Physician",
+      "options": [
+        "A) nurse",
+        "B) patient",
+        "C) pharmacist",
+        "D) doctor"
+      ],
+      "correct_index": 3,
+      "explanation": "طبيب معالج = doctor"
+    },
+    {
+      "chapter": 8,
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Diagnose",
+      "options": [
+        "A) cure an illness",
+        "B) cause an illness",
+        "C) identify an illness",
+        "D) ignore an illness"
+      ],
+      "correct_index": 2,
+      "explanation": "يشخص = identify an illness"
+    },
+    {
+      "chapter": 8,
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Treat",
+      "options": [
+        "A) infect",
+        "B) give medical care to",
+        "C) blame",
+        "D) pay"
+      ],
+      "correct_index": 1,
+      "explanation": "يعالج = give medical care to"
+    },
+    {
+      "chapter": 8,
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Conceive",
+      "options": [
+        "A) become pregnant",
+        "B) give birth",
+        "C) fall ill",
+        "D) adopt"
+      ],
+      "correct_index": 0,
+      "explanation": "تحمل بجنين = become pregnant"
+    },
+    {
+      "chapter": 8,
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Alter",
+      "options": [
+        "A) keep",
+        "B) repeat",
+        "C) count",
+        "D) change"
+      ],
+      "correct_index": 3,
+      "explanation": "يغير = change"
+    },
+    {
+      "chapter": 8,
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Beneficial",
+      "options": [
+        "A) harmful",
+        "B) useless",
+        "C) helpful",
+        "D) dangerous"
+      ],
+      "correct_index": 2,
+      "explanation": "مفيد = helpful"
+    },
+    {
+      "chapter": 8,
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Ethnical",
+      "options": [
+        "A) political",
+        "B) racial",
+        "C) financial",
+        "D) medical"
+      ],
+      "correct_index": 1,
+      "explanation": "عرقي = racial"
+    },
+    {
+      "chapter": 8,
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Fertilized",
+      "options": [
+        "A) made fertile",
+        "B) destroyed",
+        "C) dried",
+        "D) frozen"
+      ],
+      "correct_index": 0,
+      "explanation": "مخصب = made fertile"
+    },
+    {
+      "chapter": 8,
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Moral",
+      "options": [
+        "A) selfish",
+        "B) illegal",
+        "C) careless",
+        "D) ethical"
+      ],
+      "correct_index": 3,
+      "explanation": "أخلاقي = ethical"
+    },
+    {
+      "chapter": 8,
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Rapidly",
+      "options": [
+        "A) slowly",
+        "B) carefully",
+        "C) quickly",
+        "D) rarely"
+      ],
+      "correct_index": 2,
+      "explanation": "بسرعة = quickly"
+    }
+  ]
+}

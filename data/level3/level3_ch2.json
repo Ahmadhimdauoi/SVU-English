@@ -1,0 +1,359 @@
+{
+  "level": 3,
+  "chapter": 2,
+  "title": "Modals, Faulty Reasoning and Advice",
+  "total_questions": 27,
+  "questions": [
+    {
+      "chapter": 2,
+      "type": "grammar",
+      "question": "You ___ do your homework every night. (advice)",
+      "options": [
+        "A) shoulds",
+        "B) should to",
+        "C) must to",
+        "D) should"
+      ],
+      "correct_index": 3,
+      "explanation": "النصيحة تستخدم should متبوعة بالفعل الأصلي بدون to أو s."
+    },
+    {
+      "chapter": 2,
+      "type": "grammar",
+      "question": "Everyone ___ pay taxes.",
+      "options": [
+        "A) have to",
+        "B) haves to",
+        "C) having to",
+        "D) has to"
+      ],
+      "correct_index": 3,
+      "explanation": "الضمير Everyone مفرد فيأخذ has to."
+    },
+    {
+      "chapter": 2,
+      "type": "grammar",
+      "question": "You ___ smoke in the hospital. (prohibited)",
+      "options": [
+        "A) mustn't",
+        "B) don't have to",
+        "C) should",
+        "D) ought"
+      ],
+      "correct_index": 0,
+      "explanation": "للمنع البات والتحريم نستخدم mustn't."
+    },
+    {
+      "chapter": 2,
+      "type": "grammar",
+      "question": "You ___ take the test if you don't want to. (not necessary)",
+      "options": [
+        "A) don't have to",
+        "B) mustn't",
+        "C) ought to",
+        "D) must"
+      ],
+      "correct_index": 0,
+      "explanation": "لعدم الضرورة (مسموح لكن غير مطلوب) نستخدم don't have to."
+    },
+    {
+      "chapter": 2,
+      "type": "grammar",
+      "question": "\"Picking up money from the ground is like picking flowers in the forest.\" This is a ___.",
+      "options": [
+        "A) false analogy",
+        "B) irrelevant argument",
+        "C) begging the question",
+        "D) generalization"
+      ],
+      "correct_index": 0,
+      "explanation": "التناظر الخاطئ (false analogy) هو تشبيه شيئين غير متشابهين فعلاً."
+    },
+    {
+      "chapter": 2,
+      "type": "grammar",
+      "question": "\"Gambling is wrong because it is immoral.\" This is ___.",
+      "options": [
+        "A) begging the question",
+        "B) false analogy",
+        "C) generalization",
+        "D) irrelevant argument"
+      ],
+      "correct_index": 0,
+      "explanation": "المصادرة على المطلوب (begging the question) هي إعادة نفس الرأي بكلمات أخرى دون تقديم سبب حقيقي."
+    },
+    {
+      "chapter": 2,
+      "type": "grammar",
+      "question": "You ___ hurry or you'll be late.",
+      "options": [
+        "A) have better",
+        "B) had better",
+        "C) are better",
+        "D) would better"
+      ],
+      "correct_index": 1,
+      "explanation": "للتحذير من عاقبة سيئة نستخدم had better + الفعل الأصلي."
+    },
+    {
+      "chapter": 2,
+      "type": "grammar",
+      "question": "Last year I ___ take the written test twice.",
+      "options": [
+        "A) must",
+        "B) will have to",
+        "C) have to",
+        "D) had to"
+      ],
+      "correct_index": 3,
+      "explanation": "ليس لـ must صيغة ماضٍ، لذا نستخدم had to للالتزام في الماضي."
+    },
+    {
+      "chapter": 2,
+      "type": "grammar",
+      "question": "John walks five miles a day. He ___ enjoy walking.",
+      "options": [
+        "A) might not",
+        "B) could not",
+        "C) may not",
+        "D) must"
+      ],
+      "correct_index": 3,
+      "explanation": "نستخدم must للاستنتاج القوي والاحتمالية بمعنى (لا بد أن)."
+    },
+    {
+      "chapter": 2,
+      "type": "grammar",
+      "question": "Which question about possibility is correct?",
+      "options": [
+        "A) Could he be at home?",
+        "B) Is he may at home?",
+        "C) May he be at home?",
+        "D) Do he may be at home?"
+      ],
+      "correct_index": 0,
+      "explanation": "في السؤال عن الإمكانية نستخدم could بدلاً من may."
+    },
+    {
+      "chapter": 2,
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Poverty",
+      "options": [
+        "A) wealth",
+        "B) freedom",
+        "C) being poor",
+        "D) health"
+      ],
+      "correct_index": 2,
+      "explanation": "الفقر = being poor"
+    },
+    {
+      "chapter": 2,
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Literacy",
+      "options": [
+        "A) ability to sing",
+        "B) ability to read",
+        "C) ability to drive",
+        "D) ability to cook"
+      ],
+      "correct_index": 1,
+      "explanation": "مكافحة الأمية = ability to read"
+    },
+    {
+      "chapter": 2,
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Micro-entrepreneur",
+      "options": [
+        "A) small business owner",
+        "B) bank manager",
+        "C) factory worker",
+        "D) tax officer"
+      ],
+      "correct_index": 0,
+      "explanation": "صاحب مشروع صغير = small business owner"
+    },
+    {
+      "chapter": 2,
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Collateral",
+      "options": [
+        "A) income",
+        "B) gift",
+        "C) loan",
+        "D) security"
+      ],
+      "correct_index": 3,
+      "explanation": "ضمان / رهن = security"
+    },
+    {
+      "chapter": 2,
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Character",
+      "options": [
+        "A) appearance",
+        "B) habit",
+        "C) personality",
+        "D) voice"
+      ],
+      "correct_index": 2,
+      "explanation": "شخصية = personality"
+    },
+    {
+      "chapter": 2,
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Subsidiary",
+      "options": [
+        "A) main",
+        "B) secondary",
+        "C) private",
+        "D) famous"
+      ],
+      "correct_index": 1,
+      "explanation": "فرعي / ثانوي = secondary"
+    },
+    {
+      "chapter": 2,
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Capacity",
+      "options": [
+        "A) ability",
+        "B) weight",
+        "C) speed",
+        "D) shape"
+      ],
+      "correct_index": 0,
+      "explanation": "مقدرة = ability"
+    },
+    {
+      "chapter": 2,
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Micro-lending",
+      "options": [
+        "A) big loans",
+        "B) savings",
+        "C) donations",
+        "D) small loans"
+      ],
+      "correct_index": 3,
+      "explanation": "قروض صغيرة = small loans"
+    },
+    {
+      "chapter": 2,
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Eradication",
+      "options": [
+        "A) growth",
+        "B) creation",
+        "C) elimination",
+        "D) protection"
+      ],
+      "correct_index": 2,
+      "explanation": "استئصال = elimination"
+    },
+    {
+      "chapter": 2,
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Lift",
+      "options": [
+        "A) drop",
+        "B) raise",
+        "C) push",
+        "D) break"
+      ],
+      "correct_index": 1,
+      "explanation": "يرفع = raise"
+    },
+    {
+      "chapter": 2,
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Fund",
+      "options": [
+        "A) finance",
+        "B) refuse",
+        "C) steal",
+        "D) sell"
+      ],
+      "correct_index": 0,
+      "explanation": "يمول = finance"
+    },
+    {
+      "chapter": 2,
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Plow",
+      "options": [
+        "A) water",
+        "B) harvest",
+        "C) sell",
+        "D) till"
+      ],
+      "correct_index": 3,
+      "explanation": "يحرث = till"
+    },
+    {
+      "chapter": 2,
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Anonymous",
+      "options": [
+        "A) famous",
+        "B) wealthy",
+        "C) unnamed",
+        "D) honest"
+      ],
+      "correct_index": 2,
+      "explanation": "مجهول = unnamed"
+    },
+    {
+      "chapter": 2,
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Worthless",
+      "options": [
+        "A) valuable",
+        "B) valueless",
+        "C) priceless",
+        "D) useful"
+      ],
+      "correct_index": 1,
+      "explanation": "بلا قيمة = valueless"
+    },
+    {
+      "chapter": 2,
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Take the initiative",
+      "options": [
+        "A) take the first step",
+        "B) wait for orders",
+        "C) give up",
+        "D) count"
+      ],
+      "correct_index": 0,
+      "explanation": "يأخذ بزمام المبادرة = take the first step"
+    },
+    {
+      "chapter": 2,
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Peer pressure",
+      "options": [
+        "A) fear of exams",
+        "B) stress from work",
+        "C) parents' advice",
+        "D) influence of friends"
+      ],
+      "correct_index": 3,
+      "explanation": "ضغط الأقران = influence of friends"
+    },
+    {
+      "chapter": 2,
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Social ills",
+      "options": [
+        "A) social events",
+        "B) public holidays",
+        "C) social problems",
+        "D) friendly gatherings"
+      ],
+      "correct_index": 2,
+      "explanation": "الآفات الاجتماعية = social problems"
+    }
+  ]
+}

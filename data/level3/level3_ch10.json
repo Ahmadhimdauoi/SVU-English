@@ -1,0 +1,333 @@
+{
+  "level": 3,
+  "chapter": 10,
+  "title": "Transitions, Conditionals and Perfect Modals",
+  "total_questions": 25,
+  "questions": [
+    {
+      "chapter": 10,
+      "type": "grammar",
+      "question": "___ benefiting the community, it would benefit the school.",
+      "options": [
+        "A) Therefore",
+        "B) Also",
+        "C) Because",
+        "D) Besides"
+      ],
+      "correct_index": 3,
+      "explanation": "تُتبع Besides باسم أو gerund وليس بجملة كاملة."
+    },
+    {
+      "chapter": 10,
+      "type": "grammar",
+      "question": "He is very rich; ___, he lives in a very small house.",
+      "options": [
+        "A) nevertheless",
+        "B) moreover",
+        "C) therefore",
+        "D) since"
+      ],
+      "correct_index": 0,
+      "explanation": "تُستخدم nevertheless (مع ذلك) للتناقض وتأتي بعد فاصلة منقوطة أو نقطة وبعدها فاصلة."
+    },
+    {
+      "chapter": 10,
+      "type": "grammar",
+      "question": "___ it was raining, we went out.",
+      "options": [
+        "A) Nevertheless",
+        "B) Even though",
+        "C) Therefore",
+        "D) However"
+      ],
+      "correct_index": 1,
+      "explanation": "تُتبع Even though بجملة كاملة لبيان التناقض (رغم أن)."
+    },
+    {
+      "chapter": 10,
+      "type": "grammar",
+      "question": "The roads were icy. ___, the bus was late.",
+      "options": [
+        "A) Consequently",
+        "B) Even though",
+        "C) Since",
+        "D) Because"
+      ],
+      "correct_index": 0,
+      "explanation": "تُستخدم Consequently للتعبير عن النتيجة وتأتي في بداية الجملة الثانية وبعدها فاصلة."
+    },
+    {
+      "chapter": 10,
+      "type": "grammar",
+      "question": "I would lower taxes if I ___ in charge.",
+      "options": [
+        "A) be",
+        "B) were",
+        "C) am",
+        "D) would be"
+      ],
+      "correct_index": 1,
+      "explanation": "في الشرط الثاني (المضارع المتخيل) نستخدم were مع جميع الضمائر."
+    },
+    {
+      "chapter": 10,
+      "type": "grammar",
+      "question": "If I ___ the lottery, I would travel the world.",
+      "options": [
+        "A) won",
+        "B) win",
+        "C) had won",
+        "D) would win"
+      ],
+      "correct_index": 0,
+      "explanation": "في الشرط الثاني نستخدم الماضي البسيط في جملة if وwould + الفعل الأصلي في الجملة الرئيسية."
+    },
+    {
+      "chapter": 10,
+      "type": "grammar",
+      "question": "If I ___ about the meeting, I would have attended.",
+      "options": [
+        "A) had known",
+        "B) knew",
+        "C) know",
+        "D) would know"
+      ],
+      "correct_index": 0,
+      "explanation": "في الشرط الثالث (الماضي المتخيل) نستخدم الماضي التام (had + V3) في جملة if."
+    },
+    {
+      "chapter": 10,
+      "type": "grammar",
+      "question": "He ___ have gone to medical school, but his grades were low.",
+      "options": [
+        "A) will",
+        "B) would",
+        "C) is",
+        "D) does"
+      ],
+      "correct_index": 1,
+      "explanation": "تُستخدم would have + V3 للتعبير عن نوايا ماضية لم تتحقق."
+    },
+    {
+      "chapter": 10,
+      "type": "grammar",
+      "question": "He ___ have applied earlier, but he didn't.",
+      "options": [
+        "A) should",
+        "B) is",
+        "C) can",
+        "D) will"
+      ],
+      "correct_index": 0,
+      "explanation": "تُستخدم should have + V3 لأمور كان يُنصح بها في الماضي ولم تحدث."
+    },
+    {
+      "chapter": 10,
+      "type": "grammar",
+      "question": "He ___ have gone to Harvard; I'm not sure.",
+      "options": [
+        "A) would",
+        "B) should",
+        "C) might",
+        "D) must"
+      ],
+      "correct_index": 2,
+      "explanation": "تُستخدم might have + V3 للتعبير عن إمكانية ماضية غير مؤكدة."
+    },
+    {
+      "chapter": 10,
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Rights",
+      "options": [
+        "A) duties",
+        "B) crimes",
+        "C) entitlements",
+        "D) fines"
+      ],
+      "correct_index": 2,
+      "explanation": "حقوق = entitlements"
+    },
+    {
+      "chapter": 10,
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Sin",
+      "options": [
+        "A) virtue",
+        "B) wrongdoing",
+        "C) reward",
+        "D) law"
+      ],
+      "correct_index": 1,
+      "explanation": "خطيئة = wrongdoing"
+    },
+    {
+      "chapter": 10,
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Duties",
+      "options": [
+        "A) responsibilities",
+        "B) rights",
+        "C) holidays",
+        "D) pleasures"
+      ],
+      "correct_index": 0,
+      "explanation": "واجبات = responsibilities"
+    },
+    {
+      "chapter": 10,
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Lawsuit",
+      "options": [
+        "A) agreement",
+        "B) marriage",
+        "C) election",
+        "D) legal case"
+      ],
+      "correct_index": 3,
+      "explanation": "دعوة قضائية = legal case"
+    },
+    {
+      "chapter": 10,
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Punishment",
+      "options": [
+        "A) reward",
+        "B) praise",
+        "C) penalty",
+        "D) gift"
+      ],
+      "correct_index": 2,
+      "explanation": "عقاب = penalty"
+    },
+    {
+      "chapter": 10,
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Harmony",
+      "options": [
+        "A) conflict",
+        "B) agreement",
+        "C) noise",
+        "D) competition"
+      ],
+      "correct_index": 1,
+      "explanation": "تناغم = agreement"
+    },
+    {
+      "chapter": 10,
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Justice",
+      "options": [
+        "A) fairness",
+        "B) bias",
+        "C) cruelty",
+        "D) chaos"
+      ],
+      "correct_index": 0,
+      "explanation": "عدالة = fairness"
+    },
+    {
+      "chapter": 10,
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Sentence",
+      "options": [
+        "A) crime",
+        "B) witness",
+        "C) lawyer",
+        "D) court ruling"
+      ],
+      "correct_index": 3,
+      "explanation": "حكم = court ruling"
+    },
+    {
+      "chapter": 10,
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Deterrent",
+      "options": [
+        "A) something that encourages",
+        "B) a reward",
+        "C) something that discourages",
+        "D) an invitation"
+      ],
+      "correct_index": 2,
+      "explanation": "رادع = something that discourages"
+    },
+    {
+      "chapter": 10,
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Dispute",
+      "options": [
+        "A) agreement",
+        "B) argument",
+        "C) friendship",
+        "D) celebration"
+      ],
+      "correct_index": 1,
+      "explanation": "خصام = argument"
+    },
+    {
+      "chapter": 10,
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Commit",
+      "options": [
+        "A) carry out",
+        "B) prevent",
+        "C) report",
+        "D) forgive"
+      ],
+      "correct_index": 0,
+      "explanation": "يقترف = carry out"
+    },
+    {
+      "chapter": 10,
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Violate",
+      "options": [
+        "A) obey",
+        "B) protect",
+        "C) write",
+        "D) break"
+      ],
+      "correct_index": 3,
+      "explanation": "يخرق = break"
+    },
+    {
+      "chapter": 10,
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Restore",
+      "options": [
+        "A) destroy",
+        "B) remove",
+        "C) bring back",
+        "D) hide"
+      ],
+      "correct_index": 2,
+      "explanation": "يسترجع = bring back"
+    },
+    {
+      "chapter": 10,
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Sue",
+      "options": [
+        "A) thank",
+        "B) take to court",
+        "C) visit",
+        "D) hire"
+      ],
+      "correct_index": 1,
+      "explanation": "يحاكم = take to court"
+    },
+    {
+      "chapter": 10,
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Tribal",
+      "options": [
+        "A) relating to a tribe",
+        "B) relating to a city",
+        "C) relating to an army",
+        "D) relating to a school"
+      ],
+      "correct_index": 0,
+      "explanation": "قبلي = relating to a tribe"
+    }
+  ]
+}

@@ -1,0 +1,333 @@
+{
+  "level": 3,
+  "chapter": 1,
+  "title": "Writing Skills and Future Tenses",
+  "total_questions": 25,
+  "questions": [
+    {
+      "chapter": 1,
+      "type": "grammar",
+      "question": "___ the exam was difficult, many students studied all night.",
+      "options": [
+        "A) Because",
+        "B) Because of",
+        "C) Therefore",
+        "D) Also"
+      ],
+      "correct_index": 0,
+      "explanation": "بعد الفراغ جملة كاملة (the exam was difficult) فنستخدم Because."
+    },
+    {
+      "chapter": 1,
+      "type": "grammar",
+      "question": "___ the rain, we stayed home.",
+      "options": [
+        "A) Because",
+        "B) Because of",
+        "C) So",
+        "D) Finally"
+      ],
+      "correct_index": 1,
+      "explanation": "بعد الفراغ اسم فقط (the rain) فنستخدم Because of."
+    },
+    {
+      "chapter": 1,
+      "type": "grammar",
+      "question": "Students study hard ___ they want to succeed.",
+      "options": [
+        "A) because",
+        "B) because of",
+        "C) therefore",
+        "D) also"
+      ],
+      "correct_index": 0,
+      "explanation": "بعد الفراغ جملة كاملة (they want to succeed) فنستخدم because بدون فاصلة لأنها في المنتصف."
+    },
+    {
+      "chapter": 1,
+      "type": "grammar",
+      "question": "The school is large. ___, it has many facilities.",
+      "options": [
+        "A) Therefore",
+        "B) Because",
+        "C) Because of",
+        "D) Also"
+      ],
+      "correct_index": 0,
+      "explanation": "Therefore تعبّر عن النتيجة وتأتي بعد نقطة أو فاصلة منقوطة وبعدها فاصلة."
+    },
+    {
+      "chapter": 1,
+      "type": "grammar",
+      "question": "Which sentence is correct?",
+      "options": [
+        "A) The library is closed so, I will study at home.",
+        "B) The library is closed, so I will study at home.",
+        "C) The library is closed so I, will study at home.",
+        "D) The library is closed. so I will study at home."
+      ],
+      "correct_index": 1,
+      "explanation": "الفاصلة تأتي قبل كلمة النتيجة so."
+    },
+    {
+      "chapter": 1,
+      "type": "grammar",
+      "question": "Studying abroad is exciting. ___, it helps you learn a new language.",
+      "options": [
+        "A) In addition",
+        "B) Because",
+        "C) Because of",
+        "D) Always"
+      ],
+      "correct_index": 0,
+      "explanation": "نستخدم In addition, لإضافة فكرة جديدة في بداية الجملة الثانية وبعدها فاصلة."
+    },
+    {
+      "chapter": 1,
+      "type": "grammar",
+      "question": "Which sentence is better in academic writing (avoiding overgeneralization)?",
+      "options": [
+        "A) Teenagers are always irresponsible.",
+        "B) Teenagers are often irresponsible.",
+        "C) Teenagers are never responsible.",
+        "D) All teenagers are irresponsible."
+      ],
+      "correct_index": 1,
+      "explanation": "في الكتابة الأكاديمية نتجنب الكلمات المطلقة مثل always وall وnever، ونستخدم often أو usually."
+    },
+    {
+      "chapter": 1,
+      "type": "grammar",
+      "question": "I ___ study tonight. (a plan)",
+      "options": [
+        "A) am going to",
+        "B) will going to",
+        "C) am go to",
+        "D) going to"
+      ],
+      "correct_index": 0,
+      "explanation": "للخطط والنوايا الجاهزة نستخدم am/is/are going to + الفعل الأصلي."
+    },
+    {
+      "chapter": 1,
+      "type": "grammar",
+      "question": "At this time tomorrow, I ___ a test.",
+      "options": [
+        "A) will be taking",
+        "B) will be take",
+        "C) will taking",
+        "D) am taken"
+      ],
+      "correct_index": 0,
+      "explanation": "نستخدم المستقبل المستمر (will be + verb-ing) لحدث سيكون جارياً في وقت محدد بالمستقبل."
+    },
+    {
+      "chapter": 1,
+      "type": "grammar",
+      "question": "The students are going to visit the museum. Which is the correct subject question?",
+      "options": [
+        "A) Who is going to visit the museum?",
+        "B) Who are going to visit the museum?",
+        "C) What are going to visit the museum?",
+        "D) Who do going to visit the museum?"
+      ],
+      "correct_index": 0,
+      "explanation": "في سؤال الفاعل باستخدام Who نستخدم الفعل المساعد المفرد (is) دائماً حتى لو كان الجواب جمعاً."
+    },
+    {
+      "chapter": 1,
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Tuition",
+      "options": [
+        "A) salary",
+        "B) fees",
+        "C) exam",
+        "D) scholarship"
+      ],
+      "correct_index": 1,
+      "explanation": "الرسوم الدراسية = fees"
+    },
+    {
+      "chapter": 1,
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: A vocational school",
+      "options": [
+        "A) a trade school",
+        "B) a law school",
+        "C) a nursery",
+        "D) a boarding school"
+      ],
+      "correct_index": 0,
+      "explanation": "مدرسة مهنية = a trade school"
+    },
+    {
+      "chapter": 1,
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Agriculture",
+      "options": [
+        "A) fishing",
+        "B) mining",
+        "C) banking",
+        "D) farming"
+      ],
+      "correct_index": 3,
+      "explanation": "الزراعة = farming"
+    },
+    {
+      "chapter": 1,
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: A primary school",
+      "options": [
+        "A) a high school",
+        "B) a university",
+        "C) an elementary school",
+        "D) a night school"
+      ],
+      "correct_index": 2,
+      "explanation": "مدرسة ابتدائية = an elementary school"
+    },
+    {
+      "chapter": 1,
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Status",
+      "options": [
+        "A) habit",
+        "B) standing",
+        "C) debt",
+        "D) mood"
+      ],
+      "correct_index": 1,
+      "explanation": "مكانة اجتماعية = standing"
+    },
+    {
+      "chapter": 1,
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Discipline",
+      "options": [
+        "A) self-control",
+        "B) laziness",
+        "C) noise",
+        "D) luck"
+      ],
+      "correct_index": 0,
+      "explanation": "الانضباط = self-control"
+    },
+    {
+      "chapter": 1,
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Reflect",
+      "options": [
+        "A) forget",
+        "B) hurry",
+        "C) argue",
+        "D) think about"
+      ],
+      "correct_index": 3,
+      "explanation": "يفكر بـ / يعكس = think about"
+    },
+    {
+      "chapter": 1,
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Relevance",
+      "options": [
+        "A) distance",
+        "B) delay",
+        "C) connection",
+        "D) danger"
+      ],
+      "correct_index": 2,
+      "explanation": "الارتباط والملاءمة = connection"
+    },
+    {
+      "chapter": 1,
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: A statistic",
+      "options": [
+        "A) a story",
+        "B) a figure",
+        "C) a rumor",
+        "D) a rule"
+      ],
+      "correct_index": 1,
+      "explanation": "إحصائية = a figure"
+    },
+    {
+      "chapter": 1,
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Startled",
+      "options": [
+        "A) frightened",
+        "B) amused",
+        "C) bored",
+        "D) relaxed"
+      ],
+      "correct_index": 0,
+      "explanation": "مرتعب / جفل = frightened"
+    },
+    {
+      "chapter": 1,
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Afford",
+      "options": [
+        "A) sell",
+        "B) hide",
+        "C) owe",
+        "D) pay for"
+      ],
+      "correct_index": 3,
+      "explanation": "يحتمل تكلفة = pay for"
+    },
+    {
+      "chapter": 1,
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Determine",
+      "options": [
+        "A) doubt",
+        "B) ignore",
+        "C) decide",
+        "D) delay"
+      ],
+      "correct_index": 2,
+      "explanation": "يقرر ويحسم = decide"
+    },
+    {
+      "chapter": 1,
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Egalitarian",
+      "options": [
+        "A) strict",
+        "B) equal",
+        "C) wealthy",
+        "D) ancient"
+      ],
+      "correct_index": 1,
+      "explanation": "قائم على المساواة = equal"
+    },
+    {
+      "chapter": 1,
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Identical",
+      "options": [
+        "A) the same",
+        "B) opposite",
+        "C) unusual",
+        "D) partial"
+      ],
+      "correct_index": 0,
+      "explanation": "متطابق = the same"
+    },
+    {
+      "chapter": 1,
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Rural",
+      "options": [
+        "A) urban",
+        "B) crowded",
+        "C) industrial",
+        "D) country"
+      ],
+      "correct_index": 3,
+      "explanation": "ريفي = country"
+    }
+  ]
+}

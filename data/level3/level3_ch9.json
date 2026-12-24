@@ -1,0 +1,333 @@
+{
+  "level": 3,
+  "chapter": 9,
+  "title": "Headlines, Gerunds, Infinitives and Causatives",
+  "total_questions": 25,
+  "questions": [
+    {
+      "chapter": 9,
+      "type": "grammar",
+      "question": "In newspaper headlines we usually omit ___.",
+      "options": [
+        "A) be verbs and articles",
+        "B) all nouns",
+        "C) all adjectives",
+        "D) all verbs"
+      ],
+      "correct_index": 0,
+      "explanation": "في عناوين الصحف نحذف أفعال الكون (be) وأدوات التعريف والتنكير (a, an, the)."
+    },
+    {
+      "chapter": 9,
+      "type": "grammar",
+      "question": "Which is the correct headline of \"A man was killed by a hit and run driver.\"?",
+      "options": [
+        "A) A Man Was Killed By A Hit And Run Driver.",
+        "B) Man Killed By Hit And Run Driver",
+        "C) Man Killed by Hit and Run Driver",
+        "D) Man was killed by hit and run driver"
+      ],
+      "correct_index": 2,
+      "explanation": "نحذف was وa، ونكتب حروف الجر وأدوات الربط (by, and) بحروف صغيرة، وبدون نقطة في النهاية."
+    },
+    {
+      "chapter": 9,
+      "type": "grammar",
+      "question": "First National Bank, (which is) protected by Benson Security, was robbed yesterday. Which words can be omitted?",
+      "options": [
+        "A) Benson",
+        "B) was robbed",
+        "C) which is",
+        "D) protected"
+      ],
+      "correct_index": 2,
+      "explanation": "يمكن اختصار جملة الوصل بحذف ضمير الوصل مع فعل الكون (which is) معاً."
+    },
+    {
+      "chapter": 9,
+      "type": "grammar",
+      "question": "Most newspapers are interested in ___ the news accurately.",
+      "options": [
+        "A) report",
+        "B) to report",
+        "C) reports",
+        "D) reporting"
+      ],
+      "correct_index": 3,
+      "explanation": "بعد حروف الجر (مثل in, about, on, of) نستخدم الفعل بصيغة ing (gerund)."
+    },
+    {
+      "chapter": 9,
+      "type": "grammar",
+      "question": "Reggie enjoys ___ for the evening paper.",
+      "options": [
+        "A) works",
+        "B) to work",
+        "C) work",
+        "D) working"
+      ],
+      "correct_index": 3,
+      "explanation": "الفعل enjoy يتبعه دائماً gerund (verb-ing)."
+    },
+    {
+      "chapter": 9,
+      "type": "grammar",
+      "question": "It is difficult ___ a good movie.",
+      "options": [
+        "A) making",
+        "B) makes",
+        "C) make",
+        "D) to make"
+      ],
+      "correct_index": 3,
+      "explanation": "بعد تركيب It is + صفة نستخدم المصدر (to + base verb)."
+    },
+    {
+      "chapter": 9,
+      "type": "grammar",
+      "question": "The film was good ___ for me to watch five times.",
+      "options": [
+        "A) very",
+        "B) so",
+        "C) too",
+        "D) enough"
+      ],
+      "correct_index": 3,
+      "explanation": "تأتي enough بعد الصفة (good enough) لتعطي معنى إيجابياً."
+    },
+    {
+      "chapter": 9,
+      "type": "grammar",
+      "question": "I got him ___ the car.",
+      "options": [
+        "A) washing",
+        "B) washed",
+        "C) wash",
+        "D) to wash"
+      ],
+      "correct_index": 3,
+      "explanation": "الفعل السببي get هو الوحيد بين الأربعة الذي يأخذ to + الفعل الأصلي."
+    },
+    {
+      "chapter": 9,
+      "type": "grammar",
+      "question": "I made him ___ the car. (forced)",
+      "options": [
+        "A) washed",
+        "B) washing",
+        "C) wash",
+        "D) to wash"
+      ],
+      "correct_index": 2,
+      "explanation": "بعد الأفعال السببية (make, have, let) نستخدم الفعل الأصلي بدون to."
+    },
+    {
+      "chapter": 9,
+      "type": "grammar",
+      "question": "I let him ___ the car. (allowed)",
+      "options": [
+        "A) washing",
+        "B) washed",
+        "C) wash",
+        "D) to wash"
+      ],
+      "correct_index": 2,
+      "explanation": "الفعل let بمعنى يسمح يتبعه المفعول به ثم الفعل الأصلي بدون to."
+    },
+    {
+      "chapter": 9,
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Tricks",
+      "options": [
+        "A) rewards",
+        "B) deceptions",
+        "C) songs",
+        "D) facts"
+      ],
+      "correct_index": 1,
+      "explanation": "خدع = deceptions"
+    },
+    {
+      "chapter": 9,
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Editorials",
+      "options": [
+        "A) opinion articles by editors",
+        "B) advertisements",
+        "C) weather reports",
+        "D) sports results"
+      ],
+      "correct_index": 0,
+      "explanation": "مقالات افتتاحية = opinion articles by editors"
+    },
+    {
+      "chapter": 9,
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Doorstep",
+      "options": [
+        "A) roof",
+        "B) garden",
+        "C) window",
+        "D) entrance step"
+      ],
+      "correct_index": 3,
+      "explanation": "عتبة المنزل = entrance step"
+    },
+    {
+      "chapter": 9,
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Headline",
+      "options": [
+        "A) last paragraph",
+        "B) photo caption",
+        "C) title of a news story",
+        "D) signature"
+      ],
+      "correct_index": 2,
+      "explanation": "عنوان خبر = title of a news story"
+    },
+    {
+      "chapter": 9,
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Pitcher",
+      "options": [
+        "A) plate",
+        "B) jug",
+        "C) knife",
+        "D) spoon"
+      ],
+      "correct_index": 1,
+      "explanation": "إبريق = jug"
+    },
+    {
+      "chapter": 9,
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Password",
+      "options": [
+        "A) secret code",
+        "B) username",
+        "C) address",
+        "D) signature"
+      ],
+      "correct_index": 0,
+      "explanation": "كلمة مرور = secret code"
+    },
+    {
+      "chapter": 9,
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Tabloid",
+      "options": [
+        "A) scientific journal",
+        "B) dictionary",
+        "C) textbook",
+        "D) gossip newspaper"
+      ],
+      "correct_index": 3,
+      "explanation": "صحيفة فضائح = gossip newspaper"
+    },
+    {
+      "chapter": 9,
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Mug",
+      "options": [
+        "A) fork",
+        "B) bowl",
+        "C) cup",
+        "D) pan"
+      ],
+      "correct_index": 2,
+      "explanation": "كوب = cup"
+    },
+    {
+      "chapter": 9,
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Gossip",
+      "options": [
+        "A) facts",
+        "B) rumors",
+        "C) speeches",
+        "D) orders"
+      ],
+      "correct_index": 1,
+      "explanation": "نميمة = rumors"
+    },
+    {
+      "chapter": 9,
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Register",
+      "options": [
+        "A) sign up",
+        "B) cancel",
+        "C) delete",
+        "D) leave"
+      ],
+      "correct_index": 0,
+      "explanation": "يسجل = sign up"
+    },
+    {
+      "chapter": 9,
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Overstressed",
+      "options": [
+        "A) relaxed",
+        "B) energetic",
+        "C) bored",
+        "D) extremely tense"
+      ],
+      "correct_index": 3,
+      "explanation": "مرهق للغاية = extremely tense"
+    },
+    {
+      "chapter": 9,
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Op-ed",
+      "options": [
+        "A) news report",
+        "B) obituary",
+        "C) opinion piece",
+        "D) weather forecast"
+      ],
+      "correct_index": 2,
+      "explanation": "مقال رأي = opinion piece"
+    },
+    {
+      "chapter": 9,
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Customized",
+      "options": [
+        "A) mass-produced",
+        "B) tailor-made",
+        "C) damaged",
+        "D) borrowed"
+      ],
+      "correct_index": 1,
+      "explanation": "معد خصيصاً = tailor-made"
+    },
+    {
+      "chapter": 9,
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Yellow journalism",
+      "options": [
+        "A) sensational reporting",
+        "B) scientific reporting",
+        "C) legal reporting",
+        "D) local weather news"
+      ],
+      "correct_index": 0,
+      "explanation": "الصحافة الصفراء = sensational reporting"
+    },
+    {
+      "chapter": 9,
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: \"hard news\"",
+      "options": [
+        "A) gossip",
+        "B) jokes",
+        "C) advertisements",
+        "D) serious news"
+      ],
+      "correct_index": 3,
+      "explanation": "أخبار جدية = serious news"
+    }
+  ]
+}

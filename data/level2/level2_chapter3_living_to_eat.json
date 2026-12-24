@@ -1,0 +1,112 @@
+[
+  {
+    "question": "Strawberries are cheap now. They cost $1.29 a ___.",
+    "options": [
+      "A) aisle",
+      "B) pound",
+      "C) gallon",
+      "D) check"
+    ],
+    "correct_index": 1,
+    "explanation": "الباوند (pound) وحدة وزن تُستخدم للفواكه والخضروات."
+  },
+  {
+    "question": "I hate frozen or canned vegetables and fruit. I only eat fresh ___.",
+    "options": [
+      "A) groceries",
+      "B) aisles",
+      "C) produce",
+      "D) checks"
+    ],
+    "correct_index": 2,
+    "explanation": "كلمة (produce) تعني الخضار والفواكه الطازجة."
+  },
+  {
+    "question": "A ___ of restaurants is a group of restaurants with the same name and food such as McDonald's.",
+    "options": [
+      "A) chain",
+      "B) style",
+      "C) list",
+      "D) diet"
+    ],
+    "correct_index": 0,
+    "explanation": "سلسلة المطاعم تُسمى (chain of restaurants)."
+  },
+  {
+    "question": "Another word for 'worldwide' is ___.",
+    "options": [
+      "A) international",
+      "B) universal",
+      "C) both a & b",
+      "D) local"
+    ],
+    "correct_index": 2,
+    "explanation": "كل من (international) و(universal) تعطيان معنى عالمي أو دولي."
+  },
+  {
+    "question": "Which phrase is used to introduce examples?",
+    "options": [
+      "A) such as",
+      "B) because",
+      "C) however",
+      "D) in line"
+    ],
+    "correct_index": 0,
+    "explanation": "نستخدم (such as) لتقديم الأمثلة في الكتابة."
+  },
+  {
+    "question": "I need to buy ___ food; I don't have ___ fruit or vegetables.",
+    "options": [
+      "A) any / some",
+      "B) some / any",
+      "C) any / any",
+      "D) some / some"
+    ],
+    "correct_index": 1,
+    "explanation": "نستخدم (some) في الجمل المثبتة، و(any) في الجمل المنفية."
+  },
+  {
+    "question": "Which sentence uses 'much' CORRECTLY?",
+    "options": [
+      "A) I have much friends.",
+      "B) We don't drink much tea or coffee.",
+      "C) How much eggs do you want?",
+      "D) There are much apples."
+    ],
+    "correct_index": 1,
+    "explanation": "تُستخدم (much) مع الأسماء غير المعدودة في الجمل المنفية والأسئلة."
+  },
+  {
+    "question": "___ cups of coffee does he drink every day?",
+    "options": [
+      "A) How much",
+      "B) How many",
+      "C) How long",
+      "D) How often"
+    ],
+    "correct_index": 1,
+    "explanation": "نستخدم (How many) مع الأسماء المعدودة في حالة الجمع مثل (cups)."
+  },
+  {
+    "question": "Which modal question is NOT correct when asking for permission?",
+    "options": [
+      "A) May I leave?",
+      "B) Could I borrow some money?",
+      "C) May you leave?",
+      "D) Can I use a credit card?"
+    ],
+    "correct_index": 2,
+    "explanation": "لا تُستخدم (May) في السؤال عندما يكون الفاعل هو (you)."
+  },
+  {
+    "question": "Which modal verb is the most formal for making an offer?",
+    "options": [
+      "A) Can",
+      "B) May",
+      "C) Will",
+      "D) Gonna"
+    ],
+    "correct_index": 1,
+    "explanation": "تُعد (May) الأكثر رسمية عند تقديم العرض أو طلب الإذن."
+  }
+]

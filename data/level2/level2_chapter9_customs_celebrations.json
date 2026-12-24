@@ -1,0 +1,112 @@
+[
+  {
+    "question": "The 'inhabitants' of parts of France held a festival at the beginning of winter. 'Inhabitants' means ___.",
+    "options": [
+      "A) people who live there",
+      "B) tourists",
+      "C) soldiers",
+      "D) witches"
+    ],
+    "correct_index": 0,
+    "explanation": "كلمة (inhabitants) تعني السكان المحليين."
+  },
+  {
+    "question": "Families get together at the graves of their relatives in ___, where they light candles.",
+    "options": [
+      "A) parades",
+      "B) cemeteries",
+      "C) costumes",
+      "D) fireworks"
+    ],
+    "correct_index": 1,
+    "explanation": "المقابر هي (cemeteries)."
+  },
+  {
+    "question": "Which phrase is used to politely REFUSE an invitation?",
+    "options": [
+      "A) I'd love to.",
+      "B) I'd be delighted to.",
+      "C) I'd love to, but I cannot.",
+      "D) That sounds great!"
+    ],
+    "correct_index": 2,
+    "explanation": "نستخدم (I'd love to, but I cannot.) لرفض الدعوة بلباقة."
+  },
+  {
+    "question": "Which word is used to add information like 'In addition to'?",
+    "options": [
+      "A) Besides",
+      "B) However",
+      "C) Because",
+      "D) Although"
+    ],
+    "correct_index": 0,
+    "explanation": "تُستخدم (Besides) لإضافة معلومات أخرى مثل (In addition to)."
+  },
+  {
+    "question": "In a nonrestrictive relative clause (extra information with commas), use ___ instead of 'that'.",
+    "options": [
+      "A) who",
+      "B) which",
+      "C) when",
+      "D) where"
+    ],
+    "correct_index": 1,
+    "explanation": "في جمل الوصل غير المحددة المفصولة بفواصل، نستخدم (which) للأشياء ولا نستخدم (that)."
+  },
+  {
+    "question": "Which relative clause sentence is punctuated CORRECTLY?",
+    "options": [
+      "A) Thanksgiving which falls in November is a time for families.",
+      "B) Thanksgiving, which falls in November, is a time for families.",
+      "C) Thanksgiving, that falls in November, is a time for families.",
+      "D) Thanksgiving which, falls in November is a time for families."
+    ],
+    "correct_index": 1,
+    "explanation": "نضع فاصلتين قبل وبعد جملة الوصل غير المحددة ونستخدم (which)."
+  },
+  {
+    "question": "Rewrite with a gerund subject: 'It is fun to make a birthday cake.'",
+    "options": [
+      "A) Make a birthday cake is fun.",
+      "B) Making a birthday cake is fun.",
+      "C) To making a birthday cake is fun.",
+      "D) Made a birthday cake is fun."
+    ],
+    "correct_index": 1,
+    "explanation": "نحول المصدر (to make) إلى اسم فعل (gerund) ليصبح فاعلاً في بداية الجملة (Making a birthday cake is fun.)."
+  },
+  {
+    "question": "In some Latin cultures, children avoid ___ directly in the eyes of their elders.",
+    "options": [
+      "A) looking",
+      "B) to look",
+      "C) both a & b",
+      "D) look"
+    ],
+    "correct_index": 0,
+    "explanation": "الفعل (avoid) يتبعه دائماً (gerund / v-ing)."
+  },
+  {
+    "question": "In Russia, people risk ___ a cook if they do not have a second helping of food.",
+    "options": [
+      "A) insulting",
+      "B) to insult",
+      "C) both a & b",
+      "D) insult"
+    ],
+    "correct_index": 0,
+    "explanation": "الفعل (risk) يتبعه دائماً (v-ing)."
+  },
+  {
+    "question": "In Spain, many people prefer ___ dinner after 8:00.",
+    "options": [
+      "A) having",
+      "B) to have",
+      "C) both a & b",
+      "D) have"
+    ],
+    "correct_index": 2,
+    "explanation": "الفعل (prefer) يقبل كل من (gerund) و(to + infinitive) بنفس المعنى."
+  }
+]

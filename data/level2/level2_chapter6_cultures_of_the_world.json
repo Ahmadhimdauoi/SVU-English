@@ -1,0 +1,112 @@
+[
+  {
+    "question": "What is a 'doggie bag'?",
+    "options": [
+      "A) A bag for leftover food from a restaurant",
+      "B) A credit card",
+      "C) A travel ticket",
+      "D) A souvenir from a trip"
+    ],
+    "correct_index": 0,
+    "explanation": "عبارة (doggie bag) تعني علبة لوضع بقايا الطعام في المطعم وأخذها."
+  },
+  {
+    "question": "Ancient Egyptians studied ___, the science of the sky, the sun, and the stars.",
+    "options": [
+      "A) agriculture",
+      "B) astronomy",
+      "C) architecture",
+      "D) chemistry"
+    ],
+    "correct_index": 1,
+    "explanation": "علم الفلك والنجوم والكواكب يُسمى (astronomy)."
+  },
+  {
+    "question": "Culture means ___.",
+    "options": [
+      "A) sameness",
+      "B) similarity",
+      "C) diversity",
+      "D) weapons"
+    ],
+    "correct_index": 2,
+    "explanation": "الثقافة تعني التنوع (diversity) وليس التماثل."
+  },
+  {
+    "question": "Which ordering word emphasizes that one action happened IMMEDIATELY after another?",
+    "options": [
+      "A) before",
+      "B) while",
+      "C) as soon as",
+      "D) then"
+    ],
+    "correct_index": 2,
+    "explanation": "نستخدم (as soon as) للتأكيد على أن فعلاً حدث فوراً بعد فعل آخر."
+  },
+  {
+    "question": "Which sentence uses quotation marks CORRECTLY?",
+    "options": [
+      "A) \"we are very poor,\" the woman said.",
+      "B) \"We are very poor,\" the woman said.",
+      "C) \"We are very poor\" the woman said",
+      "D) We are very poor, \"the woman said.\""
+    ],
+    "correct_index": 1,
+    "explanation": "تبدأ الكلمة الأولى داخل علامات الاقتباس بحرف كبير وتُفصل عن بقية الجملة بفاصلة."
+  },
+  {
+    "question": "What is the form of the Present Perfect tense?",
+    "options": [
+      "A) is/are + v-ing",
+      "B) has/have + verb 3 (past participle)",
+      "C) did + base verb",
+      "D) was/were + verb 3"
+    ],
+    "correct_index": 1,
+    "explanation": "يتألف الحاضر التام من (have / has) متبوعاً بالتصريف الثالث للفعل."
+  },
+  {
+    "question": "Which time expression is used with the Present Perfect (NOT Past Simple)?",
+    "options": [
+      "A) yesterday",
+      "B) last year",
+      "C) already / ever / yet",
+      "D) two days ago"
+    ],
+    "correct_index": 2,
+    "explanation": "تُستخدم كلمات مثل (already, ever, yet, just, recently) مع الحاضر التام لعدم تحديد وقت معين في الماضي."
+  },
+  {
+    "question": "I am sorry I ___ (not write) sooner, but I have not had a free moment.",
+    "options": [
+      "A) didn't wrote",
+      "B) have not written",
+      "C) haven't wrote",
+      "D) am not writing"
+    ],
+    "correct_index": 1,
+    "explanation": "التصريف الثالث للفعل (write) هو (written)، فنقول (have not written)."
+  },
+  {
+    "question": "Choose the correct question for the answer 'Twice.':",
+    "options": [
+      "A) How much money have you spent?",
+      "B) How many times have you been here?",
+      "C) Where have you been?",
+      "D) Why have you come here?"
+    ],
+    "correct_index": 1,
+    "explanation": "للسؤال عن عدد المرات نستخدم (How many times)."
+  },
+  {
+    "question": "I have ___ (take) many photos to show you.",
+    "options": [
+      "A) took",
+      "B) take",
+      "C) taken",
+      "D) taking"
+    ],
+    "correct_index": 2,
+    "explanation": "التصريف الثالث من الفعل الشاذ (take) هو (taken)."
+  }
+]

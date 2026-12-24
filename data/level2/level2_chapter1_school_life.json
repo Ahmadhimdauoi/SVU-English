@@ -1,0 +1,112 @@
+[
+  {
+    "question": "What is the difference between 'stop by' and 'come over'?",
+    "options": [
+      "A) 'Stop by' is for a short visit; 'come over' is to visit and stay for a while.",
+      "B) 'Stop by' means to call someone; 'come over' means to move to a new country.",
+      "C) 'Stop by' is formal; 'come over' is only for teachers.",
+      "D) There is no difference in meaning."
+    ],
+    "correct_index": 0,
+    "explanation": "تُستخدم (stop by) للزيارة القصيرة، بينما تُستخدم (come over) لزيارة شخص والبقاء عنده لفترة."
+  },
+  {
+    "question": "Another phrase for 'international students' is ___.",
+    "options": [
+      "A) local students",
+      "B) foreign students",
+      "C) new students",
+      "D) strange students"
+    ],
+    "correct_index": 1,
+    "explanation": "مرادف عبارة الطلاب الدوليين (international students) هو الطلاب الأجانب (foreign students)."
+  },
+  {
+    "question": "What does 'tuition' mean?",
+    "options": [
+      "A) The fee or charge for instruction",
+      "B) A campus tour",
+      "C) A student dormitory",
+      "D) An educational advisor"
+    ],
+    "correct_index": 0,
+    "explanation": "كلمة (tuition) تعني الأقساط أو الرسوم الدراسية للتعليم."
+  },
+  {
+    "question": "Choose the correct connector: 'He likes his English class, ___ he thinks the food in the cafeteria is terrible.'",
+    "options": [
+      "A) so",
+      "B) and",
+      "C) but",
+      "D) because"
+    ],
+    "correct_index": 2,
+    "explanation": "نستخدم (but) لربط جملتين متناقضتين في المعنى، ونضع قبلها فاصلة."
+  },
+  {
+    "question": "Choose the correct connector: 'Pedro wants to work in Japan, ___ he wants to learn Japanese.'",
+    "options": [
+      "A) but",
+      "B) so",
+      "C) or",
+      "D) because"
+    ],
+    "correct_index": 1,
+    "explanation": "نستخدم (so) لبيان النتيجة، ونضع قبلها فاصلة عندما تربط جملتين كاملتين."
+  },
+  {
+    "question": "Complete with the correct form of 'be': 'The homework ___ difficult! The exercises ___ complicated.'",
+    "options": [
+      "A) are / is",
+      "B) is / is",
+      "C) is / are",
+      "D) am / are"
+    ],
+    "correct_index": 2,
+    "explanation": "كلمة (homework) مفرد/غير معدود تأخذ (is)، أما (exercises) فجمع تأخذ (are)."
+  },
+  {
+    "question": "Which short answer to 'Am I early?' is CORRECT?",
+    "options": [
+      "A) Yes, you're.",
+      "B) Yes, you are.",
+      "C) No, you're.",
+      "D) Yes, am."
+    ],
+    "correct_index": 1,
+    "explanation": "لا تُستخدم الاختصارات أبداً في الإجابات القصيرة الإيجابية، لذا نقول (Yes, you are.)."
+  },
+  {
+    "question": "Mr. Sommers ___ (teach) three days a week.",
+    "options": [
+      "A) teach",
+      "B) teachs",
+      "C) teaches",
+      "D) is teach"
+    ],
+    "correct_index": 2,
+    "explanation": "في الحاضر البسيط مع المفرد الغائب نضيف (es) للأفعال المنتهية بـ (ch) مثل (teach -> teaches)."
+  },
+  {
+    "question": "Which question is grammatically CORRECT?",
+    "options": [
+      "A) Does your English class difficult?",
+      "B) Do students studies here?",
+      "C) Where does your English class meet?",
+      "D) Does you study enough?"
+    ],
+    "correct_index": 2,
+    "explanation": "في السؤال مع وجود فعل أساسي (meet) نستخدم (does) مع الفاعل المفرد والفعل المجرد."
+  },
+  {
+    "question": "___ do you go to school? — I walk to school.",
+    "options": [
+      "A) When",
+      "B) Where",
+      "C) Why",
+      "D) How"
+    ],
+    "correct_index": 3,
+    "explanation": "نستخدم (How) للسؤال عن الطريقة أو الكيفية."
+  }
+]

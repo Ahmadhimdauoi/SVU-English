@@ -1,0 +1,294 @@
+{
+  "level": 3,
+  "chapter": 4,
+  "title": "Past Perfect and Phrasal Verbs",
+  "total_questions": 22,
+  "questions": [
+    {
+      "chapter": 4,
+      "type": "grammar",
+      "question": "What is the form of the past perfect?",
+      "options": [
+        "A) was + verb-ing",
+        "B) had + V3",
+        "C) did + V1",
+        "D) have + V3"
+      ],
+      "correct_index": 1,
+      "explanation": "يتكون الماضي التام من had + التصريف الثالث للفعل (V3)."
+    },
+    {
+      "chapter": 4,
+      "type": "grammar",
+      "question": "When I arrived, the film ___.",
+      "options": [
+        "A) has started",
+        "B) had started",
+        "C) started",
+        "D) was start"
+      ],
+      "correct_index": 1,
+      "explanation": "الحدث الأقدم (بداية الفيلم قبل وصولي) يأخذ الماضي التام (had started)."
+    },
+    {
+      "chapter": 4,
+      "type": "grammar",
+      "question": "She ___ the report by the time the manager asked for it.",
+      "options": [
+        "A) finished",
+        "B) had finished",
+        "C) has finished",
+        "D) finishes"
+      ],
+      "correct_index": 1,
+      "explanation": "أنهت التقرير قبل طلب المدير، لذا نستخدم الماضي التام (had finished)."
+    },
+    {
+      "chapter": 4,
+      "type": "grammar",
+      "question": "___ she arrived? — Yes, she had.",
+      "options": [
+        "A) Did",
+        "B) Does",
+        "C) Had",
+        "D) Was"
+      ],
+      "correct_index": 2,
+      "explanation": "في سؤال الماضي التام نقدم Had على الفاعل."
+    },
+    {
+      "chapter": 4,
+      "type": "grammar",
+      "question": "Mary doesn't ___ her mother.",
+      "options": [
+        "A) agree with",
+        "B) agrees with",
+        "C) agree her with",
+        "D) agree to"
+      ],
+      "correct_index": 0,
+      "explanation": "الفعل المركب agree with غير قابل للفصل فيبقى جزاؤه معاً."
+    },
+    {
+      "chapter": 4,
+      "type": "grammar",
+      "question": "Susie borrowed some milk ___ her neighbor.",
+      "options": [
+        "A) of",
+        "B) for",
+        "C) to",
+        "D) from"
+      ],
+      "correct_index": 3,
+      "explanation": "نستخدم حرف الجر from مع الفعل borrow (borrow something from someone)."
+    },
+    {
+      "chapter": 4,
+      "type": "grammar",
+      "question": "You remind me ___ your grandmother.",
+      "options": [
+        "A) to",
+        "B) of",
+        "C) for",
+        "D) about"
+      ],
+      "correct_index": 1,
+      "explanation": "نستخدم حرف الجر of مع الفعل remind (remind someone of someone)."
+    },
+    {
+      "chapter": 4,
+      "type": "grammar",
+      "question": "I ___ an old friend yesterday. (met by chance)",
+      "options": [
+        "A) ran in",
+        "B) ran into",
+        "C) runs into",
+        "D) run into"
+      ],
+      "correct_index": 1,
+      "explanation": "الفعل الاصطلاحي run into يعني يلتقي صدفة، وماضيه ran into."
+    },
+    {
+      "chapter": 4,
+      "type": "grammar",
+      "question": "Will you ___ the boys while I'm out?",
+      "options": [
+        "A) look up",
+        "B) look at",
+        "C) look after",
+        "D) look for"
+      ],
+      "correct_index": 2,
+      "explanation": "الفعل الاصطلاحي look after يعني يعتني بـ."
+    },
+    {
+      "chapter": 4,
+      "type": "grammar",
+      "question": "Which sentence is correct with a pronoun?",
+      "options": [
+        "A) I called her up.",
+        "B) I up called her.",
+        "C) I called up to her.",
+        "D) I called up her."
+      ],
+      "correct_index": 0,
+      "explanation": "مع الأفعال المركبة القابلة للفصل يجب أن يأتي الضمير بين الجزأين دائماً."
+    },
+    {
+      "chapter": 4,
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Lifestyle",
+      "options": [
+        "A) way of living",
+        "B) place of work",
+        "C) kind of food",
+        "D) type of job"
+      ],
+      "correct_index": 0,
+      "explanation": "أسلوب حياة = way of living"
+    },
+    {
+      "chapter": 4,
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Trend",
+      "options": [
+        "A) old tradition",
+        "B) mistake",
+        "C) rule",
+        "D) current fashion"
+      ],
+      "correct_index": 3,
+      "explanation": "اتجاه رائج = current fashion"
+    },
+    {
+      "chapter": 4,
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Slang",
+      "options": [
+        "A) formal speech",
+        "B) poetry",
+        "C) informal language",
+        "D) grammar"
+      ],
+      "correct_index": 2,
+      "explanation": "لغة محكية = informal language"
+    },
+    {
+      "chapter": 4,
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Trendspotting",
+      "options": [
+        "A) selling clothes",
+        "B) identifying new fashions",
+        "C) writing news",
+        "D) traveling abroad"
+      ],
+      "correct_index": 1,
+      "explanation": "تحديد الاتجاهات الرائجة = identifying new fashions"
+    },
+    {
+      "chapter": 4,
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Gourmet",
+      "options": [
+        "A) food expert",
+        "B) farmer",
+        "C) dentist",
+        "D) driver"
+      ],
+      "correct_index": 0,
+      "explanation": "ذواقة = food expert"
+    },
+    {
+      "chapter": 4,
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Profit",
+      "options": [
+        "A) loss",
+        "B) cost",
+        "C) debt",
+        "D) gain"
+      ],
+      "correct_index": 3,
+      "explanation": "ربح = gain"
+    },
+    {
+      "chapter": 4,
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Eradication",
+      "options": [
+        "A) spread",
+        "B) growth",
+        "C) removal",
+        "D) delay"
+      ],
+      "correct_index": 2,
+      "explanation": "استئصال = removal"
+    },
+    {
+      "chapter": 4,
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Distinguish",
+      "options": [
+        "A) mix up",
+        "B) tell apart",
+        "C) hide",
+        "D) forget"
+      ],
+      "correct_index": 1,
+      "explanation": "يميز بين = tell apart"
+    },
+    {
+      "chapter": 4,
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Invest",
+      "options": [
+        "A) put money into",
+        "B) take money out",
+        "C) waste time",
+        "D) borrow"
+      ],
+      "correct_index": 0,
+      "explanation": "يستثمر = put money into"
+    },
+    {
+      "chapter": 4,
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Enroll",
+      "options": [
+        "A) drop out",
+        "B) graduate",
+        "C) fail",
+        "D) sign up"
+      ],
+      "correct_index": 3,
+      "explanation": "يسجل = sign up"
+    },
+    {
+      "chapter": 4,
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Spot",
+      "options": [
+        "A) ignore",
+        "B) lose",
+        "C) notice",
+        "D) avoid"
+      ],
+      "correct_index": 2,
+      "explanation": "يميز ويلاحظ = notice"
+    },
+    {
+      "chapter": 4,
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Competitive edge",
+      "options": [
+        "A) weakness",
+        "B) advantage over rivals",
+        "C) partnership",
+        "D) debt"
+      ],
+      "correct_index": 1,
+      "explanation": "ميزة تنافسية = advantage over rivals"
+    }
+  ]
+}

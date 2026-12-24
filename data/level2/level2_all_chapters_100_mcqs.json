@@ -1,0 +1,1102 @@
+[
+  {
+    "question": "What is the difference between 'stop by' and 'come over'?",
+    "options": [
+      "A) 'Stop by' is for a short visit; 'come over' is to visit and stay for a while.",
+      "B) 'Stop by' means to call someone; 'come over' means to move to a new country.",
+      "C) 'Stop by' is formal; 'come over' is only for teachers.",
+      "D) There is no difference in meaning."
+    ],
+    "correct_index": 0,
+    "explanation": "تُستخدم (stop by) للزيارة القصيرة، بينما تُستخدم (come over) لزيارة شخص والبقاء عنده لفترة."
+  },
+  {
+    "question": "Another phrase for 'international students' is ___.",
+    "options": [
+      "A) local students",
+      "B) foreign students",
+      "C) new students",
+      "D) strange students"
+    ],
+    "correct_index": 1,
+    "explanation": "مرادف عبارة الطلاب الدوليين (international students) هو الطلاب الأجانب (foreign students)."
+  },
+  {
+    "question": "What does 'tuition' mean?",
+    "options": [
+      "A) The fee or charge for instruction",
+      "B) A campus tour",
+      "C) A student dormitory",
+      "D) An educational advisor"
+    ],
+    "correct_index": 0,
+    "explanation": "كلمة (tuition) تعني الأقساط أو الرسوم الدراسية للتعليم."
+  },
+  {
+    "question": "Choose the correct connector: 'He likes his English class, ___ he thinks the food in the cafeteria is terrible.'",
+    "options": [
+      "A) so",
+      "B) and",
+      "C) but",
+      "D) because"
+    ],
+    "correct_index": 2,
+    "explanation": "نستخدم (but) لربط جملتين متناقضتين في المعنى، ونضع قبلها فاصلة."
+  },
+  {
+    "question": "Choose the correct connector: 'Pedro wants to work in Japan, ___ he wants to learn Japanese.'",
+    "options": [
+      "A) but",
+      "B) so",
+      "C) or",
+      "D) because"
+    ],
+    "correct_index": 1,
+    "explanation": "نستخدم (so) لبيان النتيجة، ونضع قبلها فاصلة عندما تربط جملتين كاملتين."
+  },
+  {
+    "question": "Complete with the correct form of 'be': 'The homework ___ difficult! The exercises ___ complicated.'",
+    "options": [
+      "A) are / is",
+      "B) is / is",
+      "C) is / are",
+      "D) am / are"
+    ],
+    "correct_index": 2,
+    "explanation": "كلمة (homework) مفرد/غير معدود تأخذ (is)، أما (exercises) فجمع تأخذ (are)."
+  },
+  {
+    "question": "Which short answer to 'Am I early?' is CORRECT?",
+    "options": [
+      "A) Yes, you're.",
+      "B) Yes, you are.",
+      "C) No, you're.",
+      "D) Yes, am."
+    ],
+    "correct_index": 1,
+    "explanation": "لا تُستخدم الاختصارات أبداً في الإجابات القصيرة الإيجابية، لذا نقول (Yes, you are.)."
+  },
+  {
+    "question": "Mr. Sommers ___ (teach) three days a week.",
+    "options": [
+      "A) teach",
+      "B) teachs",
+      "C) teaches",
+      "D) is teach"
+    ],
+    "correct_index": 2,
+    "explanation": "في الحاضر البسيط مع المفرد الغائب نضيف (es) للأفعال المنتهية بـ (ch) مثل (teach -> teaches)."
+  },
+  {
+    "question": "Which question is grammatically CORRECT?",
+    "options": [
+      "A) Does your English class difficult?",
+      "B) Do students studies here?",
+      "C) Where does your English class meet?",
+      "D) Does you study enough?"
+    ],
+    "correct_index": 2,
+    "explanation": "في السؤال مع وجود فعل أساسي (meet) نستخدم (does) مع الفاعل المفرد والفعل المجرد."
+  },
+  {
+    "question": "___ do you go to school? — I walk to school.",
+    "options": [
+      "A) When",
+      "B) Where",
+      "C) Why",
+      "D) How"
+    ],
+    "correct_index": 3,
+    "explanation": "نستخدم (How) للسؤال عن الطريقة أو الكيفية."
+  },
+  {
+    "question": "He is really good at ___ a good cake.",
+    "options": [
+      "A) make",
+      "B) making",
+      "C) to make",
+      "D) makes"
+    ],
+    "correct_index": 1,
+    "explanation": "بعد التعبير (good at) يأتي الفعل دائماً بصيغة (v + ing)."
+  },
+  {
+    "question": "I wish I ___ travel to another country.",
+    "options": [
+      "A) can",
+      "B) could",
+      "C) be able to",
+      "D) will"
+    ],
+    "correct_index": 1,
+    "explanation": "بعد (I wish I) نستخدم (could) متبوعة بالفعل المجرد."
+  },
+  {
+    "question": "In contrast to weather, ___ is the general or average atmospheric conditions of a region.",
+    "options": [
+      "A) climate",
+      "B) humidity",
+      "C) blizzard",
+      "D) drought"
+    ],
+    "correct_index": 0,
+    "explanation": "المناخ (climate) هو الحالة الجوية العامة أو المتوسطة لمنطقة ما على المدى الطويل."
+  },
+  {
+    "question": "A weather researcher is called a ___.",
+    "options": [
+      "A) chemist",
+      "B) biologist",
+      "C) meteorologist",
+      "D) geologist"
+    ],
+    "correct_index": 2,
+    "explanation": "عالم الأرصاد الجوية والباحث في الطقس يُسمى (meteorologist)."
+  },
+  {
+    "question": "Long periods without any rain are called ___.",
+    "options": [
+      "A) floods",
+      "B) droughts",
+      "C) hurricanes",
+      "D) blizzards"
+    ],
+    "correct_index": 1,
+    "explanation": "الجفاف (drought) يعني فترات طويلة بدون مطر."
+  },
+  {
+    "question": "Trees and plants ___ carbon dioxide (CO2).",
+    "options": [
+      "A) cut down",
+      "B) take in",
+      "C) give out",
+      "D) turn off"
+    ],
+    "correct_index": 1,
+    "explanation": "تعبير (take in) يعني يمتص، حيث تمتص الأشجار والنباتات ثاني أكسيد الكربون."
+  },
+  {
+    "question": "Choose the correct sentence:",
+    "options": [
+      "A) That's great restaurant.",
+      "B) That's restaurant great.",
+      "C) That's a great restaurant.",
+      "D) That's an great restaurant."
+    ],
+    "correct_index": 2,
+    "explanation": "تأتي الصفة قبل الاسم المفرد المعدود مع أداة التنكير المناسبة (a great restaurant)."
+  },
+  {
+    "question": "On the left is a man and a woman in a boat. ___ man is fishing.",
+    "options": [
+      "A) A",
+      "B) An",
+      "C) The",
+      "D) Some"
+    ],
+    "correct_index": 2,
+    "explanation": "عند ذكر الاسم للمرة الثانية يصبح معرفاً ومحدداً فنستخدم أداة التعريف (The)."
+  },
+  {
+    "question": "Choose the correct possessive form: '___ house is on a farm in the country.'",
+    "options": [
+      "A) Sarah' parents",
+      "B) Sarah's parents'",
+      "C) Sarahs parents's",
+      "D) Sarah's parent"
+    ],
+    "correct_index": 1,
+    "explanation": "الاسم المفرد يأخذ ('s) واسم الجمع المنتهي بـ (s) يأخذ فاصلة عليا فقط بعد الـ (s)."
+  },
+  {
+    "question": "There is water coming into the boat. There ___ a leak.",
+    "options": [
+      "A) might be",
+      "B) will to be",
+      "C) might to be",
+      "D) cans be"
+    ],
+    "correct_index": 0,
+    "explanation": "بعد الأفعال المساعدة (can / may / might / will) يأتي الفعل المجرد بدون (to)."
+  },
+  {
+    "question": "Strawberries are cheap now. They cost $1.29 a ___.",
+    "options": [
+      "A) aisle",
+      "B) pound",
+      "C) gallon",
+      "D) check"
+    ],
+    "correct_index": 1,
+    "explanation": "الباوند (pound) وحدة وزن تُستخدم للفواكه والخضروات."
+  },
+  {
+    "question": "I hate frozen or canned vegetables and fruit. I only eat fresh ___.",
+    "options": [
+      "A) groceries",
+      "B) aisles",
+      "C) produce",
+      "D) checks"
+    ],
+    "correct_index": 2,
+    "explanation": "كلمة (produce) تعني الخضار والفواكه الطازجة."
+  },
+  {
+    "question": "A ___ of restaurants is a group of restaurants with the same name and food such as McDonald's.",
+    "options": [
+      "A) chain",
+      "B) style",
+      "C) list",
+      "D) diet"
+    ],
+    "correct_index": 0,
+    "explanation": "سلسلة المطاعم تُسمى (chain of restaurants)."
+  },
+  {
+    "question": "Another word for 'worldwide' is ___.",
+    "options": [
+      "A) international",
+      "B) universal",
+      "C) both a & b",
+      "D) local"
+    ],
+    "correct_index": 2,
+    "explanation": "كل من (international) و(universal) تعطيان معنى عالمي أو دولي."
+  },
+  {
+    "question": "Which phrase is used to introduce examples?",
+    "options": [
+      "A) such as",
+      "B) because",
+      "C) however",
+      "D) in line"
+    ],
+    "correct_index": 0,
+    "explanation": "نستخدم (such as) لتقديم الأمثلة في الكتابة."
+  },
+  {
+    "question": "I need to buy ___ food; I don't have ___ fruit or vegetables.",
+    "options": [
+      "A) any / some",
+      "B) some / any",
+      "C) any / any",
+      "D) some / some"
+    ],
+    "correct_index": 1,
+    "explanation": "نستخدم (some) في الجمل المثبتة، و(any) في الجمل المنفية."
+  },
+  {
+    "question": "Which sentence uses 'much' CORRECTLY?",
+    "options": [
+      "A) I have much friends.",
+      "B) We don't drink much tea or coffee.",
+      "C) How much eggs do you want?",
+      "D) There are much apples."
+    ],
+    "correct_index": 1,
+    "explanation": "تُستخدم (much) مع الأسماء غير المعدودة في الجمل المنفية والأسئلة."
+  },
+  {
+    "question": "___ cups of coffee does he drink every day?",
+    "options": [
+      "A) How much",
+      "B) How many",
+      "C) How long",
+      "D) How often"
+    ],
+    "correct_index": 1,
+    "explanation": "نستخدم (How many) مع الأسماء المعدودة في حالة الجمع مثل (cups)."
+  },
+  {
+    "question": "Which modal question is NOT correct when asking for permission?",
+    "options": [
+      "A) May I leave?",
+      "B) Could I borrow some money?",
+      "C) May you leave?",
+      "D) Can I use a credit card?"
+    ],
+    "correct_index": 2,
+    "explanation": "لا تُستخدم (May) في السؤال عندما يكون الفاعل هو (you)."
+  },
+  {
+    "question": "Which modal verb is the most formal for making an offer?",
+    "options": [
+      "A) Can",
+      "B) May",
+      "C) Will",
+      "D) Gonna"
+    ],
+    "correct_index": 1,
+    "explanation": "تُعد (May) الأكثر رسمية عند تقديم العرض أو طلب الإذن."
+  },
+  {
+    "question": "I can't wash my new jacket in a washing machine. I need to take it to the ___.",
+    "options": [
+      "A) courthouse",
+      "B) dry cleaner",
+      "C) drugstore",
+      "D) jaywalking"
+    ],
+    "correct_index": 1,
+    "explanation": "التنظيف الجاف للملابس يتم في (dry cleaner)."
+  },
+  {
+    "question": "Crossing in the middle of the street where it is illegal is called ___.",
+    "options": [
+      "A) smog",
+      "B) running errands",
+      "C) jaywalking",
+      "D) dropping off"
+    ],
+    "correct_index": 2,
+    "explanation": "قطع الشارع من مكان غير مخصص يُسمى (jaywalking)."
+  },
+  {
+    "question": "Outside big cities, people most often use ___ in their directions.",
+    "options": [
+      "A) landmarks",
+      "B) maps",
+      "C) checks",
+      "D) street numbers"
+    ],
+    "correct_index": 0,
+    "explanation": "خارج المدن الكبرى يستخدم الناس المعالم البارزة (landmarks) لوصف الاتجاهات."
+  },
+  {
+    "question": "What is the correct order of the date in an American letter?",
+    "options": [
+      "A) Day, Month, Year",
+      "B) Year, Month, Day",
+      "C) Month, Day, Year",
+      "D) Month, Year, Day"
+    ],
+    "correct_index": 2,
+    "explanation": "ترتيب التاريخ في الرسالة الأمريكية هو: الشهر، اليوم، السنة (April 4, 2020)."
+  },
+  {
+    "question": "Oh no, this bag is ripping. The groceries ___ fall out. I ___ be right back.",
+    "options": [
+      "A) will / will",
+      "B) are going to / will",
+      "C) will / am going to",
+      "D) are going to / am going to"
+    ],
+    "correct_index": 1,
+    "explanation": "نستخدم (be going to) للتنبؤ المبني على دليل واضح (تمزق الكيس)، و(will) للقرار اللحظي."
+  },
+  {
+    "question": "Which tense is used for scheduled future events like train and movie times?",
+    "options": [
+      "A) Past Simple",
+      "B) Present Simple",
+      "C) Present Perfect",
+      "D) Past Continuous"
+    ],
+    "correct_index": 1,
+    "explanation": "نستخدم الحاضر البسيط للمستقبل عند الحديث عن جداول زمنية ثابتة مثل مواعيد القطارات والأفلام."
+  },
+  {
+    "question": "The train ___ London at 3:00 and ___ in Cambridge at 4:00.",
+    "options": [
+      "A) leaving / arriving",
+      "B) leaves / arrives",
+      "C) left / arrive",
+      "D) is leave / is arrive"
+    ],
+    "correct_index": 1,
+    "explanation": "الأحداث المجدولة زمنياً تُصاغ في الحاضر البسيط (leaves / arrives)."
+  },
+  {
+    "question": "Use the preposition ___ before street addresses and specific locations.",
+    "options": [
+      "A) in",
+      "B) on",
+      "C) at",
+      "D) between"
+    ],
+    "correct_index": 2,
+    "explanation": "نستخدم (at) مع عناوين الشوارع الدقيقة والأماكن المحددة."
+  },
+  {
+    "question": "The post office is ___ from the police station (opposite it).",
+    "options": [
+      "A) between",
+      "B) under",
+      "C) across",
+      "D) over"
+    ],
+    "correct_index": 2,
+    "explanation": "عبارة (across from) تعني مقابل أو في الطرف الآخر من الشارع."
+  },
+  {
+    "question": "The library is open ___ 9:30 a.m. ___ 5:00 p.m.",
+    "options": [
+      "A) at / in",
+      "B) from / to",
+      "C) on / until",
+      "D) during / after"
+    ],
+    "correct_index": 1,
+    "explanation": "نستخدم (from ... to) لتحديد بداية ونهاية فترة زمنية."
+  },
+  {
+    "question": "What does 'landlord' mean?",
+    "options": [
+      "A) A plumber",
+      "B) The owner of a rented property",
+      "C) An unfurnished apartment",
+      "D) A roommate"
+    ],
+    "correct_index": 1,
+    "explanation": "كلمة (landlord) تعني مالك العقار أو المؤجر."
+  },
+  {
+    "question": "The ___ family consists of only parents and their biological or adopted children.",
+    "options": [
+      "A) extended",
+      "B) nuclear",
+      "C) blended",
+      "D) single-parent"
+    ],
+    "correct_index": 1,
+    "explanation": "العائلة النووية/الصغيرة (nuclear family) تتألف من الأبوين والأبناء فقط."
+  },
+  {
+    "question": "A 'decade' is a period of ___.",
+    "options": [
+      "A) ten years",
+      "B) a hundred years",
+      "C) a thousand years",
+      "D) five years"
+    ],
+    "correct_index": 0,
+    "explanation": "العقد (decade) هو فترة عشر سنوات، أما الألفية (millennium) فألف سنة."
+  },
+  {
+    "question": "Which sentence has CORRECT punctuation with a dependent clause?",
+    "options": [
+      "A) When I was five we moved to Caracas.",
+      "B) When I was five, we moved to Caracas.",
+      "C) We moved to Caracas, when I was five.",
+      "D) Because my father had a new job we moved."
+    ],
+    "correct_index": 1,
+    "explanation": "إذا جاءت الجملة غير المستقلة (fragment) في البداية نضع بعدها فاصلة، وإذا جاءت في النهاية فلا نضع فاصلة."
+  },
+  {
+    "question": "For negative past simple verbs, use ___ before the base form of the main verb.",
+    "options": [
+      "A) do not",
+      "B) did not",
+      "C) was not",
+      "D) have not"
+    ],
+    "correct_index": 1,
+    "explanation": "في الماضي البسيط ننفي بـ (did not) متبوعة بالفعل المجرد."
+  },
+  {
+    "question": "Which past simple question is CORRECT?",
+    "options": [
+      "A) Did you played sports?",
+      "B) Did you cooked?",
+      "C) Did you clean your room?",
+      "D) Did you washed your clothes?"
+    ],
+    "correct_index": 2,
+    "explanation": "بعد (Did) في السؤال يأتي الفعل بصيغته المجردة بدون (ed)."
+  },
+  {
+    "question": "Which question asks about the SUBJECT (so it does NOT use 'did')?",
+    "options": [
+      "A) Who did you call?",
+      "B) Who broke my window?",
+      "C) What did you do yesterday?",
+      "D) Where did your relatives stay?"
+    ],
+    "correct_index": 1,
+    "explanation": "عندما تكون (Who) هي الفاعل في السؤال لا نستخدم (did)، بل نضع الفعل مباشرة في الماضي."
+  },
+  {
+    "question": "Which verb has the SAME form in both present and past simple?",
+    "options": [
+      "A) Send",
+      "B) Cost",
+      "C) Buy",
+      "D) Sing"
+    ],
+    "correct_index": 1,
+    "explanation": "الفعل (cost) من المجموعة التي يبقى شكلها ثابتاً في الحاضر والماضي (cost - cost)."
+  },
+  {
+    "question": "What is the past simple of 'spend'?",
+    "options": [
+      "A) spended",
+      "B) spent",
+      "C) spant",
+      "D) spend"
+    ],
+    "correct_index": 1,
+    "explanation": "بعض الأفعال المنتهية بـ (d) تتحول إلى (t) في الماضي مثل (spend -> spent)."
+  },
+  {
+    "question": "The alarm clock ___ (ring), so I got ready quickly and caught the plane.",
+    "options": [
+      "A) ringed",
+      "B) rung",
+      "C) rang",
+      "D) ring"
+    ],
+    "correct_index": 2,
+    "explanation": "الماضي البسيط من الفعل الشاذ (ring) هو (rang)."
+  },
+  {
+    "question": "What is a 'doggie bag'?",
+    "options": [
+      "A) A bag for leftover food from a restaurant",
+      "B) A credit card",
+      "C) A travel ticket",
+      "D) A souvenir from a trip"
+    ],
+    "correct_index": 0,
+    "explanation": "عبارة (doggie bag) تعني علبة لوضع بقايا الطعام في المطعم وأخذها."
+  },
+  {
+    "question": "Ancient Egyptians studied ___, the science of the sky, the sun, and the stars.",
+    "options": [
+      "A) agriculture",
+      "B) astronomy",
+      "C) architecture",
+      "D) chemistry"
+    ],
+    "correct_index": 1,
+    "explanation": "علم الفلك والنجوم والكواكب يُسمى (astronomy)."
+  },
+  {
+    "question": "Culture means ___.",
+    "options": [
+      "A) sameness",
+      "B) similarity",
+      "C) diversity",
+      "D) weapons"
+    ],
+    "correct_index": 2,
+    "explanation": "الثقافة تعني التنوع (diversity) وليس التماثل."
+  },
+  {
+    "question": "Which ordering word emphasizes that one action happened IMMEDIATELY after another?",
+    "options": [
+      "A) before",
+      "B) while",
+      "C) as soon as",
+      "D) then"
+    ],
+    "correct_index": 2,
+    "explanation": "نستخدم (as soon as) للتأكيد على أن فعلاً حدث فوراً بعد فعل آخر."
+  },
+  {
+    "question": "Which sentence uses quotation marks CORRECTLY?",
+    "options": [
+      "A) \"we are very poor,\" the woman said.",
+      "B) \"We are very poor,\" the woman said.",
+      "C) \"We are very poor\" the woman said",
+      "D) We are very poor, \"the woman said.\""
+    ],
+    "correct_index": 1,
+    "explanation": "تبدأ الكلمة الأولى داخل علامات الاقتباس بحرف كبير وتُفصل عن بقية الجملة بفاصلة."
+  },
+  {
+    "question": "What is the form of the Present Perfect tense?",
+    "options": [
+      "A) is/are + v-ing",
+      "B) has/have + verb 3 (past participle)",
+      "C) did + base verb",
+      "D) was/were + verb 3"
+    ],
+    "correct_index": 1,
+    "explanation": "يتألف الحاضر التام من (have / has) متبوعاً بالتصريف الثالث للفعل."
+  },
+  {
+    "question": "Which time expression is used with the Present Perfect (NOT Past Simple)?",
+    "options": [
+      "A) yesterday",
+      "B) last year",
+      "C) already / ever / yet",
+      "D) two days ago"
+    ],
+    "correct_index": 2,
+    "explanation": "تُستخدم كلمات مثل (already, ever, yet, just, recently) مع الحاضر التام لعدم تحديد وقت معين في الماضي."
+  },
+  {
+    "question": "I am sorry I ___ (not write) sooner, but I have not had a free moment.",
+    "options": [
+      "A) didn't wrote",
+      "B) have not written",
+      "C) haven't wrote",
+      "D) am not writing"
+    ],
+    "correct_index": 1,
+    "explanation": "التصريف الثالث للفعل (write) هو (written)، فنقول (have not written)."
+  },
+  {
+    "question": "Choose the correct question for the answer 'Twice.':",
+    "options": [
+      "A) How much money have you spent?",
+      "B) How many times have you been here?",
+      "C) Where have you been?",
+      "D) Why have you come here?"
+    ],
+    "correct_index": 1,
+    "explanation": "للسؤال عن عدد المرات نستخدم (How many times)."
+  },
+  {
+    "question": "I have ___ (take) many photos to show you.",
+    "options": [
+      "A) took",
+      "B) take",
+      "C) taken",
+      "D) taking"
+    ],
+    "correct_index": 2,
+    "explanation": "التصريف الثالث من الفعل الشاذ (take) هو (taken)."
+  },
+  {
+    "question": "A lazy person who loves watching TV and eating all the time is a ___.",
+    "options": [
+      "A) witness",
+      "B) couch potato",
+      "C) passenger",
+      "D) detective"
+    ],
+    "correct_index": 1,
+    "explanation": "مصطلح (couch potato) يصف الشخص الكسول الذي يكثر من مشاهدة التلفاز."
+  },
+  {
+    "question": "Which phrase is used to DISAGREE politely?",
+    "options": [
+      "A) I feel the same way.",
+      "B) That's a good point.",
+      "C) I don't feel the same way.",
+      "D) You are right."
+    ],
+    "correct_index": 2,
+    "explanation": "نستخدم (I don't feel the same way.) للتعبير عن عدم الموافقة بأسلوب مهذب."
+  },
+  {
+    "question": "The story was really 'suspenseful'. This means ___.",
+    "options": [
+      "A) boring",
+      "B) it keeps you watching",
+      "C) very old",
+      "D) funny"
+    ],
+    "correct_index": 1,
+    "explanation": "كلمة (suspenseful) تعني مشوقة وتجعلك تتابع المشاهدة باهتمام."
+  },
+  {
+    "question": "Which movie title is capitalized CORRECTLY?",
+    "options": [
+      "A) anna And the king",
+      "B) Anna and the King",
+      "C) Anna And The King",
+      "D) anna and the King"
+    ],
+    "correct_index": 1,
+    "explanation": "نكتب الكلمات المهمة في العناوين بحرف كبير، ولا نكبر الكلمات القصيرة مثل (and, the) إلا في بداية العنوان."
+  },
+  {
+    "question": "When describing TWO opposite adjectives, we connect them with ___.",
+    "options": [
+      "A) a comma only",
+      "B) but",
+      "C) so",
+      "D) because"
+    ],
+    "correct_index": 1,
+    "explanation": "نربط الصفتين المتعاكستين بالمعنى بكلمة (but)، مثل: (evil but loyal)."
+  },
+  {
+    "question": "Which tense is used in the 'historical present' to summarize movie plots?",
+    "options": [
+      "A) Present tense",
+      "B) Past tense",
+      "C) Future tense",
+      "D) Present perfect"
+    ],
+    "correct_index": 0,
+    "explanation": "نستخدم الحاضر القصصي (historical present) لتلخيص أحداث الأفلام والقصص."
+  },
+  {
+    "question": "I ___ (watch) the news at 6:00 last night.",
+    "options": [
+      "A) watched",
+      "B) was watching",
+      "C) am watching",
+      "D) have watched"
+    ],
+    "correct_index": 1,
+    "explanation": "نستخدم الماضي المستمر لوصف فعل كان مستمراً في وقت محدد في الماضي (at 6:00 last night)."
+  },
+  {
+    "question": "I was reading a magazine ___ my friends arrived.",
+    "options": [
+      "A) while",
+      "B) when",
+      "C) because",
+      "D) so"
+    ],
+    "correct_index": 1,
+    "explanation": "تأتي (when) قبل جملة الماضي البسيط (arrived) الذي قاطع الفعل المستمر."
+  },
+  {
+    "question": "The telephone rang ___ we were watching the last scene of the movie.",
+    "options": [
+      "A) when",
+      "B) while",
+      "C) then",
+      "D) but"
+    ],
+    "correct_index": 1,
+    "explanation": "تأتي (while) قبل جملة الماضي المستمر (were watching)."
+  },
+  {
+    "question": "Choose the correct verbs: 'I called you at 11:00. ___ you ___ the newspaper then?'",
+    "options": [
+      "A) Did / read",
+      "B) Were / reading",
+      "C) Are / reading",
+      "D) Was / read"
+    ],
+    "correct_index": 1,
+    "explanation": "السؤال عن نشاط كان مستمراً في نقطة زمنية محددة بالماضي يكون بالماضي المستمر (Were you reading)."
+  },
+  {
+    "question": "I discussed that topic with my roommate in the 'dormitory'. What does 'dormitory' mean?",
+    "options": [
+      "A) student library",
+      "B) student housing",
+      "C) student cafeteria",
+      "D) student classroom"
+    ],
+    "correct_index": 1,
+    "explanation": "كلمة (dormitory) تعني السكن الجامعي للطلاب."
+  },
+  {
+    "question": "She 'found out' he was a liar. 'Found out' means ___.",
+    "options": [
+      "A) forgot",
+      "B) discovered",
+      "C) remembered",
+      "D) hoped"
+    ],
+    "correct_index": 1,
+    "explanation": "الفعل المركب (find out) يعني يكتشف."
+  },
+  {
+    "question": "Which linking expression adds facts that prove the previous sentence is true?",
+    "options": [
+      "A) However",
+      "B) In fact",
+      "C) But",
+      "D) Unless"
+    ],
+    "correct_index": 1,
+    "explanation": "نستخدم (In fact,) لإعطاء حقائق تؤكد صحة الجملة السابقة، بينما (However,) للمعلومة المعاكسة."
+  },
+  {
+    "question": "They have been married ___ January.",
+    "options": [
+      "A) for",
+      "B) since",
+      "C) all",
+      "D) always"
+    ],
+    "correct_index": 1,
+    "explanation": "نستخدم (since) مع نقطة بداية الزمن في الماضي مثل (January)."
+  },
+  {
+    "question": "We have talked about traveling ___ years.",
+    "options": [
+      "A) since",
+      "B) for",
+      "C) all",
+      "D) always"
+    ],
+    "correct_index": 1,
+    "explanation": "نستخدم (for) مع المدة الزمنية الكاملة مثل (years / three weeks / an hour)."
+  },
+  {
+    "question": "In a sentence with a 'since' clause, the main clause is Present Perfect and the 'since' clause is usually ___.",
+    "options": [
+      "A) Present Continuous",
+      "B) Simple Past",
+      "C) Future with will",
+      "D) Present Simple"
+    ],
+    "correct_index": 1,
+    "explanation": "الجملة التي تأتي بعد (since) تكون في الماضي البسيط، والجملة الرئيسية في الحاضر التام أو التام المستمر."
+  },
+  {
+    "question": "Which question is frequently used with the Present Perfect Continuous?",
+    "options": [
+      "A) How long...?",
+      "B) When...?",
+      "C) What time yesterday...?",
+      "D) Did you...?"
+    ],
+    "correct_index": 0,
+    "explanation": "نستخدم (How long) للسؤال عن مدة استمرار الفعل في الحاضر التام المستمر."
+  },
+  {
+    "question": "Which sentence is CORRECT?",
+    "options": [
+      "A) I have been knowing him for six years.",
+      "B) I have known him for six years.",
+      "C) I know him since six years.",
+      "D) I knew him since six years."
+    ],
+    "correct_index": 1,
+    "explanation": "أفعال الحالة مثل (know) لا تُستخدم في الصيغة المستمرة، لذا نستخدم الحاضر التام البسيط (have known)."
+  },
+  {
+    "question": "With verbs like 'live', 'work', and 'study', how do Present Perfect and Present Perfect Continuous compare?",
+    "options": [
+      "A) They have completely opposite meanings.",
+      "B) Either can be used with little or no difference in meaning.",
+      "C) Only Present Perfect Continuous is allowed.",
+      "D) Neither can be used with 'since'."
+    ],
+    "correct_index": 1,
+    "explanation": "مع أفعال مثل (live, work, study) يمكن استخدام الحاضر التام أو التام المستمر دون فرق يُذكر في المعنى."
+  },
+  {
+    "question": "My boyfriend has ___ (act) strange lately.",
+    "options": [
+      "A) acted",
+      "B) been acting",
+      "C) acting",
+      "D) act"
+    ],
+    "correct_index": 1,
+    "explanation": "مع كلمة (lately) والتأكيد على الاستمرار مؤخراً نستخدم الحاضر التام المستمر (has been acting)."
+  },
+  {
+    "question": "The 'inhabitants' of parts of France held a festival at the beginning of winter. 'Inhabitants' means ___.",
+    "options": [
+      "A) people who live there",
+      "B) tourists",
+      "C) soldiers",
+      "D) witches"
+    ],
+    "correct_index": 0,
+    "explanation": "كلمة (inhabitants) تعني السكان المحليين."
+  },
+  {
+    "question": "Families get together at the graves of their relatives in ___, where they light candles.",
+    "options": [
+      "A) parades",
+      "B) cemeteries",
+      "C) costumes",
+      "D) fireworks"
+    ],
+    "correct_index": 1,
+    "explanation": "المقابر هي (cemeteries)."
+  },
+  {
+    "question": "Which phrase is used to politely REFUSE an invitation?",
+    "options": [
+      "A) I'd love to.",
+      "B) I'd be delighted to.",
+      "C) I'd love to, but I cannot.",
+      "D) That sounds great!"
+    ],
+    "correct_index": 2,
+    "explanation": "نستخدم (I'd love to, but I cannot.) لرفض الدعوة بلباقة."
+  },
+  {
+    "question": "Which word is used to add information like 'In addition to'?",
+    "options": [
+      "A) Besides",
+      "B) However",
+      "C) Because",
+      "D) Although"
+    ],
+    "correct_index": 0,
+    "explanation": "تُستخدم (Besides) لإضافة معلومات أخرى مثل (In addition to)."
+  },
+  {
+    "question": "In a nonrestrictive relative clause (extra information with commas), use ___ instead of 'that'.",
+    "options": [
+      "A) who",
+      "B) which",
+      "C) when",
+      "D) where"
+    ],
+    "correct_index": 1,
+    "explanation": "في جمل الوصل غير المحددة المفصولة بفواصل، نستخدم (which) للأشياء ولا نستخدم (that)."
+  },
+  {
+    "question": "Which relative clause sentence is punctuated CORRECTLY?",
+    "options": [
+      "A) Thanksgiving which falls in November is a time for families.",
+      "B) Thanksgiving, which falls in November, is a time for families.",
+      "C) Thanksgiving, that falls in November, is a time for families.",
+      "D) Thanksgiving which, falls in November is a time for families."
+    ],
+    "correct_index": 1,
+    "explanation": "نضع فاصلتين قبل وبعد جملة الوصل غير المحددة ونستخدم (which)."
+  },
+  {
+    "question": "Rewrite with a gerund subject: 'It is fun to make a birthday cake.'",
+    "options": [
+      "A) Make a birthday cake is fun.",
+      "B) Making a birthday cake is fun.",
+      "C) To making a birthday cake is fun.",
+      "D) Made a birthday cake is fun."
+    ],
+    "correct_index": 1,
+    "explanation": "نحول المصدر (to make) إلى اسم فعل (gerund) ليصبح فاعلاً في بداية الجملة (Making a birthday cake is fun.)."
+  },
+  {
+    "question": "In some Latin cultures, children avoid ___ directly in the eyes of their elders.",
+    "options": [
+      "A) looking",
+      "B) to look",
+      "C) both a & b",
+      "D) look"
+    ],
+    "correct_index": 0,
+    "explanation": "الفعل (avoid) يتبعه دائماً (gerund / v-ing)."
+  },
+  {
+    "question": "In Russia, people risk ___ a cook if they do not have a second helping of food.",
+    "options": [
+      "A) insulting",
+      "B) to insult",
+      "C) both a & b",
+      "D) insult"
+    ],
+    "correct_index": 0,
+    "explanation": "الفعل (risk) يتبعه دائماً (v-ing)."
+  },
+  {
+    "question": "In Spain, many people prefer ___ dinner after 8:00.",
+    "options": [
+      "A) having",
+      "B) to have",
+      "C) both a & b",
+      "D) have"
+    ],
+    "correct_index": 2,
+    "explanation": "الفعل (prefer) يقبل كل من (gerund) و(to + infinitive) بنفس المعنى."
+  },
+  {
+    "question": "There are some 'controversial' issues in science. 'Controversial' means ___.",
+    "options": [
+      "A) simple",
+      "B) full of questions / debate",
+      "C) great",
+      "D) old"
+    ],
+    "correct_index": 1,
+    "explanation": "القضايا الإشكالية/الجدلية (controversial) هي التي تثير الكثير من التساؤلات والنقاش."
+  },
+  {
+    "question": "When you go 'live', your video is ___.",
+    "options": [
+      "A) pre-recorded",
+      "B) not pre-recorded",
+      "C) deleted",
+      "D) digitized"
+    ],
+    "correct_index": 1,
+    "explanation": "البث المباشر (live) يعني أن الفيديو ليس مسجلاً مسبقاً."
+  },
+  {
+    "question": "Google is the most famous 'search engine', which ___.",
+    "options": [
+      "A) helps you upload anything",
+      "B) helps you find what you want",
+      "C) censors the internet",
+      "D) replaces servers"
+    ],
+    "correct_index": 1,
+    "explanation": "محرك البحث (search engine) يساعدك في العثور على ما تبحث عنه."
+  },
+  {
+    "question": "To give a polite opinion or suggestion, use ___ instead of 'must'.",
+    "options": [
+      "A) should / need to / it would be better if",
+      "B) have got to",
+      "C) must not",
+      "D) do not"
+    ],
+    "correct_index": 0,
+    "explanation": "لتقديم رأي أو اقتراح بأسلوب لبق نستخدم (should / need to / why don't / it would be better if) بدلاً من (must)."
+  },
+  {
+    "question": "It would be better if the Internet ___ messages for racist language.",
+    "options": [
+      "A) censor",
+      "B) censored",
+      "C) censoring",
+      "D) will censor"
+    ],
+    "correct_index": 1,
+    "explanation": "بعد تركيب (It would be better if) نستخدم الفعل في صيغة الماضي."
+  },
+  {
+    "question": "Which sentence is in the PASSIVE voice?",
+    "options": [
+      "A) Technology is changing our lives.",
+      "B) Many people own cellular phones.",
+      "C) Documents are sent by fax machines every day.",
+      "D) Fax machines send documents every day."
+    ],
+    "correct_index": 2,
+    "explanation": "الجملة (Documents are sent by fax machines) تركز على المفعول به وتستخدم (are + verb 3)."
+  },
+  {
+    "question": "What is the form of the Simple Past Passive?",
+    "options": [
+      "A) Object + is/am/are + verb 3",
+      "B) Object + was/were + verb 3",
+      "C) Subject + did + verb 1",
+      "D) Object + have/has + verb 3"
+    ],
+    "correct_index": 1,
+    "explanation": "صيغة المبني للمجهول في الماضي البسيط هي (Object + was/were + verb 3)."
+  },
+  {
+    "question": "The electric telegraph ___ (invent) by Samuel Morse in the 1830s.",
+    "options": [
+      "A) invented",
+      "B) was invented",
+      "C) is invented",
+      "D) were invented"
+    ],
+    "correct_index": 1,
+    "explanation": "المفعول به مفرد (telegraph) والزمن في الماضي، لذا نستخدم (was invented)."
+  },
+  {
+    "question": "Today, the Internet ___ (use) to send millions of messages each day.",
+    "options": [
+      "A) uses",
+      "B) was used",
+      "C) is used",
+      "D) are used"
+    ],
+    "correct_index": 2,
+    "explanation": "مع (Today) والفاعل المفرد المبني للمجهول نستخدم الحاضر البسيط المبني للمجهول (is used)."
+  },
+  {
+    "question": "When do we use the passive voice?",
+    "options": [
+      "A) When the doer is unknown, obvious, or less important than the action",
+      "B) Only when the sentence has no object",
+      "C) Only in informal speech",
+      "D) When we want to emphasize the person who did the action"
+    ],
+    "correct_index": 0,
+    "explanation": "نستخدم المبني للمجهول عندما يكون الفاعل غير معروف أو واضحاً أو نريد التركيز على الفعل نفسه."
+  }
+]

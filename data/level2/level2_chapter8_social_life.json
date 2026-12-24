@@ -1,0 +1,112 @@
+[
+  {
+    "question": "I discussed that topic with my roommate in the 'dormitory'. What does 'dormitory' mean?",
+    "options": [
+      "A) student library",
+      "B) student housing",
+      "C) student cafeteria",
+      "D) student classroom"
+    ],
+    "correct_index": 1,
+    "explanation": "كلمة (dormitory) تعني السكن الجامعي للطلاب."
+  },
+  {
+    "question": "She 'found out' he was a liar. 'Found out' means ___.",
+    "options": [
+      "A) forgot",
+      "B) discovered",
+      "C) remembered",
+      "D) hoped"
+    ],
+    "correct_index": 1,
+    "explanation": "الفعل المركب (find out) يعني يكتشف."
+  },
+  {
+    "question": "Which linking expression adds facts that prove the previous sentence is true?",
+    "options": [
+      "A) However",
+      "B) In fact",
+      "C) But",
+      "D) Unless"
+    ],
+    "correct_index": 1,
+    "explanation": "نستخدم (In fact,) لإعطاء حقائق تؤكد صحة الجملة السابقة، بينما (However,) للمعلومة المعاكسة."
+  },
+  {
+    "question": "They have been married ___ January.",
+    "options": [
+      "A) for",
+      "B) since",
+      "C) all",
+      "D) always"
+    ],
+    "correct_index": 1,
+    "explanation": "نستخدم (since) مع نقطة بداية الزمن في الماضي مثل (January)."
+  },
+  {
+    "question": "We have talked about traveling ___ years.",
+    "options": [
+      "A) since",
+      "B) for",
+      "C) all",
+      "D) always"
+    ],
+    "correct_index": 1,
+    "explanation": "نستخدم (for) مع المدة الزمنية الكاملة مثل (years / three weeks / an hour)."
+  },
+  {
+    "question": "In a sentence with a 'since' clause, the main clause is Present Perfect and the 'since' clause is usually ___.",
+    "options": [
+      "A) Present Continuous",
+      "B) Simple Past",
+      "C) Future with will",
+      "D) Present Simple"
+    ],
+    "correct_index": 1,
+    "explanation": "الجملة التي تأتي بعد (since) تكون في الماضي البسيط، والجملة الرئيسية في الحاضر التام أو التام المستمر."
+  },
+  {
+    "question": "Which question is frequently used with the Present Perfect Continuous?",
+    "options": [
+      "A) How long...?",
+      "B) When...?",
+      "C) What time yesterday...?",
+      "D) Did you...?"
+    ],
+    "correct_index": 0,
+    "explanation": "نستخدم (How long) للسؤال عن مدة استمرار الفعل في الحاضر التام المستمر."
+  },
+  {
+    "question": "Which sentence is CORRECT?",
+    "options": [
+      "A) I have been knowing him for six years.",
+      "B) I have known him for six years.",
+      "C) I know him since six years.",
+      "D) I knew him since six years."
+    ],
+    "correct_index": 1,
+    "explanation": "أفعال الحالة مثل (know) لا تُستخدم في الصيغة المستمرة، لذا نستخدم الحاضر التام البسيط (have known)."
+  },
+  {
+    "question": "With verbs like 'live', 'work', and 'study', how do Present Perfect and Present Perfect Continuous compare?",
+    "options": [
+      "A) They have completely opposite meanings.",
+      "B) Either can be used with little or no difference in meaning.",
+      "C) Only Present Perfect Continuous is allowed.",
+      "D) Neither can be used with 'since'."
+    ],
+    "correct_index": 1,
+    "explanation": "مع أفعال مثل (live, work, study) يمكن استخدام الحاضر التام أو التام المستمر دون فرق يُذكر في المعنى."
+  },
+  {
+    "question": "My boyfriend has ___ (act) strange lately.",
+    "options": [
+      "A) acted",
+      "B) been acting",
+      "C) acting",
+      "D) act"
+    ],
+    "correct_index": 1,
+    "explanation": "مع كلمة (lately) والتأكيد على الاستمرار مؤخراً نستخدم الحاضر التام المستمر (has been acting)."
+  }
+]

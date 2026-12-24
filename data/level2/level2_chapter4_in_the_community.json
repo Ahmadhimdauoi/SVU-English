@@ -1,0 +1,112 @@
+[
+  {
+    "question": "I can't wash my new jacket in a washing machine. I need to take it to the ___.",
+    "options": [
+      "A) courthouse",
+      "B) dry cleaner",
+      "C) drugstore",
+      "D) jaywalking"
+    ],
+    "correct_index": 1,
+    "explanation": "التنظيف الجاف للملابس يتم في (dry cleaner)."
+  },
+  {
+    "question": "Crossing in the middle of the street where it is illegal is called ___.",
+    "options": [
+      "A) smog",
+      "B) running errands",
+      "C) jaywalking",
+      "D) dropping off"
+    ],
+    "correct_index": 2,
+    "explanation": "قطع الشارع من مكان غير مخصص يُسمى (jaywalking)."
+  },
+  {
+    "question": "Outside big cities, people most often use ___ in their directions.",
+    "options": [
+      "A) landmarks",
+      "B) maps",
+      "C) checks",
+      "D) street numbers"
+    ],
+    "correct_index": 0,
+    "explanation": "خارج المدن الكبرى يستخدم الناس المعالم البارزة (landmarks) لوصف الاتجاهات."
+  },
+  {
+    "question": "What is the correct order of the date in an American letter?",
+    "options": [
+      "A) Day, Month, Year",
+      "B) Year, Month, Day",
+      "C) Month, Day, Year",
+      "D) Month, Year, Day"
+    ],
+    "correct_index": 2,
+    "explanation": "ترتيب التاريخ في الرسالة الأمريكية هو: الشهر، اليوم، السنة (April 4, 2020)."
+  },
+  {
+    "question": "Oh no, this bag is ripping. The groceries ___ fall out. I ___ be right back.",
+    "options": [
+      "A) will / will",
+      "B) are going to / will",
+      "C) will / am going to",
+      "D) are going to / am going to"
+    ],
+    "correct_index": 1,
+    "explanation": "نستخدم (be going to) للتنبؤ المبني على دليل واضح (تمزق الكيس)، و(will) للقرار اللحظي."
+  },
+  {
+    "question": "Which tense is used for scheduled future events like train and movie times?",
+    "options": [
+      "A) Past Simple",
+      "B) Present Simple",
+      "C) Present Perfect",
+      "D) Past Continuous"
+    ],
+    "correct_index": 1,
+    "explanation": "نستخدم الحاضر البسيط للمستقبل عند الحديث عن جداول زمنية ثابتة مثل مواعيد القطارات والأفلام."
+  },
+  {
+    "question": "The train ___ London at 3:00 and ___ in Cambridge at 4:00.",
+    "options": [
+      "A) leaving / arriving",
+      "B) leaves / arrives",
+      "C) left / arrive",
+      "D) is leave / is arrive"
+    ],
+    "correct_index": 1,
+    "explanation": "الأحداث المجدولة زمنياً تُصاغ في الحاضر البسيط (leaves / arrives)."
+  },
+  {
+    "question": "Use the preposition ___ before street addresses and specific locations.",
+    "options": [
+      "A) in",
+      "B) on",
+      "C) at",
+      "D) between"
+    ],
+    "correct_index": 2,
+    "explanation": "نستخدم (at) مع عناوين الشوارع الدقيقة والأماكن المحددة."
+  },
+  {
+    "question": "The post office is ___ from the police station (opposite it).",
+    "options": [
+      "A) between",
+      "B) under",
+      "C) across",
+      "D) over"
+    ],
+    "correct_index": 2,
+    "explanation": "عبارة (across from) تعني مقابل أو في الطرف الآخر من الشارع."
+  },
+  {
+    "question": "The library is open ___ 9:30 a.m. ___ 5:00 p.m.",
+    "options": [
+      "A) at / in",
+      "B) from / to",
+      "C) on / until",
+      "D) during / after"
+    ],
+    "correct_index": 1,
+    "explanation": "نستخدم (from ... to) لتحديد بداية ونهاية فترة زمنية."
+  }
+]

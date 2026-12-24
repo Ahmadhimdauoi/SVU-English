@@ -1,0 +1,5046 @@
+{
+  "level": 3,
+  "title": "Level 3 All Chapters MCQs (Merged + Grammar Bank)",
+  "total_questions": 311,
+  "added_from_grammar_bank": 30,
+  "chapters_summary": [
+    {
+      "chapter": 1,
+      "title": "Writing Skills and Future Tenses",
+      "count": 28,
+      "added_from_grammar_bank": 3
+    },
+    {
+      "chapter": 2,
+      "title": "Modals, Faulty Reasoning and Advice",
+      "count": 30,
+      "added_from_grammar_bank": 3
+    },
+    {
+      "chapter": 3,
+      "title": "Perfect Tenses and Demonstratives",
+      "count": 36,
+      "added_from_grammar_bank": 3
+    },
+    {
+      "chapter": 4,
+      "title": "Past Perfect and Phrasal Verbs",
+      "count": 25,
+      "added_from_grammar_bank": 3
+    },
+    {
+      "chapter": 5,
+      "title": "Relative Clauses, Time and Condition",
+      "count": 36,
+      "added_from_grammar_bank": 3
+    },
+    {
+      "chapter": 6,
+      "title": "Comparisons and Contrasts",
+      "count": 40,
+      "added_from_grammar_bank": 3
+    },
+    {
+      "chapter": 7,
+      "title": "The Passive Voice",
+      "count": 28,
+      "added_from_grammar_bank": 3
+    },
+    {
+      "chapter": 8,
+      "title": "Quotations, Generalizations and Adjective Clauses",
+      "count": 32,
+      "added_from_grammar_bank": 3
+    },
+    {
+      "chapter": 9,
+      "title": "Headlines, Gerunds, Infinitives and Causatives",
+      "count": 28,
+      "added_from_grammar_bank": 3
+    },
+    {
+      "chapter": 10,
+      "title": "Transitions, Conditionals and Perfect Modals",
+      "count": 28,
+      "added_from_grammar_bank": 3
+    }
+  ],
+  "questions": [
+    {
+      "id": "L3-CH1-01",
+      "level": 3,
+      "chapter": 1,
+      "chapter_title": "Writing Skills and Future Tenses",
+      "type": "grammar",
+      "question": "___ the exam was difficult, many students studied all night.",
+      "options": [
+        "A) Because",
+        "B) Because of",
+        "C) Therefore",
+        "D) Also"
+      ],
+      "correct_index": 0,
+      "explanation": "بعد الفراغ جملة كاملة (the exam was difficult) فنستخدم Because."
+    },
+    {
+      "id": "L3-CH1-02",
+      "level": 3,
+      "chapter": 1,
+      "chapter_title": "Writing Skills and Future Tenses",
+      "type": "grammar",
+      "question": "___ the rain, we stayed home.",
+      "options": [
+        "A) Because",
+        "B) Because of",
+        "C) So",
+        "D) Finally"
+      ],
+      "correct_index": 1,
+      "explanation": "بعد الفراغ اسم فقط (the rain) فنستخدم Because of."
+    },
+    {
+      "id": "L3-CH1-03",
+      "level": 3,
+      "chapter": 1,
+      "chapter_title": "Writing Skills and Future Tenses",
+      "type": "grammar",
+      "question": "Students study hard ___ they want to succeed.",
+      "options": [
+        "A) because",
+        "B) because of",
+        "C) therefore",
+        "D) also"
+      ],
+      "correct_index": 0,
+      "explanation": "بعد الفراغ جملة كاملة (they want to succeed) فنستخدم because بدون فاصلة لأنها في المنتصف."
+    },
+    {
+      "id": "L3-CH1-04",
+      "level": 3,
+      "chapter": 1,
+      "chapter_title": "Writing Skills and Future Tenses",
+      "type": "grammar",
+      "question": "The school is large. ___, it has many facilities.",
+      "options": [
+        "A) Therefore",
+        "B) Because",
+        "C) Because of",
+        "D) Also"
+      ],
+      "correct_index": 0,
+      "explanation": "Therefore تعبّر عن النتيجة وتأتي بعد نقطة أو فاصلة منقوطة وبعدها فاصلة."
+    },
+    {
+      "id": "L3-CH1-05",
+      "level": 3,
+      "chapter": 1,
+      "chapter_title": "Writing Skills and Future Tenses",
+      "type": "grammar",
+      "question": "Which sentence is correct?",
+      "options": [
+        "A) The library is closed so, I will study at home.",
+        "B) The library is closed, so I will study at home.",
+        "C) The library is closed so I, will study at home.",
+        "D) The library is closed. so I will study at home."
+      ],
+      "correct_index": 1,
+      "explanation": "الفاصلة تأتي قبل كلمة النتيجة so."
+    },
+    {
+      "id": "L3-CH1-06",
+      "level": 3,
+      "chapter": 1,
+      "chapter_title": "Writing Skills and Future Tenses",
+      "type": "grammar",
+      "question": "Studying abroad is exciting. ___, it helps you learn a new language.",
+      "options": [
+        "A) In addition",
+        "B) Because",
+        "C) Because of",
+        "D) Always"
+      ],
+      "correct_index": 0,
+      "explanation": "نستخدم In addition, لإضافة فكرة جديدة في بداية الجملة الثانية وبعدها فاصلة."
+    },
+    {
+      "id": "L3-CH1-07",
+      "level": 3,
+      "chapter": 1,
+      "chapter_title": "Writing Skills and Future Tenses",
+      "type": "grammar",
+      "question": "Which sentence is better in academic writing (avoiding overgeneralization)?",
+      "options": [
+        "A) Teenagers are always irresponsible.",
+        "B) Teenagers are often irresponsible.",
+        "C) Teenagers are never responsible.",
+        "D) All teenagers are irresponsible."
+      ],
+      "correct_index": 1,
+      "explanation": "في الكتابة الأكاديمية نتجنب الكلمات المطلقة مثل always وall وnever، ونستخدم often أو usually."
+    },
+    {
+      "id": "L3-CH1-08",
+      "level": 3,
+      "chapter": 1,
+      "chapter_title": "Writing Skills and Future Tenses",
+      "type": "grammar",
+      "question": "I ___ study tonight. (a plan)",
+      "options": [
+        "A) am going to",
+        "B) will going to",
+        "C) am go to",
+        "D) going to"
+      ],
+      "correct_index": 0,
+      "explanation": "للخطط والنوايا الجاهزة نستخدم am/is/are going to + الفعل الأصلي."
+    },
+    {
+      "id": "L3-CH1-09",
+      "level": 3,
+      "chapter": 1,
+      "chapter_title": "Writing Skills and Future Tenses",
+      "type": "grammar",
+      "question": "At this time tomorrow, I ___ a test.",
+      "options": [
+        "A) will be taking",
+        "B) will be take",
+        "C) will taking",
+        "D) am taken"
+      ],
+      "correct_index": 0,
+      "explanation": "نستخدم المستقبل المستمر (will be + verb-ing) لحدث سيكون جارياً في وقت محدد بالمستقبل."
+    },
+    {
+      "id": "L3-CH1-10",
+      "level": 3,
+      "chapter": 1,
+      "chapter_title": "Writing Skills and Future Tenses",
+      "type": "grammar",
+      "question": "The students are going to visit the museum. Which is the correct subject question?",
+      "options": [
+        "A) Who is going to visit the museum?",
+        "B) Who are going to visit the museum?",
+        "C) What are going to visit the museum?",
+        "D) Who do going to visit the museum?"
+      ],
+      "correct_index": 0,
+      "explanation": "في سؤال الفاعل باستخدام Who نستخدم الفعل المساعد المفرد (is) دائماً حتى لو كان الجواب جمعاً."
+    },
+    {
+      "id": "L3-CH1-11",
+      "level": 3,
+      "chapter": 1,
+      "chapter_title": "Writing Skills and Future Tenses",
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Tuition",
+      "options": [
+        "A) salary",
+        "B) fees",
+        "C) exam",
+        "D) scholarship"
+      ],
+      "correct_index": 1,
+      "explanation": "الرسوم الدراسية = fees"
+    },
+    {
+      "id": "L3-CH1-12",
+      "level": 3,
+      "chapter": 1,
+      "chapter_title": "Writing Skills and Future Tenses",
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: A vocational school",
+      "options": [
+        "A) a trade school",
+        "B) a law school",
+        "C) a nursery",
+        "D) a boarding school"
+      ],
+      "correct_index": 0,
+      "explanation": "مدرسة مهنية = a trade school"
+    },
+    {
+      "id": "L3-CH1-13",
+      "level": 3,
+      "chapter": 1,
+      "chapter_title": "Writing Skills and Future Tenses",
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Agriculture",
+      "options": [
+        "A) fishing",
+        "B) mining",
+        "C) banking",
+        "D) farming"
+      ],
+      "correct_index": 3,
+      "explanation": "الزراعة = farming"
+    },
+    {
+      "id": "L3-CH1-14",
+      "level": 3,
+      "chapter": 1,
+      "chapter_title": "Writing Skills and Future Tenses",
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: A primary school",
+      "options": [
+        "A) a high school",
+        "B) a university",
+        "C) an elementary school",
+        "D) a night school"
+      ],
+      "correct_index": 2,
+      "explanation": "مدرسة ابتدائية = an elementary school"
+    },
+    {
+      "id": "L3-CH1-15",
+      "level": 3,
+      "chapter": 1,
+      "chapter_title": "Writing Skills and Future Tenses",
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Status",
+      "options": [
+        "A) habit",
+        "B) standing",
+        "C) debt",
+        "D) mood"
+      ],
+      "correct_index": 1,
+      "explanation": "مكانة اجتماعية = standing"
+    },
+    {
+      "id": "L3-CH1-16",
+      "level": 3,
+      "chapter": 1,
+      "chapter_title": "Writing Skills and Future Tenses",
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Discipline",
+      "options": [
+        "A) self-control",
+        "B) laziness",
+        "C) noise",
+        "D) luck"
+      ],
+      "correct_index": 0,
+      "explanation": "الانضباط = self-control"
+    },
+    {
+      "id": "L3-CH1-17",
+      "level": 3,
+      "chapter": 1,
+      "chapter_title": "Writing Skills and Future Tenses",
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Reflect",
+      "options": [
+        "A) forget",
+        "B) hurry",
+        "C) argue",
+        "D) think about"
+      ],
+      "correct_index": 3,
+      "explanation": "يفكر بـ / يعكس = think about"
+    },
+    {
+      "id": "L3-CH1-18",
+      "level": 3,
+      "chapter": 1,
+      "chapter_title": "Writing Skills and Future Tenses",
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Relevance",
+      "options": [
+        "A) distance",
+        "B) delay",
+        "C) connection",
+        "D) danger"
+      ],
+      "correct_index": 2,
+      "explanation": "الارتباط والملاءمة = connection"
+    },
+    {
+      "id": "L3-CH1-19",
+      "level": 3,
+      "chapter": 1,
+      "chapter_title": "Writing Skills and Future Tenses",
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: A statistic",
+      "options": [
+        "A) a story",
+        "B) a figure",
+        "C) a rumor",
+        "D) a rule"
+      ],
+      "correct_index": 1,
+      "explanation": "إحصائية = a figure"
+    },
+    {
+      "id": "L3-CH1-20",
+      "level": 3,
+      "chapter": 1,
+      "chapter_title": "Writing Skills and Future Tenses",
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Startled",
+      "options": [
+        "A) frightened",
+        "B) amused",
+        "C) bored",
+        "D) relaxed"
+      ],
+      "correct_index": 0,
+      "explanation": "مرتعب / جفل = frightened"
+    },
+    {
+      "id": "L3-CH1-21",
+      "level": 3,
+      "chapter": 1,
+      "chapter_title": "Writing Skills and Future Tenses",
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Afford",
+      "options": [
+        "A) sell",
+        "B) hide",
+        "C) owe",
+        "D) pay for"
+      ],
+      "correct_index": 3,
+      "explanation": "يحتمل تكلفة = pay for"
+    },
+    {
+      "id": "L3-CH1-22",
+      "level": 3,
+      "chapter": 1,
+      "chapter_title": "Writing Skills and Future Tenses",
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Determine",
+      "options": [
+        "A) doubt",
+        "B) ignore",
+        "C) decide",
+        "D) delay"
+      ],
+      "correct_index": 2,
+      "explanation": "يقرر ويحسم = decide"
+    },
+    {
+      "id": "L3-CH1-23",
+      "level": 3,
+      "chapter": 1,
+      "chapter_title": "Writing Skills and Future Tenses",
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Egalitarian",
+      "options": [
+        "A) strict",
+        "B) equal",
+        "C) wealthy",
+        "D) ancient"
+      ],
+      "correct_index": 1,
+      "explanation": "قائم على المساواة = equal"
+    },
+    {
+      "id": "L3-CH1-24",
+      "level": 3,
+      "chapter": 1,
+      "chapter_title": "Writing Skills and Future Tenses",
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Identical",
+      "options": [
+        "A) the same",
+        "B) opposite",
+        "C) unusual",
+        "D) partial"
+      ],
+      "correct_index": 0,
+      "explanation": "متطابق = the same"
+    },
+    {
+      "id": "L3-CH1-25",
+      "level": 3,
+      "chapter": 1,
+      "chapter_title": "Writing Skills and Future Tenses",
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Rural",
+      "options": [
+        "A) urban",
+        "B) crowded",
+        "C) industrial",
+        "D) country"
+      ],
+      "correct_index": 3,
+      "explanation": "ريفي = country"
+    },
+    {
+      "level": 3,
+      "chapter": 1,
+      "chapter_title": "Writing Skills and Future Tenses",
+      "type": "grammar_bank",
+      "question": "Identify the error: 'Because of the exam was difficult, many students failed.'",
+      "options": [
+        "A) Because of",
+        "B) the exam",
+        "C) was difficult",
+        "D) many students failed"
+      ],
+      "correct_index": 0,
+      "explanation": "Because of يُتبع باسم أو عبارة اسمية وليس بجملة كاملة (subject + verb).",
+      "id": "L3-CH1-26"
+    },
+    {
+      "level": 3,
+      "chapter": 1,
+      "chapter_title": "Writing Skills and Future Tenses",
+      "type": "grammar_bank",
+      "question": "Which sentence correctly uses 'so' with punctuation?",
+      "options": [
+        "A) It was raining, so we canceled the trip.",
+        "B) It was raining so, we canceled the trip.",
+        "C) It was raining; so we canceled the trip.",
+        "D) It was raining. So, we canceled the trip."
+      ],
+      "correct_index": 0,
+      "explanation": "نضع فاصلة قبل so لربط جملتين مستقلتين.",
+      "id": "L3-CH1-27"
+    },
+    {
+      "level": 3,
+      "chapter": 1,
+      "chapter_title": "Writing Skills and Future Tenses",
+      "type": "grammar_bank",
+      "question": "By this time next year, I ___ from university.",
+      "options": [
+        "A) will graduate",
+        "B) will have graduated",
+        "C) am graduating",
+        "D) graduate"
+      ],
+      "correct_index": 1,
+      "explanation": "المستقبل التام (will have + V3) يدل على حدث يكتمل قبل نقطة زمنية مستقبلية.",
+      "id": "L3-CH1-28"
+    },
+    {
+      "id": "L3-CH2-01",
+      "level": 3,
+      "chapter": 2,
+      "chapter_title": "Modals, Faulty Reasoning and Advice",
+      "type": "grammar",
+      "question": "You ___ do your homework every night. (advice)",
+      "options": [
+        "A) shoulds",
+        "B) should to",
+        "C) must to",
+        "D) should"
+      ],
+      "correct_index": 3,
+      "explanation": "النصيحة تستخدم should متبوعة بالفعل الأصلي بدون to أو s."
+    },
+    {
+      "id": "L3-CH2-02",
+      "level": 3,
+      "chapter": 2,
+      "chapter_title": "Modals, Faulty Reasoning and Advice",
+      "type": "grammar",
+      "question": "Everyone ___ pay taxes.",
+      "options": [
+        "A) have to",
+        "B) haves to",
+        "C) having to",
+        "D) has to"
+      ],
+      "correct_index": 3,
+      "explanation": "الضمير Everyone مفرد فيأخذ has to."
+    },
+    {
+      "id": "L3-CH2-03",
+      "level": 3,
+      "chapter": 2,
+      "chapter_title": "Modals, Faulty Reasoning and Advice",
+      "type": "grammar",
+      "question": "You ___ smoke in the hospital. (prohibited)",
+      "options": [
+        "A) mustn't",
+        "B) don't have to",
+        "C) should",
+        "D) ought"
+      ],
+      "correct_index": 0,
+      "explanation": "للمنع البات والتحريم نستخدم mustn't."
+    },
+    {
+      "id": "L3-CH2-04",
+      "level": 3,
+      "chapter": 2,
+      "chapter_title": "Modals, Faulty Reasoning and Advice",
+      "type": "grammar",
+      "question": "You ___ take the test if you don't want to. (not necessary)",
+      "options": [
+        "A) don't have to",
+        "B) mustn't",
+        "C) ought to",
+        "D) must"
+      ],
+      "correct_index": 0,
+      "explanation": "لعدم الضرورة (مسموح لكن غير مطلوب) نستخدم don't have to."
+    },
+    {
+      "id": "L3-CH2-05",
+      "level": 3,
+      "chapter": 2,
+      "chapter_title": "Modals, Faulty Reasoning and Advice",
+      "type": "grammar",
+      "question": "\"Picking up money from the ground is like picking flowers in the forest.\" This is a ___.",
+      "options": [
+        "A) false analogy",
+        "B) irrelevant argument",
+        "C) begging the question",
+        "D) generalization"
+      ],
+      "correct_index": 0,
+      "explanation": "التناظر الخاطئ (false analogy) هو تشبيه شيئين غير متشابهين فعلاً."
+    },
+    {
+      "id": "L3-CH2-06",
+      "level": 3,
+      "chapter": 2,
+      "chapter_title": "Modals, Faulty Reasoning and Advice",
+      "type": "grammar",
+      "question": "\"Gambling is wrong because it is immoral.\" This is ___.",
+      "options": [
+        "A) begging the question",
+        "B) false analogy",
+        "C) generalization",
+        "D) irrelevant argument"
+      ],
+      "correct_index": 0,
+      "explanation": "المصادرة على المطلوب (begging the question) هي إعادة نفس الرأي بكلمات أخرى دون تقديم سبب حقيقي."
+    },
+    {
+      "id": "L3-CH2-07",
+      "level": 3,
+      "chapter": 2,
+      "chapter_title": "Modals, Faulty Reasoning and Advice",
+      "type": "grammar",
+      "question": "You ___ hurry or you'll be late.",
+      "options": [
+        "A) have better",
+        "B) had better",
+        "C) are better",
+        "D) would better"
+      ],
+      "correct_index": 1,
+      "explanation": "للتحذير من عاقبة سيئة نستخدم had better + الفعل الأصلي."
+    },
+    {
+      "id": "L3-CH2-08",
+      "level": 3,
+      "chapter": 2,
+      "chapter_title": "Modals, Faulty Reasoning and Advice",
+      "type": "grammar",
+      "question": "Last year I ___ take the written test twice.",
+      "options": [
+        "A) must",
+        "B) will have to",
+        "C) have to",
+        "D) had to"
+      ],
+      "correct_index": 3,
+      "explanation": "ليس لـ must صيغة ماضٍ، لذا نستخدم had to للالتزام في الماضي."
+    },
+    {
+      "id": "L3-CH2-09",
+      "level": 3,
+      "chapter": 2,
+      "chapter_title": "Modals, Faulty Reasoning and Advice",
+      "type": "grammar",
+      "question": "John walks five miles a day. He ___ enjoy walking.",
+      "options": [
+        "A) might not",
+        "B) could not",
+        "C) may not",
+        "D) must"
+      ],
+      "correct_index": 3,
+      "explanation": "نستخدم must للاستنتاج القوي والاحتمالية بمعنى (لا بد أن)."
+    },
+    {
+      "id": "L3-CH2-10",
+      "level": 3,
+      "chapter": 2,
+      "chapter_title": "Modals, Faulty Reasoning and Advice",
+      "type": "grammar",
+      "question": "Which question about possibility is correct?",
+      "options": [
+        "A) Could he be at home?",
+        "B) Is he may at home?",
+        "C) May he be at home?",
+        "D) Do he may be at home?"
+      ],
+      "correct_index": 0,
+      "explanation": "في السؤال عن الإمكانية نستخدم could بدلاً من may."
+    },
+    {
+      "id": "L3-CH2-11",
+      "level": 3,
+      "chapter": 2,
+      "chapter_title": "Modals, Faulty Reasoning and Advice",
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Poverty",
+      "options": [
+        "A) wealth",
+        "B) freedom",
+        "C) being poor",
+        "D) health"
+      ],
+      "correct_index": 2,
+      "explanation": "الفقر = being poor"
+    },
+    {
+      "id": "L3-CH2-12",
+      "level": 3,
+      "chapter": 2,
+      "chapter_title": "Modals, Faulty Reasoning and Advice",
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Literacy",
+      "options": [
+        "A) ability to sing",
+        "B) ability to read",
+        "C) ability to drive",
+        "D) ability to cook"
+      ],
+      "correct_index": 1,
+      "explanation": "مكافحة الأمية = ability to read"
+    },
+    {
+      "id": "L3-CH2-13",
+      "level": 3,
+      "chapter": 2,
+      "chapter_title": "Modals, Faulty Reasoning and Advice",
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Micro-entrepreneur",
+      "options": [
+        "A) small business owner",
+        "B) bank manager",
+        "C) factory worker",
+        "D) tax officer"
+      ],
+      "correct_index": 0,
+      "explanation": "صاحب مشروع صغير = small business owner"
+    },
+    {
+      "id": "L3-CH2-14",
+      "level": 3,
+      "chapter": 2,
+      "chapter_title": "Modals, Faulty Reasoning and Advice",
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Collateral",
+      "options": [
+        "A) income",
+        "B) gift",
+        "C) loan",
+        "D) security"
+      ],
+      "correct_index": 3,
+      "explanation": "ضمان / رهن = security"
+    },
+    {
+      "id": "L3-CH2-15",
+      "level": 3,
+      "chapter": 2,
+      "chapter_title": "Modals, Faulty Reasoning and Advice",
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Character",
+      "options": [
+        "A) appearance",
+        "B) habit",
+        "C) personality",
+        "D) voice"
+      ],
+      "correct_index": 2,
+      "explanation": "شخصية = personality"
+    },
+    {
+      "id": "L3-CH2-16",
+      "level": 3,
+      "chapter": 2,
+      "chapter_title": "Modals, Faulty Reasoning and Advice",
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Subsidiary",
+      "options": [
+        "A) main",
+        "B) secondary",
+        "C) private",
+        "D) famous"
+      ],
+      "correct_index": 1,
+      "explanation": "فرعي / ثانوي = secondary"
+    },
+    {
+      "id": "L3-CH2-17",
+      "level": 3,
+      "chapter": 2,
+      "chapter_title": "Modals, Faulty Reasoning and Advice",
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Capacity",
+      "options": [
+        "A) ability",
+        "B) weight",
+        "C) speed",
+        "D) shape"
+      ],
+      "correct_index": 0,
+      "explanation": "مقدرة = ability"
+    },
+    {
+      "id": "L3-CH2-18",
+      "level": 3,
+      "chapter": 2,
+      "chapter_title": "Modals, Faulty Reasoning and Advice",
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Micro-lending",
+      "options": [
+        "A) big loans",
+        "B) savings",
+        "C) donations",
+        "D) small loans"
+      ],
+      "correct_index": 3,
+      "explanation": "قروض صغيرة = small loans"
+    },
+    {
+      "id": "L3-CH2-19",
+      "level": 3,
+      "chapter": 2,
+      "chapter_title": "Modals, Faulty Reasoning and Advice",
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Eradication",
+      "options": [
+        "A) growth",
+        "B) creation",
+        "C) elimination",
+        "D) protection"
+      ],
+      "correct_index": 2,
+      "explanation": "استئصال = elimination"
+    },
+    {
+      "id": "L3-CH2-20",
+      "level": 3,
+      "chapter": 2,
+      "chapter_title": "Modals, Faulty Reasoning and Advice",
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Lift",
+      "options": [
+        "A) drop",
+        "B) raise",
+        "C) push",
+        "D) break"
+      ],
+      "correct_index": 1,
+      "explanation": "يرفع = raise"
+    },
+    {
+      "id": "L3-CH2-21",
+      "level": 3,
+      "chapter": 2,
+      "chapter_title": "Modals, Faulty Reasoning and Advice",
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Fund",
+      "options": [
+        "A) finance",
+        "B) refuse",
+        "C) steal",
+        "D) sell"
+      ],
+      "correct_index": 0,
+      "explanation": "يمول = finance"
+    },
+    {
+      "id": "L3-CH2-22",
+      "level": 3,
+      "chapter": 2,
+      "chapter_title": "Modals, Faulty Reasoning and Advice",
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Plow",
+      "options": [
+        "A) water",
+        "B) harvest",
+        "C) sell",
+        "D) till"
+      ],
+      "correct_index": 3,
+      "explanation": "يحرث = till"
+    },
+    {
+      "id": "L3-CH2-23",
+      "level": 3,
+      "chapter": 2,
+      "chapter_title": "Modals, Faulty Reasoning and Advice",
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Anonymous",
+      "options": [
+        "A) famous",
+        "B) wealthy",
+        "C) unnamed",
+        "D) honest"
+      ],
+      "correct_index": 2,
+      "explanation": "مجهول = unnamed"
+    },
+    {
+      "id": "L3-CH2-24",
+      "level": 3,
+      "chapter": 2,
+      "chapter_title": "Modals, Faulty Reasoning and Advice",
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Worthless",
+      "options": [
+        "A) valuable",
+        "B) valueless",
+        "C) priceless",
+        "D) useful"
+      ],
+      "correct_index": 1,
+      "explanation": "بلا قيمة = valueless"
+    },
+    {
+      "id": "L3-CH2-25",
+      "level": 3,
+      "chapter": 2,
+      "chapter_title": "Modals, Faulty Reasoning and Advice",
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Take the initiative",
+      "options": [
+        "A) take the first step",
+        "B) wait for orders",
+        "C) give up",
+        "D) count"
+      ],
+      "correct_index": 0,
+      "explanation": "يأخذ بزمام المبادرة = take the first step"
+    },
+    {
+      "id": "L3-CH2-26",
+      "level": 3,
+      "chapter": 2,
+      "chapter_title": "Modals, Faulty Reasoning and Advice",
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Peer pressure",
+      "options": [
+        "A) fear of exams",
+        "B) stress from work",
+        "C) parents' advice",
+        "D) influence of friends"
+      ],
+      "correct_index": 3,
+      "explanation": "ضغط الأقران = influence of friends"
+    },
+    {
+      "id": "L3-CH2-27",
+      "level": 3,
+      "chapter": 2,
+      "chapter_title": "Modals, Faulty Reasoning and Advice",
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Social ills",
+      "options": [
+        "A) social events",
+        "B) public holidays",
+        "C) social problems",
+        "D) friendly gatherings"
+      ],
+      "correct_index": 2,
+      "explanation": "الآفات الاجتماعية = social problems"
+    },
+    {
+      "level": 3,
+      "chapter": 2,
+      "chapter_title": "Modals, Faulty Reasoning and Advice",
+      "type": "grammar_bank",
+      "question": "You ___ have to pay if you have a student ID. (Wait: which is correct?)",
+      "options": [
+        "A) don't have to",
+        "B) haven't to",
+        "C) mustn't to",
+        "D) hadn't to"
+      ],
+      "correct_index": 0,
+      "explanation": "النفي الصحيح لضرورة الحاضر هو don't/doesn't have to.",
+      "id": "L3-CH2-28"
+    },
+    {
+      "level": 3,
+      "chapter": 2,
+      "chapter_title": "Modals, Faulty Reasoning and Advice",
+      "type": "grammar_bank",
+      "question": "Which modal expresses strong logical deduction in the present?",
+      "options": [
+        "A) must",
+        "B) mustn't",
+        "C) should not",
+        "D) have to not"
+      ],
+      "correct_index": 0,
+      "explanation": "نستخدم must للاستنتاج المنطقي القوي في الحاضر.",
+      "id": "L3-CH2-29"
+    },
+    {
+      "level": 3,
+      "chapter": 2,
+      "chapter_title": "Modals, Faulty Reasoning and Advice",
+      "type": "grammar_bank",
+      "question": "Identify the fallacy: 'Every doctor I met is rude, so all doctors are rude.'",
+      "options": [
+        "A) hasty generalization",
+        "B) begging the question",
+        "C) false analogy",
+        "D) circular reasoning"
+      ],
+      "correct_index": 0,
+      "explanation": "التعميم المتسرع (hasty generalization) هو الحكم على الكل من عينة صغيرة جداً.",
+      "id": "L3-CH2-30"
+    },
+    {
+      "id": "L3-CH3-01",
+      "level": 3,
+      "chapter": 3,
+      "chapter_title": "Perfect Tenses and Demonstratives",
+      "type": "grammar",
+      "question": "She ___ her project yesterday.",
+      "options": [
+        "A) finished",
+        "B) has finished",
+        "C) finish",
+        "D) has been finishing"
+      ],
+      "correct_index": 0,
+      "explanation": "yesterday وقت محدد في الماضي، لذا نستخدم الماضي البسيط (finished)."
+    },
+    {
+      "id": "L3-CH3-02",
+      "level": 3,
+      "chapter": 3,
+      "chapter_title": "Perfect Tenses and Demonstratives",
+      "type": "grammar",
+      "question": "I ___ Korean food. (experience, no specific time)",
+      "options": [
+        "A) has eaten",
+        "B) was eaten",
+        "C) eated",
+        "D) have eaten"
+      ],
+      "correct_index": 3,
+      "explanation": "للتعبير عن تجربة بدون وقت محدد نستخدم الحاضر التام (have eaten)."
+    },
+    {
+      "id": "L3-CH3-03",
+      "level": 3,
+      "chapter": 3,
+      "chapter_title": "Perfect Tenses and Demonstratives",
+      "type": "grammar",
+      "question": "I ___ in Berlin for 3 years now. (I still live there)",
+      "options": [
+        "A) had lived",
+        "B) have lived",
+        "C) lived",
+        "D) lives"
+      ],
+      "correct_index": 1,
+      "explanation": "الحاضر التام مع for يعني أن الحدث بدأ في الماضي وما زال مستمراً حتى الآن."
+    },
+    {
+      "id": "L3-CH3-04",
+      "level": 3,
+      "chapter": 3,
+      "chapter_title": "Perfect Tenses and Demonstratives",
+      "type": "grammar",
+      "question": "Which sentence is correct?",
+      "options": [
+        "A) I live here since 2015.",
+        "B) I have lived here since five years.",
+        "C) I am living here since 2015.",
+        "D) I have lived here since 2015."
+      ],
+      "correct_index": 3,
+      "explanation": "نستخدم since مع نقطة بداية الزمن (2015) في زمن الحاضر التام."
+    },
+    {
+      "id": "L3-CH3-05",
+      "level": 3,
+      "chapter": 3,
+      "chapter_title": "Perfect Tenses and Demonstratives",
+      "type": "grammar",
+      "question": "What is the form of the present perfect continuous?",
+      "options": [
+        "A) have/has + been + verb-ing",
+        "B) am/is/are + verb-ing",
+        "C) will + be + verb-ing",
+        "D) have/has + verb-ed"
+      ],
+      "correct_index": 0,
+      "explanation": "يتكون الحاضر التام المستمر من have/has + been + verb-ing."
+    },
+    {
+      "id": "L3-CH3-06",
+      "level": 3,
+      "chapter": 3,
+      "chapter_title": "Perfect Tenses and Demonstratives",
+      "type": "grammar",
+      "question": "They have ___ about the meeting since last month.",
+      "options": [
+        "A) been know",
+        "B) known",
+        "C) knowing",
+        "D) been knowing"
+      ],
+      "correct_index": 1,
+      "explanation": "الفعل know من الأفعال اللاحركية (non-action verbs) فلا يأتي بصيغة الاستمرار، بل نستخدم have known."
+    },
+    {
+      "id": "L3-CH3-07",
+      "level": 3,
+      "chapter": 3,
+      "chapter_title": "Perfect Tenses and Demonstratives",
+      "type": "grammar",
+      "question": "Last year I got married and had a baby. ___ two events have changed my life.",
+      "options": [
+        "A) This",
+        "B) Them",
+        "C) These",
+        "D) Their"
+      ],
+      "correct_index": 2,
+      "explanation": "نستخدم These للإشارة إلى اسم جمع قريب (two events)."
+    },
+    {
+      "id": "L3-CH3-08",
+      "level": 3,
+      "chapter": 3,
+      "chapter_title": "Perfect Tenses and Demonstratives",
+      "type": "grammar",
+      "question": "Many immigrants spent weeks on the ocean. ___ trip must have been frightening.",
+      "options": [
+        "A) That",
+        "B) Them",
+        "C) These",
+        "D) Those"
+      ],
+      "correct_index": 0,
+      "explanation": "نستخدم That للإشارة إلى اسم مفرد بعيد أو حدث منتهٍ في الماضي البعيد."
+    },
+    {
+      "id": "L3-CH3-09",
+      "level": 3,
+      "chapter": 3,
+      "chapter_title": "Perfect Tenses and Demonstratives",
+      "type": "grammar",
+      "question": "You have been working a lot, ___?",
+      "options": [
+        "A) haven't you",
+        "B) don't you",
+        "C) didn't you",
+        "D) aren't you"
+      ],
+      "correct_index": 0,
+      "explanation": "في السؤال الذيلي للجملة المثبتة نكرر الفعل المساعد منفياً (haven't you)."
+    },
+    {
+      "id": "L3-CH3-10",
+      "level": 3,
+      "chapter": 3,
+      "chapter_title": "Perfect Tenses and Demonstratives",
+      "type": "grammar",
+      "question": "Who ___ been helping Sarah?",
+      "options": [
+        "A) did",
+        "B) have",
+        "C) is",
+        "D) has"
+      ],
+      "correct_index": 3,
+      "explanation": "مع Who كفاعل نستخدم الفعل المساعد المفرد (has) دائماً."
+    },
+    {
+      "id": "L3-CH3-11",
+      "level": 3,
+      "chapter": 3,
+      "chapter_title": "Perfect Tenses and Demonstratives",
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Livelihood",
+      "options": [
+        "A) a trip",
+        "B) a hobby",
+        "C) a vacation",
+        "D) means of living"
+      ],
+      "correct_index": 3,
+      "explanation": "كسب العيش = means of living"
+    },
+    {
+      "id": "L3-CH3-12",
+      "level": 3,
+      "chapter": 3,
+      "chapter_title": "Perfect Tenses and Demonstratives",
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Post",
+      "options": [
+        "A) salary",
+        "B) exam",
+        "C) position",
+        "D) rest"
+      ],
+      "correct_index": 2,
+      "explanation": "منصب = position"
+    },
+    {
+      "id": "L3-CH3-13",
+      "level": 3,
+      "chapter": 3,
+      "chapter_title": "Perfect Tenses and Demonstratives",
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Beeper",
+      "options": [
+        "A) camera",
+        "B) pager",
+        "C) radio",
+        "D) printer"
+      ],
+      "correct_index": 1,
+      "explanation": "جهاز نداء = pager"
+    },
+    {
+      "id": "L3-CH3-14",
+      "level": 3,
+      "chapter": 3,
+      "chapter_title": "Perfect Tenses and Demonstratives",
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Stress",
+      "options": [
+        "A) tension",
+        "B) calm",
+        "C) joy",
+        "D) sleep"
+      ],
+      "correct_index": 0,
+      "explanation": "التوتر = tension"
+    },
+    {
+      "id": "L3-CH3-15",
+      "level": 3,
+      "chapter": 3,
+      "chapter_title": "Perfect Tenses and Demonstratives",
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Drawback",
+      "options": [
+        "A) advantage",
+        "B) reward",
+        "C) gain",
+        "D) disadvantage"
+      ],
+      "correct_index": 3,
+      "explanation": "عيب / نقطة سلبية = disadvantage"
+    },
+    {
+      "id": "L3-CH3-16",
+      "level": 3,
+      "chapter": 3,
+      "chapter_title": "Perfect Tenses and Demonstratives",
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Identity",
+      "options": [
+        "A) crowd",
+        "B) habit",
+        "C) individuality",
+        "D) journey"
+      ],
+      "correct_index": 2,
+      "explanation": "هوية = individuality"
+    },
+    {
+      "id": "L3-CH3-17",
+      "level": 3,
+      "chapter": 3,
+      "chapter_title": "Perfect Tenses and Demonstratives",
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Millennium",
+      "options": [
+        "A) a hundred years",
+        "B) a thousand years",
+        "C) ten years",
+        "D) one year"
+      ],
+      "correct_index": 1,
+      "explanation": "ألفية = a thousand years"
+    },
+    {
+      "id": "L3-CH3-18",
+      "level": 3,
+      "chapter": 3,
+      "chapter_title": "Perfect Tenses and Demonstratives",
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Self-confidence",
+      "options": [
+        "A) self-belief",
+        "B) doubt",
+        "C) fear",
+        "D) anger"
+      ],
+      "correct_index": 0,
+      "explanation": "ثقة بالنفس = self-belief"
+    },
+    {
+      "id": "L3-CH3-19",
+      "level": 3,
+      "chapter": 3,
+      "chapter_title": "Perfect Tenses and Demonstratives",
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Construction",
+      "options": [
+        "A) demolition",
+        "B) cleaning",
+        "C) trading",
+        "D) building"
+      ],
+      "correct_index": 3,
+      "explanation": "بناء = building"
+    },
+    {
+      "id": "L3-CH3-20",
+      "level": 3,
+      "chapter": 3,
+      "chapter_title": "Perfect Tenses and Demonstratives",
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Pleasure",
+      "options": [
+        "A) pain",
+        "B) anger",
+        "C) enjoyment",
+        "D) boredom"
+      ],
+      "correct_index": 2,
+      "explanation": "سرور = enjoyment"
+    },
+    {
+      "id": "L3-CH3-21",
+      "level": 3,
+      "chapter": 3,
+      "chapter_title": "Perfect Tenses and Demonstratives",
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Globalization",
+      "options": [
+        "A) closing borders",
+        "B) making the world connected",
+        "C) local customs",
+        "D) space travel"
+      ],
+      "correct_index": 1,
+      "explanation": "العولمة = making the world connected"
+    },
+    {
+      "id": "L3-CH3-22",
+      "level": 3,
+      "chapter": 3,
+      "chapter_title": "Perfect Tenses and Demonstratives",
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Overwork (n)",
+      "options": [
+        "A) working too much",
+        "B) laziness",
+        "C) holiday",
+        "D) retirement"
+      ],
+      "correct_index": 0,
+      "explanation": "الإفراط في العمل = working too much"
+    },
+    {
+      "id": "L3-CH3-23",
+      "level": 3,
+      "chapter": 3,
+      "chapter_title": "Perfect Tenses and Demonstratives",
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Challenge",
+      "options": [
+        "A) easy job",
+        "B) reward",
+        "C) holiday",
+        "D) difficult task"
+      ],
+      "correct_index": 3,
+      "explanation": "تحدٍ = difficult task"
+    },
+    {
+      "id": "L3-CH3-24",
+      "level": 3,
+      "chapter": 3,
+      "chapter_title": "Perfect Tenses and Demonstratives",
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Ulcer",
+      "options": [
+        "A) cough",
+        "B) fracture",
+        "C) sore",
+        "D) fever"
+      ],
+      "correct_index": 2,
+      "explanation": "قرحة = sore"
+    },
+    {
+      "id": "L3-CH3-25",
+      "level": 3,
+      "chapter": 3,
+      "chapter_title": "Perfect Tenses and Demonstratives",
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Telecommuting",
+      "options": [
+        "A) working abroad",
+        "B) working from home",
+        "C) night shift",
+        "D) business trip"
+      ],
+      "correct_index": 1,
+      "explanation": "العمل عن بعد = working from home"
+    },
+    {
+      "id": "L3-CH3-26",
+      "level": 3,
+      "chapter": 3,
+      "chapter_title": "Perfect Tenses and Demonstratives",
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Vary",
+      "options": [
+        "A) differ",
+        "B) repeat",
+        "C) stay",
+        "D) finish"
+      ],
+      "correct_index": 0,
+      "explanation": "يتنوع = differ"
+    },
+    {
+      "id": "L3-CH3-27",
+      "level": 3,
+      "chapter": 3,
+      "chapter_title": "Perfect Tenses and Demonstratives",
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Upgrade (v)",
+      "options": [
+        "A) damage",
+        "B) cancel",
+        "C) lose",
+        "D) improve"
+      ],
+      "correct_index": 3,
+      "explanation": "يطور = improve"
+    },
+    {
+      "id": "L3-CH3-28",
+      "level": 3,
+      "chapter": 3,
+      "chapter_title": "Perfect Tenses and Demonstratives",
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Distract",
+      "options": [
+        "A) focus",
+        "B) help",
+        "C) draw attention away",
+        "D) teach"
+      ],
+      "correct_index": 2,
+      "explanation": "يشتت الانتباه = draw attention away"
+    },
+    {
+      "id": "L3-CH3-29",
+      "level": 3,
+      "chapter": 3,
+      "chapter_title": "Perfect Tenses and Demonstratives",
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Secure",
+      "options": [
+        "A) risky",
+        "B) safe",
+        "C) weak",
+        "D) open"
+      ],
+      "correct_index": 1,
+      "explanation": "آمن = safe"
+    },
+    {
+      "id": "L3-CH3-30",
+      "level": 3,
+      "chapter": 3,
+      "chapter_title": "Perfect Tenses and Demonstratives",
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Flexible",
+      "options": [
+        "A) adaptable",
+        "B) soft",
+        "C) heavy",
+        "D) fixed"
+      ],
+      "correct_index": 0,
+      "explanation": "مرن = adaptable"
+    },
+    {
+      "id": "L3-CH3-31",
+      "level": 3,
+      "chapter": 3,
+      "chapter_title": "Perfect Tenses and Demonstratives",
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Rigid",
+      "options": [
+        "A) flexible",
+        "B) rigid",
+        "C) loose",
+        "D) stiff"
+      ],
+      "correct_index": 3,
+      "explanation": "صارم / متصلب = stiff"
+    },
+    {
+      "id": "L3-CH3-32",
+      "level": 3,
+      "chapter": 3,
+      "chapter_title": "Perfect Tenses and Demonstratives",
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Passionate",
+      "options": [
+        "A) lazy",
+        "B) calm",
+        "C) enthusiastic",
+        "D) bored"
+      ],
+      "correct_index": 2,
+      "explanation": "شغوف = enthusiastic"
+    },
+    {
+      "id": "L3-CH3-33",
+      "level": 3,
+      "chapter": 3,
+      "chapter_title": "Perfect Tenses and Demonstratives",
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Job security",
+      "options": [
+        "A) unemployment",
+        "B) stable employment",
+        "C) high salary",
+        "D) long vacation"
+      ],
+      "correct_index": 1,
+      "explanation": "الأمن الوظيفي = stable employment"
+    },
+    {
+      "level": 3,
+      "chapter": 3,
+      "chapter_title": "Perfect Tenses and Demonstratives",
+      "type": "grammar_bank",
+      "question": "How long ___ you been waiting for the bus?",
+      "options": [
+        "A) did",
+        "B) have",
+        "C) are",
+        "D) were"
+      ],
+      "correct_index": 1,
+      "explanation": "للسؤال عن المدة المستمرة حتى الآن نستخدم have/has + subject + been + verb-ing.",
+      "id": "L3-CH3-34"
+    },
+    {
+      "level": 3,
+      "chapter": 3,
+      "chapter_title": "Perfect Tenses and Demonstratives",
+      "type": "grammar_bank",
+      "question": "She ___ never visited London before last month.",
+      "options": [
+        "A) has",
+        "B) had",
+        "C) was",
+        "D) is"
+      ],
+      "correct_index": 1,
+      "explanation": "مع وجود مرجع ماضٍ أقدم (before last month) نستخدم الماضي التام أو ننتبه للسياق؛ في الحاضر التام نقول has never visited.",
+      "id": "L3-CH3-35"
+    },
+    {
+      "level": 3,
+      "chapter": 3,
+      "chapter_title": "Perfect Tenses and Demonstratives",
+      "type": "grammar_bank",
+      "question": "___ books on the table belong to Sam.",
+      "options": [
+        "A) This",
+        "B) That",
+        "C) Those",
+        "D) It"
+      ],
+      "correct_index": 2,
+      "explanation": "نستخدم Those للإشارة إلى اسم جمع بعيد.",
+      "id": "L3-CH3-36"
+    },
+    {
+      "id": "L3-CH4-01",
+      "level": 3,
+      "chapter": 4,
+      "chapter_title": "Past Perfect and Phrasal Verbs",
+      "type": "grammar",
+      "question": "What is the form of the past perfect?",
+      "options": [
+        "A) was + verb-ing",
+        "B) had + V3",
+        "C) did + V1",
+        "D) have + V3"
+      ],
+      "correct_index": 1,
+      "explanation": "يتكون الماضي التام من had + التصريف الثالث للفعل (V3)."
+    },
+    {
+      "id": "L3-CH4-02",
+      "level": 3,
+      "chapter": 4,
+      "chapter_title": "Past Perfect and Phrasal Verbs",
+      "type": "grammar",
+      "question": "When I arrived, the film ___.",
+      "options": [
+        "A) has started",
+        "B) had started",
+        "C) started",
+        "D) was start"
+      ],
+      "correct_index": 1,
+      "explanation": "الحدث الأقدم (بداية الفيلم قبل وصولي) يأخذ الماضي التام (had started)."
+    },
+    {
+      "id": "L3-CH4-03",
+      "level": 3,
+      "chapter": 4,
+      "chapter_title": "Past Perfect and Phrasal Verbs",
+      "type": "grammar",
+      "question": "She ___ the report by the time the manager asked for it.",
+      "options": [
+        "A) finished",
+        "B) had finished",
+        "C) has finished",
+        "D) finishes"
+      ],
+      "correct_index": 1,
+      "explanation": "أنهت التقرير قبل طلب المدير، لذا نستخدم الماضي التام (had finished)."
+    },
+    {
+      "id": "L3-CH4-04",
+      "level": 3,
+      "chapter": 4,
+      "chapter_title": "Past Perfect and Phrasal Verbs",
+      "type": "grammar",
+      "question": "___ she arrived? — Yes, she had.",
+      "options": [
+        "A) Did",
+        "B) Does",
+        "C) Had",
+        "D) Was"
+      ],
+      "correct_index": 2,
+      "explanation": "في سؤال الماضي التام نقدم Had على الفاعل."
+    },
+    {
+      "id": "L3-CH4-05",
+      "level": 3,
+      "chapter": 4,
+      "chapter_title": "Past Perfect and Phrasal Verbs",
+      "type": "grammar",
+      "question": "Mary doesn't ___ her mother.",
+      "options": [
+        "A) agree with",
+        "B) agrees with",
+        "C) agree her with",
+        "D) agree to"
+      ],
+      "correct_index": 0,
+      "explanation": "الفعل المركب agree with غير قابل للفصل فيبقى جزاؤه معاً."
+    },
+    {
+      "id": "L3-CH4-06",
+      "level": 3,
+      "chapter": 4,
+      "chapter_title": "Past Perfect and Phrasal Verbs",
+      "type": "grammar",
+      "question": "Susie borrowed some milk ___ her neighbor.",
+      "options": [
+        "A) of",
+        "B) for",
+        "C) to",
+        "D) from"
+      ],
+      "correct_index": 3,
+      "explanation": "نستخدم حرف الجر from مع الفعل borrow (borrow something from someone)."
+    },
+    {
+      "id": "L3-CH4-07",
+      "level": 3,
+      "chapter": 4,
+      "chapter_title": "Past Perfect and Phrasal Verbs",
+      "type": "grammar",
+      "question": "You remind me ___ your grandmother.",
+      "options": [
+        "A) to",
+        "B) of",
+        "C) for",
+        "D) about"
+      ],
+      "correct_index": 1,
+      "explanation": "نستخدم حرف الجر of مع الفعل remind (remind someone of someone)."
+    },
+    {
+      "id": "L3-CH4-08",
+      "level": 3,
+      "chapter": 4,
+      "chapter_title": "Past Perfect and Phrasal Verbs",
+      "type": "grammar",
+      "question": "I ___ an old friend yesterday. (met by chance)",
+      "options": [
+        "A) ran in",
+        "B) ran into",
+        "C) runs into",
+        "D) run into"
+      ],
+      "correct_index": 1,
+      "explanation": "الفعل الاصطلاحي run into يعني يلتقي صدفة، وماضيه ran into."
+    },
+    {
+      "id": "L3-CH4-09",
+      "level": 3,
+      "chapter": 4,
+      "chapter_title": "Past Perfect and Phrasal Verbs",
+      "type": "grammar",
+      "question": "Will you ___ the boys while I'm out?",
+      "options": [
+        "A) look up",
+        "B) look at",
+        "C) look after",
+        "D) look for"
+      ],
+      "correct_index": 2,
+      "explanation": "الفعل الاصطلاحي look after يعني يعتني بـ."
+    },
+    {
+      "id": "L3-CH4-10",
+      "level": 3,
+      "chapter": 4,
+      "chapter_title": "Past Perfect and Phrasal Verbs",
+      "type": "grammar",
+      "question": "Which sentence is correct with a pronoun?",
+      "options": [
+        "A) I called her up.",
+        "B) I up called her.",
+        "C) I called up to her.",
+        "D) I called up her."
+      ],
+      "correct_index": 0,
+      "explanation": "مع الأفعال المركبة القابلة للفصل يجب أن يأتي الضمير بين الجزأين دائماً."
+    },
+    {
+      "id": "L3-CH4-11",
+      "level": 3,
+      "chapter": 4,
+      "chapter_title": "Past Perfect and Phrasal Verbs",
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Lifestyle",
+      "options": [
+        "A) way of living",
+        "B) place of work",
+        "C) kind of food",
+        "D) type of job"
+      ],
+      "correct_index": 0,
+      "explanation": "أسلوب حياة = way of living"
+    },
+    {
+      "id": "L3-CH4-12",
+      "level": 3,
+      "chapter": 4,
+      "chapter_title": "Past Perfect and Phrasal Verbs",
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Trend",
+      "options": [
+        "A) old tradition",
+        "B) mistake",
+        "C) rule",
+        "D) current fashion"
+      ],
+      "correct_index": 3,
+      "explanation": "اتجاه رائج = current fashion"
+    },
+    {
+      "id": "L3-CH4-13",
+      "level": 3,
+      "chapter": 4,
+      "chapter_title": "Past Perfect and Phrasal Verbs",
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Slang",
+      "options": [
+        "A) formal speech",
+        "B) poetry",
+        "C) informal language",
+        "D) grammar"
+      ],
+      "correct_index": 2,
+      "explanation": "لغة محكية = informal language"
+    },
+    {
+      "id": "L3-CH4-14",
+      "level": 3,
+      "chapter": 4,
+      "chapter_title": "Past Perfect and Phrasal Verbs",
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Trendspotting",
+      "options": [
+        "A) selling clothes",
+        "B) identifying new fashions",
+        "C) writing news",
+        "D) traveling abroad"
+      ],
+      "correct_index": 1,
+      "explanation": "تحديد الاتجاهات الرائجة = identifying new fashions"
+    },
+    {
+      "id": "L3-CH4-15",
+      "level": 3,
+      "chapter": 4,
+      "chapter_title": "Past Perfect and Phrasal Verbs",
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Gourmet",
+      "options": [
+        "A) food expert",
+        "B) farmer",
+        "C) dentist",
+        "D) driver"
+      ],
+      "correct_index": 0,
+      "explanation": "ذواقة = food expert"
+    },
+    {
+      "id": "L3-CH4-16",
+      "level": 3,
+      "chapter": 4,
+      "chapter_title": "Past Perfect and Phrasal Verbs",
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Profit",
+      "options": [
+        "A) loss",
+        "B) cost",
+        "C) debt",
+        "D) gain"
+      ],
+      "correct_index": 3,
+      "explanation": "ربح = gain"
+    },
+    {
+      "id": "L3-CH4-17",
+      "level": 3,
+      "chapter": 4,
+      "chapter_title": "Past Perfect and Phrasal Verbs",
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Eradication",
+      "options": [
+        "A) spread",
+        "B) growth",
+        "C) removal",
+        "D) delay"
+      ],
+      "correct_index": 2,
+      "explanation": "استئصال = removal"
+    },
+    {
+      "id": "L3-CH4-18",
+      "level": 3,
+      "chapter": 4,
+      "chapter_title": "Past Perfect and Phrasal Verbs",
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Distinguish",
+      "options": [
+        "A) mix up",
+        "B) tell apart",
+        "C) hide",
+        "D) forget"
+      ],
+      "correct_index": 1,
+      "explanation": "يميز بين = tell apart"
+    },
+    {
+      "id": "L3-CH4-19",
+      "level": 3,
+      "chapter": 4,
+      "chapter_title": "Past Perfect and Phrasal Verbs",
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Invest",
+      "options": [
+        "A) put money into",
+        "B) take money out",
+        "C) waste time",
+        "D) borrow"
+      ],
+      "correct_index": 0,
+      "explanation": "يستثمر = put money into"
+    },
+    {
+      "id": "L3-CH4-20",
+      "level": 3,
+      "chapter": 4,
+      "chapter_title": "Past Perfect and Phrasal Verbs",
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Enroll",
+      "options": [
+        "A) drop out",
+        "B) graduate",
+        "C) fail",
+        "D) sign up"
+      ],
+      "correct_index": 3,
+      "explanation": "يسجل = sign up"
+    },
+    {
+      "id": "L3-CH4-21",
+      "level": 3,
+      "chapter": 4,
+      "chapter_title": "Past Perfect and Phrasal Verbs",
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Spot",
+      "options": [
+        "A) ignore",
+        "B) lose",
+        "C) notice",
+        "D) avoid"
+      ],
+      "correct_index": 2,
+      "explanation": "يميز ويلاحظ = notice"
+    },
+    {
+      "id": "L3-CH4-22",
+      "level": 3,
+      "chapter": 4,
+      "chapter_title": "Past Perfect and Phrasal Verbs",
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Competitive edge",
+      "options": [
+        "A) weakness",
+        "B) advantage over rivals",
+        "C) partnership",
+        "D) debt"
+      ],
+      "correct_index": 1,
+      "explanation": "ميزة تنافسية = advantage over rivals"
+    },
+    {
+      "level": 3,
+      "chapter": 4,
+      "chapter_title": "Past Perfect and Phrasal Verbs",
+      "type": "grammar_bank",
+      "question": "They had already ___ before we got to the station.",
+      "options": [
+        "A) leave",
+        "B) leaving",
+        "C) left",
+        "D) leaves"
+      ],
+      "correct_index": 2,
+      "explanation": "بعد had نستخدم التصريف الثالث (left).",
+      "id": "L3-CH4-23"
+    },
+    {
+      "level": 3,
+      "chapter": 4,
+      "chapter_title": "Past Perfect and Phrasal Verbs",
+      "type": "grammar_bank",
+      "question": "Which phrasal verb is separable?",
+      "options": [
+        "A) look after",
+        "B) run into",
+        "C) turn down",
+        "D) agree with"
+      ],
+      "correct_index": 2,
+      "explanation": "turn down قابل للفصل (turn an offer down / turn it down).",
+      "id": "L3-CH4-24"
+    },
+    {
+      "level": 3,
+      "chapter": 4,
+      "chapter_title": "Past Perfect and Phrasal Verbs",
+      "type": "grammar_bank",
+      "question": "He apologized ___ being late.",
+      "options": [
+        "A) to",
+        "B) for",
+        "C) of",
+        "D) with"
+      ],
+      "correct_index": 1,
+      "explanation": "الفعل apologize يأخذ حرف الجر for قبل السبب.",
+      "id": "L3-CH4-25"
+    },
+    {
+      "id": "L3-CH5-01",
+      "level": 3,
+      "chapter": 5,
+      "chapter_title": "Relative Clauses, Time and Condition",
+      "type": "grammar",
+      "question": "The woman ___ runs the restaurant is Japanese.",
+      "options": [
+        "A) who",
+        "B) which",
+        "C) when",
+        "D) where"
+      ],
+      "correct_index": 0,
+      "explanation": "نستخدم who للأشخاص في جمل الوصل."
+    },
+    {
+      "id": "L3-CH5-02",
+      "level": 3,
+      "chapter": 5,
+      "chapter_title": "Relative Clauses, Time and Condition",
+      "type": "grammar",
+      "question": "The watch ___ I bought you is Swiss.",
+      "options": [
+        "A) where",
+        "B) when",
+        "C) who",
+        "D) which"
+      ],
+      "correct_index": 3,
+      "explanation": "نستخدم which للأشياء في جمل الوصل."
+    },
+    {
+      "id": "L3-CH5-03",
+      "level": 3,
+      "chapter": 5,
+      "chapter_title": "Relative Clauses, Time and Condition",
+      "type": "grammar",
+      "question": "The office ___ I work employs people from four countries.",
+      "options": [
+        "A) who",
+        "B) what",
+        "C) whom",
+        "D) where"
+      ],
+      "correct_index": 3,
+      "explanation": "نستخدم where للأماكن."
+    },
+    {
+      "id": "L3-CH5-04",
+      "level": 3,
+      "chapter": 5,
+      "chapter_title": "Relative Clauses, Time and Condition",
+      "type": "grammar",
+      "question": "Which word cannot be used in a non-restrictive clause (with commas)?",
+      "options": [
+        "A) where",
+        "B) that",
+        "C) who",
+        "D) which"
+      ],
+      "correct_index": 1,
+      "explanation": "لا يجوز استخدام that في جمل الوصل غير المقيدة المفصولة بفواصل."
+    },
+    {
+      "id": "L3-CH5-05",
+      "level": 3,
+      "chapter": 5,
+      "chapter_title": "Relative Clauses, Time and Condition",
+      "type": "grammar",
+      "question": "___ I plan a trip, I always get as much information as possible.",
+      "options": [
+        "A) Also",
+        "B) Because",
+        "C) When",
+        "D) Unless"
+      ],
+      "correct_index": 2,
+      "explanation": "نستخدم When لربط حدثين متتابعين في الحاضر."
+    },
+    {
+      "id": "L3-CH5-06",
+      "level": 3,
+      "chapter": 5,
+      "chapter_title": "Relative Clauses, Time and Condition",
+      "type": "grammar",
+      "question": "If the weather ___ nice, I will go to the beach.",
+      "options": [
+        "A) would be",
+        "B) will be",
+        "C) was",
+        "D) is"
+      ],
+      "correct_index": 3,
+      "explanation": "في الجملة التابعة بعد if/when/after لا نستخدم will، بل نستخدم الحاضر البسيط."
+    },
+    {
+      "id": "L3-CH5-07",
+      "level": 3,
+      "chapter": 5,
+      "chapter_title": "Relative Clauses, Time and Condition",
+      "type": "grammar",
+      "question": "I can't leave until I ___ finished everything.",
+      "options": [
+        "A) had",
+        "B) have",
+        "C) am having",
+        "D) will have"
+      ],
+      "correct_index": 1,
+      "explanation": "بعد until نستخدم الحاضر البسيط أو الحاضر التام (have finished) للتأكيد على الاكتمال."
+    },
+    {
+      "id": "L3-CH5-08",
+      "level": 3,
+      "chapter": 5,
+      "chapter_title": "Relative Clauses, Time and Condition",
+      "type": "grammar",
+      "question": "We will wait until the rain ___.",
+      "options": [
+        "A) stopping",
+        "B) stopped",
+        "C) will stop",
+        "D) stops"
+      ],
+      "correct_index": 3,
+      "explanation": "بعد until نستخدم الحاضر البسيط (stops)."
+    },
+    {
+      "id": "L3-CH5-09",
+      "level": 3,
+      "chapter": 5,
+      "chapter_title": "Relative Clauses, Time and Condition",
+      "type": "grammar",
+      "question": "___ you find a job, you'll be broke.",
+      "options": [
+        "A) Unless",
+        "B) Because",
+        "C) When",
+        "D) If"
+      ],
+      "correct_index": 0,
+      "explanation": "Unless تعني (إذا لم / إلا إذا) وهي تحمل معنى النفي بداخلها."
+    },
+    {
+      "id": "L3-CH5-10",
+      "level": 3,
+      "chapter": 5,
+      "chapter_title": "Relative Clauses, Time and Condition",
+      "type": "grammar",
+      "question": "Which sentence is correct?",
+      "options": [
+        "A) Unless you won't study, you will fail.",
+        "B) Unless you don't study, you will fail.",
+        "C) Unless not you study, you will fail.",
+        "D) Unless you study, you will fail."
+      ],
+      "correct_index": 3,
+      "explanation": "لا نضع نفياً آخر بعد unless لأنها منفيّة أصلاً (تجنب النفي المزدوج)."
+    },
+    {
+      "id": "L3-CH5-11",
+      "level": 3,
+      "chapter": 5,
+      "chapter_title": "Relative Clauses, Time and Condition",
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Benefit",
+      "options": [
+        "A) harm",
+        "B) advantage",
+        "C) cost",
+        "D) risk"
+      ],
+      "correct_index": 1,
+      "explanation": "فائدة = advantage"
+    },
+    {
+      "id": "L3-CH5-12",
+      "level": 3,
+      "chapter": 5,
+      "chapter_title": "Relative Clauses, Time and Condition",
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Subsidy",
+      "options": [
+        "A) financial support",
+        "B) tax",
+        "C) fine",
+        "D) price"
+      ],
+      "correct_index": 0,
+      "explanation": "معونة مالية = financial support"
+    },
+    {
+      "id": "L3-CH5-13",
+      "level": 3,
+      "chapter": 5,
+      "chapter_title": "Relative Clauses, Time and Condition",
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Harbor",
+      "options": [
+        "A) airport",
+        "B) station",
+        "C) market",
+        "D) port"
+      ],
+      "correct_index": 3,
+      "explanation": "ميناء = port"
+    },
+    {
+      "id": "L3-CH5-14",
+      "level": 3,
+      "chapter": 5,
+      "chapter_title": "Relative Clauses, Time and Condition",
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Goods",
+      "options": [
+        "A) services",
+        "B) promises",
+        "C) products",
+        "D) taxes"
+      ],
+      "correct_index": 2,
+      "explanation": "بضائع = products"
+    },
+    {
+      "id": "L3-CH5-15",
+      "level": 3,
+      "chapter": 5,
+      "chapter_title": "Relative Clauses, Time and Condition",
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Geography",
+      "options": [
+        "A) study of history",
+        "B) study of Earth's surface",
+        "C) study of numbers",
+        "D) study of language"
+      ],
+      "correct_index": 1,
+      "explanation": "جغرافية = study of Earth's surface"
+    },
+    {
+      "id": "L3-CH5-16",
+      "level": 3,
+      "chapter": 5,
+      "chapter_title": "Relative Clauses, Time and Condition",
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Soil",
+      "options": [
+        "A) dirt",
+        "B) rain",
+        "C) sky",
+        "D) fog"
+      ],
+      "correct_index": 0,
+      "explanation": "تربة = dirt"
+    },
+    {
+      "id": "L3-CH5-17",
+      "level": 3,
+      "chapter": 5,
+      "chapter_title": "Relative Clauses, Time and Condition",
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Tide",
+      "options": [
+        "A) strong wind",
+        "B) heavy rain",
+        "C) earthquake",
+        "D) movement of sea water"
+      ],
+      "correct_index": 3,
+      "explanation": "المد والجزر = movement of sea water"
+    },
+    {
+      "id": "L3-CH5-18",
+      "level": 3,
+      "chapter": 5,
+      "chapter_title": "Relative Clauses, Time and Condition",
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Standards",
+      "options": [
+        "A) prices",
+        "B) rumors",
+        "C) criteria",
+        "D) gifts"
+      ],
+      "correct_index": 2,
+      "explanation": "معايير = criteria"
+    },
+    {
+      "id": "L3-CH5-19",
+      "level": 3,
+      "chapter": 5,
+      "chapter_title": "Relative Clauses, Time and Condition",
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Consumer",
+      "options": [
+        "A) producer",
+        "B) buyer",
+        "C) seller",
+        "D) inventor"
+      ],
+      "correct_index": 1,
+      "explanation": "مستهلك = buyer"
+    },
+    {
+      "id": "L3-CH5-20",
+      "level": 3,
+      "chapter": 5,
+      "chapter_title": "Relative Clauses, Time and Condition",
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Fuel",
+      "options": [
+        "A) energy source",
+        "B) food",
+        "C) tool",
+        "D) fabric"
+      ],
+      "correct_index": 0,
+      "explanation": "وقود = energy source"
+    },
+    {
+      "id": "L3-CH5-21",
+      "level": 3,
+      "chapter": 5,
+      "chapter_title": "Relative Clauses, Time and Condition",
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Gap",
+      "options": [
+        "A) agreement",
+        "B) bridge",
+        "C) match",
+        "D) difference"
+      ],
+      "correct_index": 3,
+      "explanation": "فجوة = difference"
+    },
+    {
+      "id": "L3-CH5-22",
+      "level": 3,
+      "chapter": 5,
+      "chapter_title": "Relative Clauses, Time and Condition",
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Obstacle",
+      "options": [
+        "A) help",
+        "B) path",
+        "C) barrier",
+        "D) tool"
+      ],
+      "correct_index": 2,
+      "explanation": "عقبة = barrier"
+    },
+    {
+      "id": "L3-CH5-23",
+      "level": 3,
+      "chapter": 5,
+      "chapter_title": "Relative Clauses, Time and Condition",
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Nutrients",
+      "options": [
+        "A) harmful chemicals",
+        "B) food substances",
+        "C) toys",
+        "D) medicines"
+      ],
+      "correct_index": 1,
+      "explanation": "مواد مغذية = food substances"
+    },
+    {
+      "id": "L3-CH5-24",
+      "level": 3,
+      "chapter": 5,
+      "chapter_title": "Relative Clauses, Time and Condition",
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Infrastructure",
+      "options": [
+        "A) basic facilities",
+        "B) luxury goods",
+        "C) political parties",
+        "D) taxes"
+      ],
+      "correct_index": 0,
+      "explanation": "بنية تحتية = basic facilities"
+    },
+    {
+      "id": "L3-CH5-25",
+      "level": 3,
+      "chapter": 5,
+      "chapter_title": "Relative Clauses, Time and Condition",
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Share",
+      "options": [
+        "A) hide",
+        "B) sell",
+        "C) hold",
+        "D) give part of"
+      ],
+      "correct_index": 3,
+      "explanation": "يشارك = give part of"
+    },
+    {
+      "id": "L3-CH5-26",
+      "level": 3,
+      "chapter": 5,
+      "chapter_title": "Relative Clauses, Time and Condition",
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Reduce",
+      "options": [
+        "A) increase",
+        "B) add",
+        "C) decrease",
+        "D) raise"
+      ],
+      "correct_index": 2,
+      "explanation": "يقلل = decrease"
+    },
+    {
+      "id": "L3-CH5-27",
+      "level": 3,
+      "chapter": 5,
+      "chapter_title": "Relative Clauses, Time and Condition",
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Contribute",
+      "options": [
+        "A) take",
+        "B) give to a common goal",
+        "C) remove",
+        "D) refuse"
+      ],
+      "correct_index": 1,
+      "explanation": "يساهم = give to a common goal"
+    },
+    {
+      "id": "L3-CH5-28",
+      "level": 3,
+      "chapter": 5,
+      "chapter_title": "Relative Clauses, Time and Condition",
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Landlocked",
+      "options": [
+        "A) with no sea access",
+        "B) near the sea",
+        "C) on an island",
+        "D) by a river only"
+      ],
+      "correct_index": 0,
+      "explanation": "بلا منفذ بحري = with no sea access"
+    },
+    {
+      "id": "L3-CH5-29",
+      "level": 3,
+      "chapter": 5,
+      "chapter_title": "Relative Clauses, Time and Condition",
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Tropical",
+      "options": [
+        "A) cold and dry",
+        "B) windy",
+        "C) snowy",
+        "D) hot and humid"
+      ],
+      "correct_index": 3,
+      "explanation": "استوائي = hot and humid"
+    },
+    {
+      "id": "L3-CH5-30",
+      "level": 3,
+      "chapter": 5,
+      "chapter_title": "Relative Clauses, Time and Condition",
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Startling",
+      "options": [
+        "A) boring",
+        "B) ordinary",
+        "C) shocking",
+        "D) pleasant"
+      ],
+      "correct_index": 2,
+      "explanation": "صادم / مروع = shocking"
+    },
+    {
+      "id": "L3-CH5-31",
+      "level": 3,
+      "chapter": 5,
+      "chapter_title": "Relative Clauses, Time and Condition",
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Goes without saying",
+      "options": [
+        "A) is a secret",
+        "B) is obvious",
+        "C) is surprising",
+        "D) is false"
+      ],
+      "correct_index": 1,
+      "explanation": "أمر مفروغ منه = is obvious"
+    },
+    {
+      "id": "L3-CH5-32",
+      "level": 3,
+      "chapter": 5,
+      "chapter_title": "Relative Clauses, Time and Condition",
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: In turn",
+      "options": [
+        "A) in return",
+        "B) in advance",
+        "C) at first",
+        "D) by chance"
+      ],
+      "correct_index": 0,
+      "explanation": "وفي المقابل = in return"
+    },
+    {
+      "id": "L3-CH5-33",
+      "level": 3,
+      "chapter": 5,
+      "chapter_title": "Relative Clauses, Time and Condition",
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Protectionist policies",
+      "options": [
+        "A) free trade rules",
+        "B) tourism plans",
+        "C) education laws",
+        "D) rules protecting local industry"
+      ],
+      "correct_index": 3,
+      "explanation": "سياسات حمائية = rules protecting local industry"
+    },
+    {
+      "level": 3,
+      "chapter": 5,
+      "chapter_title": "Relative Clauses, Time and Condition",
+      "type": "grammar_bank",
+      "question": "My brother, ___ lives in Canada, is visiting us.",
+      "options": [
+        "A) that",
+        "B) who",
+        "C) which",
+        "D) whom"
+      ],
+      "correct_index": 1,
+      "explanation": "في جمل الوصل غير المقيدة (بين فاصلتين) نستخدم who للأشخاص وليس that.",
+      "id": "L3-CH5-34"
+    },
+    {
+      "level": 3,
+      "chapter": 5,
+      "chapter_title": "Relative Clauses, Time and Condition",
+      "type": "grammar_bank",
+      "question": "I will call you as soon as I ___ home.",
+      "options": [
+        "A) will get",
+        "B) get",
+        "C) got",
+        "D) am getting"
+      ],
+      "correct_index": 1,
+      "explanation": "بعد روابط الزمن (as soon as, when, until) نستخدم الحاضر البسيط للدلالة على المستقبل.",
+      "id": "L3-CH5-35"
+    },
+    {
+      "level": 3,
+      "chapter": 5,
+      "chapter_title": "Relative Clauses, Time and Condition",
+      "type": "grammar_bank",
+      "question": "You can't enter ___ you have a ticket.",
+      "options": [
+        "A) if",
+        "B) unless",
+        "C) because",
+        "D) when"
+      ],
+      "correct_index": 1,
+      "explanation": "unless تعني (إلا إذا / إذا لم).",
+      "id": "L3-CH5-36"
+    },
+    {
+      "id": "L3-CH6-01",
+      "level": 3,
+      "chapter": 6,
+      "chapter_title": "Comparisons and Contrasts",
+      "type": "grammar",
+      "question": "A dorm is ___ than a shared house.",
+      "options": [
+        "A) cheap",
+        "B) cheapest",
+        "C) more cheap",
+        "D) cheaper"
+      ],
+      "correct_index": 3,
+      "explanation": "للصفة القصيرة في المقارنة نضيف er فقط (cheaper than)."
+    },
+    {
+      "id": "L3-CH6-02",
+      "level": 3,
+      "chapter": 6,
+      "chapter_title": "Comparisons and Contrasts",
+      "type": "grammar",
+      "question": "Dorms are ___ than apartments.",
+      "options": [
+        "A) more noisy",
+        "B) noisyer",
+        "C) noisiest",
+        "D) noisier"
+      ],
+      "correct_index": 3,
+      "explanation": "الصفة المنتهية بـ y نحولها إلى ier في المقارنة (noisier)."
+    },
+    {
+      "id": "L3-CH6-03",
+      "level": 3,
+      "chapter": 6,
+      "chapter_title": "Comparisons and Contrasts",
+      "type": "grammar",
+      "question": "What is the comparative of 'good'?",
+      "options": [
+        "A) best",
+        "B) gooder",
+        "C) better",
+        "D) more good"
+      ],
+      "correct_index": 2,
+      "explanation": "الصفة الشاذة good تصبح better في المقارنة."
+    },
+    {
+      "id": "L3-CH6-04",
+      "level": 3,
+      "chapter": 6,
+      "chapter_title": "Comparisons and Contrasts",
+      "type": "grammar",
+      "question": "Living at home is ___ accommodation you can find.",
+      "options": [
+        "A) the cheapest",
+        "B) cheapest",
+        "C) more cheap",
+        "D) cheaper"
+      ],
+      "correct_index": 0,
+      "explanation": "في التفضيل (superlative) للصفة القصيرة نستخدم the + adj + est."
+    },
+    {
+      "id": "L3-CH6-05",
+      "level": 3,
+      "chapter": 6,
+      "chapter_title": "Comparisons and Contrasts",
+      "type": "grammar",
+      "question": "Neither student ___ the book.",
+      "options": [
+        "A) have",
+        "B) having",
+        "C) are",
+        "D) has"
+      ],
+      "correct_index": 3,
+      "explanation": "بعد Neither + اسم مفرد نستخدم فعلاً مفرداً (has)."
+    },
+    {
+      "id": "L3-CH6-06",
+      "level": 3,
+      "chapter": 6,
+      "chapter_title": "Comparisons and Contrasts",
+      "type": "grammar",
+      "question": "Neither the dormitory ___ the shared house allows smoking.",
+      "options": [
+        "A) but",
+        "B) or",
+        "C) and",
+        "D) nor"
+      ],
+      "correct_index": 3,
+      "explanation": "التركيب الصحيح للربط بين شيئين منفيين هو Neither ... nor."
+    },
+    {
+      "id": "L3-CH6-07",
+      "level": 3,
+      "chapter": 6,
+      "chapter_title": "Comparisons and Contrasts",
+      "type": "grammar",
+      "question": "The movie was ___.",
+      "options": [
+        "A) boring",
+        "B) bore",
+        "C) bored",
+        "D) bores"
+      ],
+      "correct_index": 0,
+      "explanation": "الصفات المنتهية بـ ing تصف السبب أو الشيء الذي يثير الشعور (boring)."
+    },
+    {
+      "id": "L3-CH6-08",
+      "level": 3,
+      "chapter": 6,
+      "chapter_title": "Comparisons and Contrasts",
+      "type": "grammar",
+      "question": "Jazz is just as relaxing ___ classical music.",
+      "options": [
+        "A) as",
+        "B) that",
+        "C) than",
+        "D) like"
+      ],
+      "correct_index": 0,
+      "explanation": "للتساوي التام في المقارنة نستخدم as + صفة عادية + as."
+    },
+    {
+      "id": "L3-CH6-09",
+      "level": 3,
+      "chapter": 6,
+      "chapter_title": "Comparisons and Contrasts",
+      "type": "grammar",
+      "question": "We paid so ___ money for the tickets that we decided to stay.",
+      "options": [
+        "A) much",
+        "B) a few",
+        "C) many",
+        "D) few"
+      ],
+      "correct_index": 0,
+      "explanation": "كلمة money غير معدودة فتأخذ so much."
+    },
+    {
+      "id": "L3-CH6-10",
+      "level": 3,
+      "chapter": 6,
+      "chapter_title": "Comparisons and Contrasts",
+      "type": "grammar",
+      "question": "Yesterday there were ___ people there.",
+      "options": [
+        "A) fewer",
+        "B) less",
+        "C) much",
+        "D) little"
+      ],
+      "correct_index": 0,
+      "explanation": "مع الأسماء المعدودة الجمع (people) نستخدم fewer وليس less."
+    },
+    {
+      "id": "L3-CH6-11",
+      "level": 3,
+      "chapter": 6,
+      "chapter_title": "Comparisons and Contrasts",
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Target",
+      "options": [
+        "A) start",
+        "B) mistake",
+        "C) goal",
+        "D) reward"
+      ],
+      "correct_index": 2,
+      "explanation": "هدف = goal"
+    },
+    {
+      "id": "L3-CH6-12",
+      "level": 3,
+      "chapter": 6,
+      "chapter_title": "Comparisons and Contrasts",
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Tunnel",
+      "options": [
+        "A) tall tower",
+        "B) underground passage",
+        "C) wide bridge",
+        "D) deep lake"
+      ],
+      "correct_index": 1,
+      "explanation": "نفق = underground passage"
+    },
+    {
+      "id": "L3-CH6-13",
+      "level": 3,
+      "chapter": 6,
+      "chapter_title": "Comparisons and Contrasts",
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Cave",
+      "options": [
+        "A) cavern",
+        "B) roof",
+        "C) valley",
+        "D) island"
+      ],
+      "correct_index": 0,
+      "explanation": "كهف = cavern"
+    },
+    {
+      "id": "L3-CH6-14",
+      "level": 3,
+      "chapter": 6,
+      "chapter_title": "Comparisons and Contrasts",
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Mosque",
+      "options": [
+        "A) library",
+        "B) hospital",
+        "C) market",
+        "D) Muslim place of worship"
+      ],
+      "correct_index": 3,
+      "explanation": "مسجد = Muslim place of worship"
+    },
+    {
+      "id": "L3-CH6-15",
+      "level": 3,
+      "chapter": 6,
+      "chapter_title": "Comparisons and Contrasts",
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Arabesques",
+      "options": [
+        "A) war songs",
+        "B) ancient laws",
+        "C) decorative patterns",
+        "D) travel maps"
+      ],
+      "correct_index": 2,
+      "explanation": "زخرفة أرابسك = decorative patterns"
+    },
+    {
+      "id": "L3-CH6-16",
+      "level": 3,
+      "chapter": 6,
+      "chapter_title": "Comparisons and Contrasts",
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Mammoths",
+      "options": [
+        "A) birds",
+        "B) giant extinct elephants",
+        "C) fish",
+        "D) insects"
+      ],
+      "correct_index": 1,
+      "explanation": "أفيال الماموث = giant extinct elephants"
+    },
+    {
+      "id": "L3-CH6-17",
+      "level": 3,
+      "chapter": 6,
+      "chapter_title": "Comparisons and Contrasts",
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Destination",
+      "options": [
+        "A) place you are heading to",
+        "B) starting point",
+        "C) souvenir",
+        "D) ticket price"
+      ],
+      "correct_index": 0,
+      "explanation": "وجهة = place you are heading to"
+    },
+    {
+      "id": "L3-CH6-18",
+      "level": 3,
+      "chapter": 6,
+      "chapter_title": "Comparisons and Contrasts",
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Spear",
+      "options": [
+        "A) shield",
+        "B) hat",
+        "C) drum",
+        "D) lance"
+      ],
+      "correct_index": 3,
+      "explanation": "رمح = lance"
+    },
+    {
+      "id": "L3-CH6-19",
+      "level": 3,
+      "chapter": 6,
+      "chapter_title": "Comparisons and Contrasts",
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Cliff",
+      "options": [
+        "A) flat field",
+        "B) small pond",
+        "C) steep rock face",
+        "D) sandy beach"
+      ],
+      "correct_index": 2,
+      "explanation": "جرف صخري = steep rock face"
+    },
+    {
+      "id": "L3-CH6-20",
+      "level": 3,
+      "chapter": 6,
+      "chapter_title": "Comparisons and Contrasts",
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Statue",
+      "options": [
+        "A) painting",
+        "B) sculpture",
+        "C) building",
+        "D) book"
+      ],
+      "correct_index": 1,
+      "explanation": "تمثال = sculpture"
+    },
+    {
+      "id": "L3-CH6-21",
+      "level": 3,
+      "chapter": 6,
+      "chapter_title": "Comparisons and Contrasts",
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Calligraphy",
+      "options": [
+        "A) beautiful handwriting",
+        "B) music",
+        "C) dance",
+        "D) cooking"
+      ],
+      "correct_index": 0,
+      "explanation": "فن الخط = beautiful handwriting"
+    },
+    {
+      "id": "L3-CH6-22",
+      "level": 3,
+      "chapter": 6,
+      "chapter_title": "Comparisons and Contrasts",
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Archaeologist",
+      "options": [
+        "A) weather expert",
+        "B) space scientist",
+        "C) dentist",
+        "D) scientist of ancient remains"
+      ],
+      "correct_index": 3,
+      "explanation": "عالم آثار = scientist of ancient remains"
+    },
+    {
+      "id": "L3-CH6-23",
+      "level": 3,
+      "chapter": 6,
+      "chapter_title": "Comparisons and Contrasts",
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Headdress",
+      "options": [
+        "A) shoe",
+        "B) necklace",
+        "C) head covering",
+        "D) belt"
+      ],
+      "correct_index": 2,
+      "explanation": "غطاء الرأس = head covering"
+    },
+    {
+      "id": "L3-CH6-24",
+      "level": 3,
+      "chapter": 6,
+      "chapter_title": "Comparisons and Contrasts",
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Worship",
+      "options": [
+        "A) ignore",
+        "B) pray to",
+        "C) fight",
+        "D) sell"
+      ],
+      "correct_index": 1,
+      "explanation": "يعبد = pray to"
+    },
+    {
+      "id": "L3-CH6-25",
+      "level": 3,
+      "chapter": 6,
+      "chapter_title": "Comparisons and Contrasts",
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Crawl",
+      "options": [
+        "A) creep",
+        "B) jump",
+        "C) fly",
+        "D) run"
+      ],
+      "correct_index": 0,
+      "explanation": "يزحف = creep"
+    },
+    {
+      "id": "L3-CH6-26",
+      "level": 3,
+      "chapter": 6,
+      "chapter_title": "Comparisons and Contrasts",
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Foretell",
+      "options": [
+        "A) remember",
+        "B) explain",
+        "C) hide",
+        "D) predict"
+      ],
+      "correct_index": 3,
+      "explanation": "يتنبأ = predict"
+    },
+    {
+      "id": "L3-CH6-27",
+      "level": 3,
+      "chapter": 6,
+      "chapter_title": "Comparisons and Contrasts",
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Depict",
+      "options": [
+        "A) destroy",
+        "B) delete",
+        "C) portray",
+        "D) buy"
+      ],
+      "correct_index": 2,
+      "explanation": "يصور = portray"
+    },
+    {
+      "id": "L3-CH6-28",
+      "level": 3,
+      "chapter": 6,
+      "chapter_title": "Comparisons and Contrasts",
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Admire",
+      "options": [
+        "A) hate",
+        "B) respect",
+        "C) ignore",
+        "D) fear"
+      ],
+      "correct_index": 1,
+      "explanation": "يعجب بـ / يحترم = respect"
+    },
+    {
+      "id": "L3-CH6-29",
+      "level": 3,
+      "chapter": 6,
+      "chapter_title": "Comparisons and Contrasts",
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Come upon",
+      "options": [
+        "A) find by chance",
+        "B) search for",
+        "C) throw away",
+        "D) sell"
+      ],
+      "correct_index": 0,
+      "explanation": "يجد بالصدفة = find by chance"
+    },
+    {
+      "id": "L3-CH6-30",
+      "level": 3,
+      "chapter": 6,
+      "chapter_title": "Comparisons and Contrasts",
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Essential",
+      "options": [
+        "A) optional",
+        "B) useless",
+        "C) rare",
+        "D) necessary"
+      ],
+      "correct_index": 3,
+      "explanation": "أساسي = necessary"
+    },
+    {
+      "id": "L3-CH6-31",
+      "level": 3,
+      "chapter": 6,
+      "chapter_title": "Comparisons and Contrasts",
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Paleolithic",
+      "options": [
+        "A) Iron Age",
+        "B) Information Age",
+        "C) Old Stone Age",
+        "D) Industrial Age"
+      ],
+      "correct_index": 2,
+      "explanation": "العصر الحجري القديم = Old Stone Age"
+    },
+    {
+      "id": "L3-CH6-32",
+      "level": 3,
+      "chapter": 6,
+      "chapter_title": "Comparisons and Contrasts",
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Holy",
+      "options": [
+        "A) ordinary",
+        "B) sacred",
+        "C) dirty",
+        "D) ancient"
+      ],
+      "correct_index": 1,
+      "explanation": "مقدس = sacred"
+    },
+    {
+      "id": "L3-CH6-33",
+      "level": 3,
+      "chapter": 6,
+      "chapter_title": "Comparisons and Contrasts",
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Exquisite",
+      "options": [
+        "A) beautiful and fine",
+        "B) rough",
+        "C) cheap",
+        "D) plain"
+      ],
+      "correct_index": 0,
+      "explanation": "رائع ومتقن = beautiful and fine"
+    },
+    {
+      "id": "L3-CH6-34",
+      "level": 3,
+      "chapter": 6,
+      "chapter_title": "Comparisons and Contrasts",
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Significant",
+      "options": [
+        "A) tiny",
+        "B) boring",
+        "C) hidden",
+        "D) important"
+      ],
+      "correct_index": 3,
+      "explanation": "مهم = important"
+    },
+    {
+      "id": "L3-CH6-35",
+      "level": 3,
+      "chapter": 6,
+      "chapter_title": "Comparisons and Contrasts",
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Functional",
+      "options": [
+        "A) broken",
+        "B) decorative only",
+        "C) working well",
+        "D) expensive"
+      ],
+      "correct_index": 2,
+      "explanation": "فعال = working well"
+    },
+    {
+      "id": "L3-CH6-36",
+      "level": 3,
+      "chapter": 6,
+      "chapter_title": "Comparisons and Contrasts",
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Objective",
+      "options": [
+        "A) prejudiced",
+        "B) unbiased",
+        "C) emotional",
+        "D) careless"
+      ],
+      "correct_index": 1,
+      "explanation": "موضوعي = unbiased"
+    },
+    {
+      "id": "L3-CH6-37",
+      "level": 3,
+      "chapter": 6,
+      "chapter_title": "Comparisons and Contrasts",
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Subjective",
+      "options": [
+        "A) based on personal opinion",
+        "B) based on facts",
+        "C) scientific",
+        "D) neutral"
+      ],
+      "correct_index": 0,
+      "explanation": "ذاتي = based on personal opinion"
+    },
+    {
+      "level": 3,
+      "chapter": 6,
+      "chapter_title": "Comparisons and Contrasts",
+      "type": "grammar_bank",
+      "question": "This exam is ___ than the previous one.",
+      "options": [
+        "A) far more difficult",
+        "B) far difficulter",
+        "C) more difficultest",
+        "D) very more difficult"
+      ],
+      "correct_index": 0,
+      "explanation": "يمكن تقوية المقارنة بكلمة far أو much قبل more + adjective.",
+      "id": "L3-CH6-38"
+    },
+    {
+      "level": 3,
+      "chapter": 6,
+      "chapter_title": "Comparisons and Contrasts",
+      "type": "grammar_bank",
+      "question": "Both Sam ___ Nora passed the final exam.",
+      "options": [
+        "A) or",
+        "B) nor",
+        "C) and",
+        "D) but"
+      ],
+      "correct_index": 2,
+      "explanation": "التركيب الصحيح هو Both ... and.",
+      "id": "L3-CH6-39"
+    },
+    {
+      "level": 3,
+      "chapter": 6,
+      "chapter_title": "Comparisons and Contrasts",
+      "type": "grammar_bank",
+      "question": "The instructions were quite ___.",
+      "options": [
+        "A) confused",
+        "B) confusing",
+        "C) confuse",
+        "D) confuses"
+      ],
+      "correct_index": 1,
+      "explanation": "التعليمات هي التي تسبب الشعور بالارتباك لذلك نستخدم confusing.",
+      "id": "L3-CH6-40"
+    },
+    {
+      "id": "L3-CH7-01",
+      "level": 3,
+      "chapter": 7,
+      "chapter_title": "The Passive Voice",
+      "type": "grammar",
+      "question": "What is the form of the passive voice?",
+      "options": [
+        "A) be + verb-ing only",
+        "B) have + V1",
+        "C) be + V3",
+        "D) do + V1"
+      ],
+      "correct_index": 2,
+      "explanation": "صيغة المبني للمجهول هي أحد أشكال be + التصريف الثالث للفعل (V3)."
+    },
+    {
+      "id": "L3-CH7-02",
+      "level": 3,
+      "chapter": 7,
+      "chapter_title": "The Passive Voice",
+      "type": "grammar",
+      "question": "The sun ___ by nine planets.",
+      "options": [
+        "A) orbits",
+        "B) is orbiting",
+        "C) orbited",
+        "D) is orbited"
+      ],
+      "correct_index": 3,
+      "explanation": "التركيز على المفعول به (الشمس) في الحاضر البسيط المبني للمجهول: is orbited."
+    },
+    {
+      "id": "L3-CH7-03",
+      "level": 3,
+      "chapter": 7,
+      "chapter_title": "The Passive Voice",
+      "type": "grammar",
+      "question": "Uranus ___ by Sir William Herschel.",
+      "options": [
+        "A) discovered",
+        "B) was discovered",
+        "C) has discover",
+        "D) is discovering"
+      ],
+      "correct_index": 1,
+      "explanation": "في الماضي البسيط المبني للمجهول للمفرد نستخدم was + V3."
+    },
+    {
+      "id": "L3-CH7-04",
+      "level": 3,
+      "chapter": 7,
+      "chapter_title": "The Passive Voice",
+      "type": "grammar",
+      "question": "Satellites are used ___ explore space.",
+      "options": [
+        "A) for",
+        "B) at",
+        "C) of",
+        "D) to"
+      ],
+      "correct_index": 3,
+      "explanation": "نستخدم be used to + الفعل الأصلي للتعبير عن الغرض."
+    },
+    {
+      "id": "L3-CH7-05",
+      "level": 3,
+      "chapter": 7,
+      "chapter_title": "The Passive Voice",
+      "type": "grammar",
+      "question": "Satellites are used ___ exploring space.",
+      "options": [
+        "A) for",
+        "B) to",
+        "C) of",
+        "D) at"
+      ],
+      "correct_index": 0,
+      "explanation": "نستخدم be used for + verb-ing للتعبير عن الغرض."
+    },
+    {
+      "id": "L3-CH7-06",
+      "level": 3,
+      "chapter": 7,
+      "chapter_title": "The Passive Voice",
+      "type": "grammar",
+      "question": "The moon is not ___ of green cheese.",
+      "options": [
+        "A) composes",
+        "B) composing",
+        "C) composed",
+        "D) compose"
+      ],
+      "correct_index": 2,
+      "explanation": "التركيب الصحيح هو be composed of (يتألف من)."
+    },
+    {
+      "id": "L3-CH7-07",
+      "level": 3,
+      "chapter": 7,
+      "chapter_title": "The Passive Voice",
+      "type": "grammar",
+      "question": "___ Earth, Mercury has no atmosphere.",
+      "options": [
+        "A) Because of",
+        "B) Unlike",
+        "C) So",
+        "D) Because"
+      ],
+      "correct_index": 1,
+      "explanation": "نستخدم Unlike متبوعة بعبارة اسمية لإظهار الاختلاف."
+    },
+    {
+      "id": "L3-CH7-08",
+      "level": 3,
+      "chapter": 7,
+      "chapter_title": "The Passive Voice",
+      "type": "grammar",
+      "question": "New stars ___ discovered by astronomers.",
+      "options": [
+        "A) has been",
+        "B) are been",
+        "C) have been",
+        "D) have"
+      ],
+      "correct_index": 2,
+      "explanation": "في الحاضر التام المبني للمجهول مع الجمع (stars) نستخدم have been + V3."
+    },
+    {
+      "id": "L3-CH7-09",
+      "level": 3,
+      "chapter": 7,
+      "chapter_title": "The Passive Voice",
+      "type": "grammar",
+      "question": "Passenger jets ___ being designed.",
+      "options": [
+        "A) are",
+        "B) have",
+        "C) is",
+        "D) were"
+      ],
+      "correct_index": 0,
+      "explanation": "في الحاضر المستمر المبني للمجهول مع الجمع نستخدم are being + V3."
+    },
+    {
+      "id": "L3-CH7-10",
+      "level": 3,
+      "chapter": 7,
+      "chapter_title": "The Passive Voice",
+      "type": "grammar",
+      "question": "Life on Earth may ___ destroyed.",
+      "options": [
+        "A) is",
+        "B) be",
+        "C) being",
+        "D) been"
+      ],
+      "correct_index": 1,
+      "explanation": "في المبني للمجهول مع الأفعال الناقصة (modals) نستخدم modal + be + V3."
+    },
+    {
+      "id": "L3-CH7-11",
+      "level": 3,
+      "chapter": 7,
+      "chapter_title": "The Passive Voice",
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Hemisphere",
+      "options": [
+        "A) part of the eye",
+        "B) bone",
+        "C) muscle",
+        "D) half of the brain"
+      ],
+      "correct_index": 3,
+      "explanation": "فص دماغي = half of the brain"
+    },
+    {
+      "id": "L3-CH7-12",
+      "level": 3,
+      "chapter": 7,
+      "chapter_title": "The Passive Voice",
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Intuition",
+      "options": [
+        "A) proof",
+        "B) memory",
+        "C) gut feeling",
+        "D) calculation"
+      ],
+      "correct_index": 2,
+      "explanation": "حدس = gut feeling"
+    },
+    {
+      "id": "L3-CH7-13",
+      "level": 3,
+      "chapter": 7,
+      "chapter_title": "The Passive Voice",
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Neuroscientist",
+      "options": [
+        "A) heart surgeon",
+        "B) brain researcher",
+        "C) lawyer",
+        "D) pilot"
+      ],
+      "correct_index": 1,
+      "explanation": "عالم أعصاب = brain researcher"
+    },
+    {
+      "id": "L3-CH7-14",
+      "level": 3,
+      "chapter": 7,
+      "chapter_title": "The Passive Voice",
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Prose",
+      "options": [
+        "A) ordinary written language",
+        "B) poetry",
+        "C) song",
+        "D) drawing"
+      ],
+      "correct_index": 0,
+      "explanation": "نثر = ordinary written language"
+    },
+    {
+      "id": "L3-CH7-15",
+      "level": 3,
+      "chapter": 7,
+      "chapter_title": "The Passive Voice",
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Origin",
+      "options": [
+        "A) end",
+        "B) result",
+        "C) copy",
+        "D) source"
+      ],
+      "correct_index": 3,
+      "explanation": "أصل = source"
+    },
+    {
+      "id": "L3-CH7-16",
+      "level": 3,
+      "chapter": 7,
+      "chapter_title": "The Passive Voice",
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Colleague",
+      "options": [
+        "A) enemy",
+        "B) customer",
+        "C) co-worker",
+        "D) relative"
+      ],
+      "correct_index": 2,
+      "explanation": "زميل = co-worker"
+    },
+    {
+      "id": "L3-CH7-17",
+      "level": 3,
+      "chapter": 7,
+      "chapter_title": "The Passive Voice",
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Insight",
+      "options": [
+        "A) misunderstanding",
+        "B) deep understanding",
+        "C) blindness",
+        "D) rumor"
+      ],
+      "correct_index": 1,
+      "explanation": "رؤية استبصارية = deep understanding"
+    },
+    {
+      "id": "L3-CH7-18",
+      "level": 3,
+      "chapter": 7,
+      "chapter_title": "The Passive Voice",
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Insomnia",
+      "options": [
+        "A) sleeplessness",
+        "B) nightmares",
+        "C) snoring",
+        "D) dreaming"
+      ],
+      "correct_index": 0,
+      "explanation": "أرق = sleeplessness"
+    },
+    {
+      "id": "L3-CH7-19",
+      "level": 3,
+      "chapter": 7,
+      "chapter_title": "The Passive Voice",
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Maturation",
+      "options": [
+        "A) decline",
+        "B) birth",
+        "C) delay",
+        "D) development to full growth"
+      ],
+      "correct_index": 3,
+      "explanation": "نضج = development to full growth"
+    },
+    {
+      "id": "L3-CH7-20",
+      "level": 3,
+      "chapter": 7,
+      "chapter_title": "The Passive Voice",
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Exposed",
+      "options": [
+        "A) protected",
+        "B) hidden",
+        "C) uncovered",
+        "D) wrapped"
+      ],
+      "correct_index": 2,
+      "explanation": "مكشوف = uncovered"
+    },
+    {
+      "id": "L3-CH7-21",
+      "level": 3,
+      "chapter": 7,
+      "chapter_title": "The Passive Voice",
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Rotate",
+      "options": [
+        "A) stand still",
+        "B) turn around",
+        "C) fall",
+        "D) stop"
+      ],
+      "correct_index": 1,
+      "explanation": "يدور = turn around"
+    },
+    {
+      "id": "L3-CH7-22",
+      "level": 3,
+      "chapter": 7,
+      "chapter_title": "The Passive Voice",
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Repressed",
+      "options": [
+        "A) held back",
+        "B) released",
+        "C) encouraged",
+        "D) expressed"
+      ],
+      "correct_index": 0,
+      "explanation": "مكبوح = held back"
+    },
+    {
+      "id": "L3-CH7-23",
+      "level": 3,
+      "chapter": 7,
+      "chapter_title": "The Passive Voice",
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Consonant",
+      "options": [
+        "A) clashing",
+        "B) noisy",
+        "C) silent",
+        "D) in harmony"
+      ],
+      "correct_index": 3,
+      "explanation": "منسجم = in harmony"
+    },
+    {
+      "id": "L3-CH7-24",
+      "level": 3,
+      "chapter": 7,
+      "chapter_title": "The Passive Voice",
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Dissonant",
+      "options": [
+        "A) harmonious",
+        "B) pleasant",
+        "C) clashing",
+        "D) quiet"
+      ],
+      "correct_index": 2,
+      "explanation": "نشاز = clashing"
+    },
+    {
+      "id": "L3-CH7-25",
+      "level": 3,
+      "chapter": 7,
+      "chapter_title": "The Passive Voice",
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Mature",
+      "options": [
+        "A) childish",
+        "B) fully grown",
+        "C) new",
+        "D) weak"
+      ],
+      "correct_index": 1,
+      "explanation": "ناضج = fully grown"
+    },
+    {
+      "level": 3,
+      "chapter": 7,
+      "chapter_title": "The Passive Voice",
+      "type": "grammar_bank",
+      "question": "The new bridge ___ next year.",
+      "options": [
+        "A) will build",
+        "B) will be built",
+        "C) is building",
+        "D) built"
+      ],
+      "correct_index": 1,
+      "explanation": "المستقبل المبني للمجهول يتكون من will be + V3.",
+      "id": "L3-CH7-26"
+    },
+    {
+      "level": 3,
+      "chapter": 7,
+      "chapter_title": "The Passive Voice",
+      "type": "grammar_bank",
+      "question": "English ___ in many countries.",
+      "options": [
+        "A) speaks",
+        "B) is spoken",
+        "C) spoke",
+        "D) has speak"
+      ],
+      "correct_index": 1,
+      "explanation": "الحاضر البسيط المبني للمجهول للمفرد: is spoken.",
+      "id": "L3-CH7-27"
+    },
+    {
+      "level": 3,
+      "chapter": 7,
+      "chapter_title": "The Passive Voice",
+      "type": "grammar_bank",
+      "question": "The letter ___ yesterday morning.",
+      "options": [
+        "A) sent",
+        "B) was sent",
+        "C) is sent",
+        "D) has sent"
+      ],
+      "correct_index": 1,
+      "explanation": "الماضي البسيط المبني للمجهول: was sent.",
+      "id": "L3-CH7-28"
+    },
+    {
+      "id": "L3-CH8-01",
+      "level": 3,
+      "chapter": 8,
+      "chapter_title": "Quotations, Generalizations and Adjective Clauses",
+      "type": "grammar",
+      "question": "A direct quotation ___.",
+      "options": [
+        "A) repeats the speaker's exact words in quotation marks",
+        "B) changes the tenses",
+        "C) always uses that",
+        "D) reports the idea without quotation marks"
+      ],
+      "correct_index": 0,
+      "explanation": "الاقتباس المباشر ينقل كلام المتحدث حرفياً بين علامات اقتباس."
+    },
+    {
+      "id": "L3-CH8-02",
+      "level": 3,
+      "chapter": 8,
+      "chapter_title": "Quotations, Generalizations and Adjective Clauses",
+      "type": "grammar",
+      "question": "He said, \"I don't want to take a lot of medicine.\" Which is the indirect speech?",
+      "options": [
+        "A) He said I don't want to take a lot of medicine.",
+        "B) He said he doesn't wanted to take a lot of medicine.",
+        "C) He said he won't want a lot of medicine.",
+        "D) He said he didn't want to take a lot of medicine."
+      ],
+      "correct_index": 3,
+      "explanation": "في الكلام المنقول نحذف علامات الاقتباس ونغير الضمير ونرجع بالزمن خطوة للخلف."
+    },
+    {
+      "id": "L3-CH8-03",
+      "level": 3,
+      "chapter": 8,
+      "chapter_title": "Quotations, Generalizations and Adjective Clauses",
+      "type": "grammar",
+      "question": "She said, \"I have never gone to a faith healer.\" → She said she ___ never gone to a faith healer.",
+      "options": [
+        "A) had",
+        "B) have",
+        "C) has",
+        "D) was"
+      ],
+      "correct_index": 0,
+      "explanation": "الحاضر التام (have gone) يتحول إلى الماضي التام (had gone) في الكلام المنقول."
+    },
+    {
+      "id": "L3-CH8-04",
+      "level": 3,
+      "chapter": 8,
+      "chapter_title": "Quotations, Generalizations and Adjective Clauses",
+      "type": "grammar",
+      "question": "He said, \"I will call you.\" → He said he ___ call me.",
+      "options": [
+        "A) can",
+        "B) did",
+        "C) will",
+        "D) would"
+      ],
+      "correct_index": 3,
+      "explanation": "تتحول will إلى would في الكلام المنقول."
+    },
+    {
+      "id": "L3-CH8-05",
+      "level": 3,
+      "chapter": 8,
+      "chapter_title": "Quotations, Generalizations and Adjective Clauses",
+      "type": "grammar",
+      "question": "Which sentence is a correct generalization (uncountable noun)?",
+      "options": [
+        "A) Modern medicine helps many people.",
+        "B) The modern medicine helps many people.",
+        "C) Modern medicines helps many people.",
+        "D) A modern medicine helps many people."
+      ],
+      "correct_index": 0,
+      "explanation": "في التعميمات مع الأسماء غير المعدودة لا نستخدم أداة تعريف أو تنكير."
+    },
+    {
+      "id": "L3-CH8-06",
+      "level": 3,
+      "chapter": 8,
+      "chapter_title": "Quotations, Generalizations and Adjective Clauses",
+      "type": "grammar",
+      "question": "Which article do we usually NOT use in general statements?",
+      "options": [
+        "A) a",
+        "B) no article",
+        "C) an",
+        "D) the"
+      ],
+      "correct_index": 3,
+      "explanation": "عادةً لا نستخدم أداة التعريف the في الجمل العامة والتعميمات."
+    },
+    {
+      "id": "L3-CH8-07",
+      "level": 3,
+      "chapter": 8,
+      "chapter_title": "Quotations, Generalizations and Adjective Clauses",
+      "type": "grammar",
+      "question": "The woman thanked the doctor ___ treatment had cured her.",
+      "options": [
+        "A) which",
+        "B) who",
+        "C) where",
+        "D) whose"
+      ],
+      "correct_index": 3,
+      "explanation": "نستخدم whose للملكية لتحل محل his/her/their ويتبعها الاسم مباشرة."
+    },
+    {
+      "id": "L3-CH8-08",
+      "level": 3,
+      "chapter": 8,
+      "chapter_title": "Quotations, Generalizations and Adjective Clauses",
+      "type": "grammar",
+      "question": "Which clause cannot use 'that'?",
+      "options": [
+        "A) restrictive",
+        "B) both",
+        "C) neither",
+        "D) non-restrictive"
+      ],
+      "correct_index": 3,
+      "explanation": "لا يجوز استخدام that في جمل الوصل غير المقيدة (المفصولة بفواصل)."
+    },
+    {
+      "id": "L3-CH8-09",
+      "level": 3,
+      "chapter": 8,
+      "chapter_title": "Quotations, Generalizations and Adjective Clauses",
+      "type": "grammar",
+      "question": "The 1950s were a time ___ doctors still made house calls.",
+      "options": [
+        "A) when",
+        "B) whose",
+        "C) where",
+        "D) who"
+      ],
+      "correct_index": 0,
+      "explanation": "نستخدم when بعد الأسماء الدالة على الزمن."
+    },
+    {
+      "id": "L3-CH8-10",
+      "level": 3,
+      "chapter": 8,
+      "chapter_title": "Quotations, Generalizations and Adjective Clauses",
+      "type": "grammar",
+      "question": "Ancient Egypt was a place ___ people used garlic frequently for medicine.",
+      "options": [
+        "A) whose",
+        "B) who",
+        "C) where",
+        "D) when"
+      ],
+      "correct_index": 2,
+      "explanation": "نستخدم where بعد الأسماء الدالة على المكان."
+    },
+    {
+      "id": "L3-CH8-11",
+      "level": 3,
+      "chapter": 8,
+      "chapter_title": "Quotations, Generalizations and Adjective Clauses",
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Breakthrough",
+      "options": [
+        "A) major discovery",
+        "B) small mistake",
+        "C) long delay",
+        "D) old habit"
+      ],
+      "correct_index": 0,
+      "explanation": "اكتشاف كبير = major discovery"
+    },
+    {
+      "id": "L3-CH8-12",
+      "level": 3,
+      "chapter": 8,
+      "chapter_title": "Quotations, Generalizations and Adjective Clauses",
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Xenotransplant",
+      "options": [
+        "A) blood test",
+        "B) x-ray",
+        "C) vaccine",
+        "D) transplant from another species"
+      ],
+      "correct_index": 3,
+      "explanation": "زراعة عضو من نوع آخر = transplant from another species"
+    },
+    {
+      "id": "L3-CH8-13",
+      "level": 3,
+      "chapter": 8,
+      "chapter_title": "Quotations, Generalizations and Adjective Clauses",
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Surgery",
+      "options": [
+        "A) medicine",
+        "B) diet",
+        "C) operation",
+        "D) exercise"
+      ],
+      "correct_index": 2,
+      "explanation": "عملية جراحية = operation"
+    },
+    {
+      "id": "L3-CH8-14",
+      "level": 3,
+      "chapter": 8,
+      "chapter_title": "Quotations, Generalizations and Adjective Clauses",
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Concerns",
+      "options": [
+        "A) pleases",
+        "B) worries",
+        "C) amuses",
+        "D) bores"
+      ],
+      "correct_index": 1,
+      "explanation": "يقلق = worries"
+    },
+    {
+      "id": "L3-CH8-15",
+      "level": 3,
+      "chapter": 8,
+      "chapter_title": "Quotations, Generalizations and Adjective Clauses",
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Conception",
+      "options": [
+        "A) start of pregnancy",
+        "B) birth",
+        "C) illness",
+        "D) adoption"
+      ],
+      "correct_index": 0,
+      "explanation": "بداية الحمل = start of pregnancy"
+    },
+    {
+      "id": "L3-CH8-16",
+      "level": 3,
+      "chapter": 8,
+      "chapter_title": "Quotations, Generalizations and Adjective Clauses",
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Bio-synthetics",
+      "options": [
+        "A) natural herbs",
+        "B) plastic toys",
+        "C) computer programs",
+        "D) artificial organs"
+      ],
+      "correct_index": 3,
+      "explanation": "أعضاء اصطناعية = artificial organs"
+    },
+    {
+      "id": "L3-CH8-17",
+      "level": 3,
+      "chapter": 8,
+      "chapter_title": "Quotations, Generalizations and Adjective Clauses",
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Fertility",
+      "options": [
+        "A) sickness",
+        "B) old age",
+        "C) ability to reproduce",
+        "D) weakness"
+      ],
+      "correct_index": 2,
+      "explanation": "الخصوبة = ability to reproduce"
+    },
+    {
+      "id": "L3-CH8-18",
+      "level": 3,
+      "chapter": 8,
+      "chapter_title": "Quotations, Generalizations and Adjective Clauses",
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Supply (n)",
+      "options": [
+        "A) demand",
+        "B) stock",
+        "C) shortage",
+        "D) waste"
+      ],
+      "correct_index": 1,
+      "explanation": "مخزون = stock"
+    },
+    {
+      "id": "L3-CH8-19",
+      "level": 3,
+      "chapter": 8,
+      "chapter_title": "Quotations, Generalizations and Adjective Clauses",
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Triplets",
+      "options": [
+        "A) three babies born together",
+        "B) two babies",
+        "C) three friends",
+        "D) four seasons"
+      ],
+      "correct_index": 0,
+      "explanation": "توأم ثلاثي = three babies born together"
+    },
+    {
+      "id": "L3-CH8-20",
+      "level": 3,
+      "chapter": 8,
+      "chapter_title": "Quotations, Generalizations and Adjective Clauses",
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Physician",
+      "options": [
+        "A) nurse",
+        "B) patient",
+        "C) pharmacist",
+        "D) doctor"
+      ],
+      "correct_index": 3,
+      "explanation": "طبيب معالج = doctor"
+    },
+    {
+      "id": "L3-CH8-21",
+      "level": 3,
+      "chapter": 8,
+      "chapter_title": "Quotations, Generalizations and Adjective Clauses",
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Diagnose",
+      "options": [
+        "A) cure an illness",
+        "B) cause an illness",
+        "C) identify an illness",
+        "D) ignore an illness"
+      ],
+      "correct_index": 2,
+      "explanation": "يشخص = identify an illness"
+    },
+    {
+      "id": "L3-CH8-22",
+      "level": 3,
+      "chapter": 8,
+      "chapter_title": "Quotations, Generalizations and Adjective Clauses",
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Treat",
+      "options": [
+        "A) infect",
+        "B) give medical care to",
+        "C) blame",
+        "D) pay"
+      ],
+      "correct_index": 1,
+      "explanation": "يعالج = give medical care to"
+    },
+    {
+      "id": "L3-CH8-23",
+      "level": 3,
+      "chapter": 8,
+      "chapter_title": "Quotations, Generalizations and Adjective Clauses",
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Conceive",
+      "options": [
+        "A) become pregnant",
+        "B) give birth",
+        "C) fall ill",
+        "D) adopt"
+      ],
+      "correct_index": 0,
+      "explanation": "تحمل بجنين = become pregnant"
+    },
+    {
+      "id": "L3-CH8-24",
+      "level": 3,
+      "chapter": 8,
+      "chapter_title": "Quotations, Generalizations and Adjective Clauses",
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Alter",
+      "options": [
+        "A) keep",
+        "B) repeat",
+        "C) count",
+        "D) change"
+      ],
+      "correct_index": 3,
+      "explanation": "يغير = change"
+    },
+    {
+      "id": "L3-CH8-25",
+      "level": 3,
+      "chapter": 8,
+      "chapter_title": "Quotations, Generalizations and Adjective Clauses",
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Beneficial",
+      "options": [
+        "A) harmful",
+        "B) useless",
+        "C) helpful",
+        "D) dangerous"
+      ],
+      "correct_index": 2,
+      "explanation": "مفيد = helpful"
+    },
+    {
+      "id": "L3-CH8-26",
+      "level": 3,
+      "chapter": 8,
+      "chapter_title": "Quotations, Generalizations and Adjective Clauses",
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Ethnical",
+      "options": [
+        "A) political",
+        "B) racial",
+        "C) financial",
+        "D) medical"
+      ],
+      "correct_index": 1,
+      "explanation": "عرقي = racial"
+    },
+    {
+      "id": "L3-CH8-27",
+      "level": 3,
+      "chapter": 8,
+      "chapter_title": "Quotations, Generalizations and Adjective Clauses",
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Fertilized",
+      "options": [
+        "A) made fertile",
+        "B) destroyed",
+        "C) dried",
+        "D) frozen"
+      ],
+      "correct_index": 0,
+      "explanation": "مخصب = made fertile"
+    },
+    {
+      "id": "L3-CH8-28",
+      "level": 3,
+      "chapter": 8,
+      "chapter_title": "Quotations, Generalizations and Adjective Clauses",
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Moral",
+      "options": [
+        "A) selfish",
+        "B) illegal",
+        "C) careless",
+        "D) ethical"
+      ],
+      "correct_index": 3,
+      "explanation": "أخلاقي = ethical"
+    },
+    {
+      "id": "L3-CH8-29",
+      "level": 3,
+      "chapter": 8,
+      "chapter_title": "Quotations, Generalizations and Adjective Clauses",
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Rapidly",
+      "options": [
+        "A) slowly",
+        "B) carefully",
+        "C) quickly",
+        "D) rarely"
+      ],
+      "correct_index": 2,
+      "explanation": "بسرعة = quickly"
+    },
+    {
+      "level": 3,
+      "chapter": 8,
+      "chapter_title": "Quotations, Generalizations and Adjective Clauses",
+      "type": "grammar_bank",
+      "question": "She asked me where I ___.",
+      "options": [
+        "A) live",
+        "B) do live",
+        "C) lived",
+        "D) did live"
+      ],
+      "correct_index": 2,
+      "explanation": "في الكلام المنقول نرجع بالزمن للماضي ولا نستخدم inversion أو do/did.",
+      "id": "L3-CH8-30"
+    },
+    {
+      "level": 3,
+      "chapter": 8,
+      "chapter_title": "Quotations, Generalizations and Adjective Clauses",
+      "type": "grammar_bank",
+      "question": "___ honesty is an important value.",
+      "options": [
+        "A) The",
+        "B) A",
+        "C) An",
+        "D) No article"
+      ],
+      "correct_index": 3,
+      "explanation": "الأسماء المجردة غير المعدودة في التعميم لا تأخذ أداة.",
+      "id": "L3-CH8-31"
+    },
+    {
+      "level": 3,
+      "chapter": 8,
+      "chapter_title": "Quotations, Generalizations and Adjective Clauses",
+      "type": "grammar_bank",
+      "question": "The author ___ book won the prize gave a speech.",
+      "options": [
+        "A) who",
+        "B) whom",
+        "C) whose",
+        "D) which"
+      ],
+      "correct_index": 2,
+      "explanation": "whose تفيد الملكية (the author's book).",
+      "id": "L3-CH8-32"
+    },
+    {
+      "id": "L3-CH9-01",
+      "level": 3,
+      "chapter": 9,
+      "chapter_title": "Headlines, Gerunds, Infinitives and Causatives",
+      "type": "grammar",
+      "question": "In newspaper headlines we usually omit ___.",
+      "options": [
+        "A) be verbs and articles",
+        "B) all nouns",
+        "C) all adjectives",
+        "D) all verbs"
+      ],
+      "correct_index": 0,
+      "explanation": "في عناوين الصحف نحذف أفعال الكون (be) وأدوات التعريف والتنكير (a, an, the)."
+    },
+    {
+      "id": "L3-CH9-02",
+      "level": 3,
+      "chapter": 9,
+      "chapter_title": "Headlines, Gerunds, Infinitives and Causatives",
+      "type": "grammar",
+      "question": "Which is the correct headline of \"A man was killed by a hit and run driver.\"?",
+      "options": [
+        "A) A Man Was Killed By A Hit And Run Driver.",
+        "B) Man Killed By Hit And Run Driver",
+        "C) Man Killed by Hit and Run Driver",
+        "D) Man was killed by hit and run driver"
+      ],
+      "correct_index": 2,
+      "explanation": "نحذف was وa، ونكتب حروف الجر وأدوات الربط (by, and) بحروف صغيرة، وبدون نقطة في النهاية."
+    },
+    {
+      "id": "L3-CH9-03",
+      "level": 3,
+      "chapter": 9,
+      "chapter_title": "Headlines, Gerunds, Infinitives and Causatives",
+      "type": "grammar",
+      "question": "First National Bank, (which is) protected by Benson Security, was robbed yesterday. Which words can be omitted?",
+      "options": [
+        "A) Benson",
+        "B) was robbed",
+        "C) which is",
+        "D) protected"
+      ],
+      "correct_index": 2,
+      "explanation": "يمكن اختصار جملة الوصل بحذف ضمير الوصل مع فعل الكون (which is) معاً."
+    },
+    {
+      "id": "L3-CH9-04",
+      "level": 3,
+      "chapter": 9,
+      "chapter_title": "Headlines, Gerunds, Infinitives and Causatives",
+      "type": "grammar",
+      "question": "Most newspapers are interested in ___ the news accurately.",
+      "options": [
+        "A) report",
+        "B) to report",
+        "C) reports",
+        "D) reporting"
+      ],
+      "correct_index": 3,
+      "explanation": "بعد حروف الجر (مثل in, about, on, of) نستخدم الفعل بصيغة ing (gerund)."
+    },
+    {
+      "id": "L3-CH9-05",
+      "level": 3,
+      "chapter": 9,
+      "chapter_title": "Headlines, Gerunds, Infinitives and Causatives",
+      "type": "grammar",
+      "question": "Reggie enjoys ___ for the evening paper.",
+      "options": [
+        "A) works",
+        "B) to work",
+        "C) work",
+        "D) working"
+      ],
+      "correct_index": 3,
+      "explanation": "الفعل enjoy يتبعه دائماً gerund (verb-ing)."
+    },
+    {
+      "id": "L3-CH9-06",
+      "level": 3,
+      "chapter": 9,
+      "chapter_title": "Headlines, Gerunds, Infinitives and Causatives",
+      "type": "grammar",
+      "question": "It is difficult ___ a good movie.",
+      "options": [
+        "A) making",
+        "B) makes",
+        "C) make",
+        "D) to make"
+      ],
+      "correct_index": 3,
+      "explanation": "بعد تركيب It is + صفة نستخدم المصدر (to + base verb)."
+    },
+    {
+      "id": "L3-CH9-07",
+      "level": 3,
+      "chapter": 9,
+      "chapter_title": "Headlines, Gerunds, Infinitives and Causatives",
+      "type": "grammar",
+      "question": "The film was good ___ for me to watch five times.",
+      "options": [
+        "A) very",
+        "B) so",
+        "C) too",
+        "D) enough"
+      ],
+      "correct_index": 3,
+      "explanation": "تأتي enough بعد الصفة (good enough) لتعطي معنى إيجابياً."
+    },
+    {
+      "id": "L3-CH9-08",
+      "level": 3,
+      "chapter": 9,
+      "chapter_title": "Headlines, Gerunds, Infinitives and Causatives",
+      "type": "grammar",
+      "question": "I got him ___ the car.",
+      "options": [
+        "A) washing",
+        "B) washed",
+        "C) wash",
+        "D) to wash"
+      ],
+      "correct_index": 3,
+      "explanation": "الفعل السببي get هو الوحيد بين الأربعة الذي يأخذ to + الفعل الأصلي."
+    },
+    {
+      "id": "L3-CH9-09",
+      "level": 3,
+      "chapter": 9,
+      "chapter_title": "Headlines, Gerunds, Infinitives and Causatives",
+      "type": "grammar",
+      "question": "I made him ___ the car. (forced)",
+      "options": [
+        "A) washed",
+        "B) washing",
+        "C) wash",
+        "D) to wash"
+      ],
+      "correct_index": 2,
+      "explanation": "بعد الأفعال السببية (make, have, let) نستخدم الفعل الأصلي بدون to."
+    },
+    {
+      "id": "L3-CH9-10",
+      "level": 3,
+      "chapter": 9,
+      "chapter_title": "Headlines, Gerunds, Infinitives and Causatives",
+      "type": "grammar",
+      "question": "I let him ___ the car. (allowed)",
+      "options": [
+        "A) washing",
+        "B) washed",
+        "C) wash",
+        "D) to wash"
+      ],
+      "correct_index": 2,
+      "explanation": "الفعل let بمعنى يسمح يتبعه المفعول به ثم الفعل الأصلي بدون to."
+    },
+    {
+      "id": "L3-CH9-11",
+      "level": 3,
+      "chapter": 9,
+      "chapter_title": "Headlines, Gerunds, Infinitives and Causatives",
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Tricks",
+      "options": [
+        "A) rewards",
+        "B) deceptions",
+        "C) songs",
+        "D) facts"
+      ],
+      "correct_index": 1,
+      "explanation": "خدع = deceptions"
+    },
+    {
+      "id": "L3-CH9-12",
+      "level": 3,
+      "chapter": 9,
+      "chapter_title": "Headlines, Gerunds, Infinitives and Causatives",
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Editorials",
+      "options": [
+        "A) opinion articles by editors",
+        "B) advertisements",
+        "C) weather reports",
+        "D) sports results"
+      ],
+      "correct_index": 0,
+      "explanation": "مقالات افتتاحية = opinion articles by editors"
+    },
+    {
+      "id": "L3-CH9-13",
+      "level": 3,
+      "chapter": 9,
+      "chapter_title": "Headlines, Gerunds, Infinitives and Causatives",
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Doorstep",
+      "options": [
+        "A) roof",
+        "B) garden",
+        "C) window",
+        "D) entrance step"
+      ],
+      "correct_index": 3,
+      "explanation": "عتبة المنزل = entrance step"
+    },
+    {
+      "id": "L3-CH9-14",
+      "level": 3,
+      "chapter": 9,
+      "chapter_title": "Headlines, Gerunds, Infinitives and Causatives",
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Headline",
+      "options": [
+        "A) last paragraph",
+        "B) photo caption",
+        "C) title of a news story",
+        "D) signature"
+      ],
+      "correct_index": 2,
+      "explanation": "عنوان خبر = title of a news story"
+    },
+    {
+      "id": "L3-CH9-15",
+      "level": 3,
+      "chapter": 9,
+      "chapter_title": "Headlines, Gerunds, Infinitives and Causatives",
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Pitcher",
+      "options": [
+        "A) plate",
+        "B) jug",
+        "C) knife",
+        "D) spoon"
+      ],
+      "correct_index": 1,
+      "explanation": "إبريق = jug"
+    },
+    {
+      "id": "L3-CH9-16",
+      "level": 3,
+      "chapter": 9,
+      "chapter_title": "Headlines, Gerunds, Infinitives and Causatives",
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Password",
+      "options": [
+        "A) secret code",
+        "B) username",
+        "C) address",
+        "D) signature"
+      ],
+      "correct_index": 0,
+      "explanation": "كلمة مرور = secret code"
+    },
+    {
+      "id": "L3-CH9-17",
+      "level": 3,
+      "chapter": 9,
+      "chapter_title": "Headlines, Gerunds, Infinitives and Causatives",
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Tabloid",
+      "options": [
+        "A) scientific journal",
+        "B) dictionary",
+        "C) textbook",
+        "D) gossip newspaper"
+      ],
+      "correct_index": 3,
+      "explanation": "صحيفة فضائح = gossip newspaper"
+    },
+    {
+      "id": "L3-CH9-18",
+      "level": 3,
+      "chapter": 9,
+      "chapter_title": "Headlines, Gerunds, Infinitives and Causatives",
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Mug",
+      "options": [
+        "A) fork",
+        "B) bowl",
+        "C) cup",
+        "D) pan"
+      ],
+      "correct_index": 2,
+      "explanation": "كوب = cup"
+    },
+    {
+      "id": "L3-CH9-19",
+      "level": 3,
+      "chapter": 9,
+      "chapter_title": "Headlines, Gerunds, Infinitives and Causatives",
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Gossip",
+      "options": [
+        "A) facts",
+        "B) rumors",
+        "C) speeches",
+        "D) orders"
+      ],
+      "correct_index": 1,
+      "explanation": "نميمة = rumors"
+    },
+    {
+      "id": "L3-CH9-20",
+      "level": 3,
+      "chapter": 9,
+      "chapter_title": "Headlines, Gerunds, Infinitives and Causatives",
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Register",
+      "options": [
+        "A) sign up",
+        "B) cancel",
+        "C) delete",
+        "D) leave"
+      ],
+      "correct_index": 0,
+      "explanation": "يسجل = sign up"
+    },
+    {
+      "id": "L3-CH9-21",
+      "level": 3,
+      "chapter": 9,
+      "chapter_title": "Headlines, Gerunds, Infinitives and Causatives",
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Overstressed",
+      "options": [
+        "A) relaxed",
+        "B) energetic",
+        "C) bored",
+        "D) extremely tense"
+      ],
+      "correct_index": 3,
+      "explanation": "مرهق للغاية = extremely tense"
+    },
+    {
+      "id": "L3-CH9-22",
+      "level": 3,
+      "chapter": 9,
+      "chapter_title": "Headlines, Gerunds, Infinitives and Causatives",
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Op-ed",
+      "options": [
+        "A) news report",
+        "B) obituary",
+        "C) opinion piece",
+        "D) weather forecast"
+      ],
+      "correct_index": 2,
+      "explanation": "مقال رأي = opinion piece"
+    },
+    {
+      "id": "L3-CH9-23",
+      "level": 3,
+      "chapter": 9,
+      "chapter_title": "Headlines, Gerunds, Infinitives and Causatives",
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Customized",
+      "options": [
+        "A) mass-produced",
+        "B) tailor-made",
+        "C) damaged",
+        "D) borrowed"
+      ],
+      "correct_index": 1,
+      "explanation": "معد خصيصاً = tailor-made"
+    },
+    {
+      "id": "L3-CH9-24",
+      "level": 3,
+      "chapter": 9,
+      "chapter_title": "Headlines, Gerunds, Infinitives and Causatives",
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Yellow journalism",
+      "options": [
+        "A) sensational reporting",
+        "B) scientific reporting",
+        "C) legal reporting",
+        "D) local weather news"
+      ],
+      "correct_index": 0,
+      "explanation": "الصحافة الصفراء = sensational reporting"
+    },
+    {
+      "id": "L3-CH9-25",
+      "level": 3,
+      "chapter": 9,
+      "chapter_title": "Headlines, Gerunds, Infinitives and Causatives",
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: \"hard news\"",
+      "options": [
+        "A) gossip",
+        "B) jokes",
+        "C) advertisements",
+        "D) serious news"
+      ],
+      "correct_index": 3,
+      "explanation": "أخبار جدية = serious news"
+    },
+    {
+      "level": 3,
+      "chapter": 9,
+      "chapter_title": "Headlines, Gerunds, Infinitives and Causatives",
+      "type": "grammar_bank",
+      "question": "Avoid ___ the same mistake twice.",
+      "options": [
+        "A) make",
+        "B) to make",
+        "C) making",
+        "D) made"
+      ],
+      "correct_index": 2,
+      "explanation": "الفعل avoid يتبعه gerund (verb-ing).",
+      "id": "L3-CH9-26"
+    },
+    {
+      "level": 3,
+      "chapter": 9,
+      "chapter_title": "Headlines, Gerunds, Infinitives and Causatives",
+      "type": "grammar_bank",
+      "question": "He is too tired ___ tonight.",
+      "options": [
+        "A) study",
+        "B) studying",
+        "C) to study",
+        "D) studied"
+      ],
+      "correct_index": 2,
+      "explanation": "too + adjective + to + base verb.",
+      "id": "L3-CH9-27"
+    },
+    {
+      "level": 3,
+      "chapter": 9,
+      "chapter_title": "Headlines, Gerunds, Infinitives and Causatives",
+      "type": "grammar_bank",
+      "question": "We had our house ___ last week.",
+      "options": [
+        "A) paint",
+        "B) painting",
+        "C) painted",
+        "D) to paint"
+      ],
+      "correct_index": 2,
+      "explanation": "have + object + V3 تعني أن العمل أُنجز لنا من قِبل شخص آخر.",
+      "id": "L3-CH9-28"
+    },
+    {
+      "id": "L3-CH10-01",
+      "level": 3,
+      "chapter": 10,
+      "chapter_title": "Transitions, Conditionals and Perfect Modals",
+      "type": "grammar",
+      "question": "___ benefiting the community, it would benefit the school.",
+      "options": [
+        "A) Therefore",
+        "B) Also",
+        "C) Because",
+        "D) Besides"
+      ],
+      "correct_index": 3,
+      "explanation": "تُتبع Besides باسم أو gerund وليس بجملة كاملة."
+    },
+    {
+      "id": "L3-CH10-02",
+      "level": 3,
+      "chapter": 10,
+      "chapter_title": "Transitions, Conditionals and Perfect Modals",
+      "type": "grammar",
+      "question": "He is very rich; ___, he lives in a very small house.",
+      "options": [
+        "A) nevertheless",
+        "B) moreover",
+        "C) therefore",
+        "D) since"
+      ],
+      "correct_index": 0,
+      "explanation": "تُستخدم nevertheless (مع ذلك) للتناقض وتأتي بعد فاصلة منقوطة أو نقطة وبعدها فاصلة."
+    },
+    {
+      "id": "L3-CH10-03",
+      "level": 3,
+      "chapter": 10,
+      "chapter_title": "Transitions, Conditionals and Perfect Modals",
+      "type": "grammar",
+      "question": "___ it was raining, we went out.",
+      "options": [
+        "A) Nevertheless",
+        "B) Even though",
+        "C) Therefore",
+        "D) However"
+      ],
+      "correct_index": 1,
+      "explanation": "تُتبع Even though بجملة كاملة لبيان التناقض (رغم أن)."
+    },
+    {
+      "id": "L3-CH10-04",
+      "level": 3,
+      "chapter": 10,
+      "chapter_title": "Transitions, Conditionals and Perfect Modals",
+      "type": "grammar",
+      "question": "The roads were icy. ___, the bus was late.",
+      "options": [
+        "A) Consequently",
+        "B) Even though",
+        "C) Since",
+        "D) Because"
+      ],
+      "correct_index": 0,
+      "explanation": "تُستخدم Consequently للتعبير عن النتيجة وتأتي في بداية الجملة الثانية وبعدها فاصلة."
+    },
+    {
+      "id": "L3-CH10-05",
+      "level": 3,
+      "chapter": 10,
+      "chapter_title": "Transitions, Conditionals and Perfect Modals",
+      "type": "grammar",
+      "question": "I would lower taxes if I ___ in charge.",
+      "options": [
+        "A) be",
+        "B) were",
+        "C) am",
+        "D) would be"
+      ],
+      "correct_index": 1,
+      "explanation": "في الشرط الثاني (المضارع المتخيل) نستخدم were مع جميع الضمائر."
+    },
+    {
+      "id": "L3-CH10-06",
+      "level": 3,
+      "chapter": 10,
+      "chapter_title": "Transitions, Conditionals and Perfect Modals",
+      "type": "grammar",
+      "question": "If I ___ the lottery, I would travel the world.",
+      "options": [
+        "A) won",
+        "B) win",
+        "C) had won",
+        "D) would win"
+      ],
+      "correct_index": 0,
+      "explanation": "في الشرط الثاني نستخدم الماضي البسيط في جملة if وwould + الفعل الأصلي في الجملة الرئيسية."
+    },
+    {
+      "id": "L3-CH10-07",
+      "level": 3,
+      "chapter": 10,
+      "chapter_title": "Transitions, Conditionals and Perfect Modals",
+      "type": "grammar",
+      "question": "If I ___ about the meeting, I would have attended.",
+      "options": [
+        "A) had known",
+        "B) knew",
+        "C) know",
+        "D) would know"
+      ],
+      "correct_index": 0,
+      "explanation": "في الشرط الثالث (الماضي المتخيل) نستخدم الماضي التام (had + V3) في جملة if."
+    },
+    {
+      "id": "L3-CH10-08",
+      "level": 3,
+      "chapter": 10,
+      "chapter_title": "Transitions, Conditionals and Perfect Modals",
+      "type": "grammar",
+      "question": "He ___ have gone to medical school, but his grades were low.",
+      "options": [
+        "A) will",
+        "B) would",
+        "C) is",
+        "D) does"
+      ],
+      "correct_index": 1,
+      "explanation": "تُستخدم would have + V3 للتعبير عن نوايا ماضية لم تتحقق."
+    },
+    {
+      "id": "L3-CH10-09",
+      "level": 3,
+      "chapter": 10,
+      "chapter_title": "Transitions, Conditionals and Perfect Modals",
+      "type": "grammar",
+      "question": "He ___ have applied earlier, but he didn't.",
+      "options": [
+        "A) should",
+        "B) is",
+        "C) can",
+        "D) will"
+      ],
+      "correct_index": 0,
+      "explanation": "تُستخدم should have + V3 لأمور كان يُنصح بها في الماضي ولم تحدث."
+    },
+    {
+      "id": "L3-CH10-10",
+      "level": 3,
+      "chapter": 10,
+      "chapter_title": "Transitions, Conditionals and Perfect Modals",
+      "type": "grammar",
+      "question": "He ___ have gone to Harvard; I'm not sure.",
+      "options": [
+        "A) would",
+        "B) should",
+        "C) might",
+        "D) must"
+      ],
+      "correct_index": 2,
+      "explanation": "تُستخدم might have + V3 للتعبير عن إمكانية ماضية غير مؤكدة."
+    },
+    {
+      "id": "L3-CH10-11",
+      "level": 3,
+      "chapter": 10,
+      "chapter_title": "Transitions, Conditionals and Perfect Modals",
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Rights",
+      "options": [
+        "A) duties",
+        "B) crimes",
+        "C) entitlements",
+        "D) fines"
+      ],
+      "correct_index": 2,
+      "explanation": "حقوق = entitlements"
+    },
+    {
+      "id": "L3-CH10-12",
+      "level": 3,
+      "chapter": 10,
+      "chapter_title": "Transitions, Conditionals and Perfect Modals",
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Sin",
+      "options": [
+        "A) virtue",
+        "B) wrongdoing",
+        "C) reward",
+        "D) law"
+      ],
+      "correct_index": 1,
+      "explanation": "خطيئة = wrongdoing"
+    },
+    {
+      "id": "L3-CH10-13",
+      "level": 3,
+      "chapter": 10,
+      "chapter_title": "Transitions, Conditionals and Perfect Modals",
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Duties",
+      "options": [
+        "A) responsibilities",
+        "B) rights",
+        "C) holidays",
+        "D) pleasures"
+      ],
+      "correct_index": 0,
+      "explanation": "واجبات = responsibilities"
+    },
+    {
+      "id": "L3-CH10-14",
+      "level": 3,
+      "chapter": 10,
+      "chapter_title": "Transitions, Conditionals and Perfect Modals",
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Lawsuit",
+      "options": [
+        "A) agreement",
+        "B) marriage",
+        "C) election",
+        "D) legal case"
+      ],
+      "correct_index": 3,
+      "explanation": "دعوة قضائية = legal case"
+    },
+    {
+      "id": "L3-CH10-15",
+      "level": 3,
+      "chapter": 10,
+      "chapter_title": "Transitions, Conditionals and Perfect Modals",
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Punishment",
+      "options": [
+        "A) reward",
+        "B) praise",
+        "C) penalty",
+        "D) gift"
+      ],
+      "correct_index": 2,
+      "explanation": "عقاب = penalty"
+    },
+    {
+      "id": "L3-CH10-16",
+      "level": 3,
+      "chapter": 10,
+      "chapter_title": "Transitions, Conditionals and Perfect Modals",
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Harmony",
+      "options": [
+        "A) conflict",
+        "B) agreement",
+        "C) noise",
+        "D) competition"
+      ],
+      "correct_index": 1,
+      "explanation": "تناغم = agreement"
+    },
+    {
+      "id": "L3-CH10-17",
+      "level": 3,
+      "chapter": 10,
+      "chapter_title": "Transitions, Conditionals and Perfect Modals",
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Justice",
+      "options": [
+        "A) fairness",
+        "B) bias",
+        "C) cruelty",
+        "D) chaos"
+      ],
+      "correct_index": 0,
+      "explanation": "عدالة = fairness"
+    },
+    {
+      "id": "L3-CH10-18",
+      "level": 3,
+      "chapter": 10,
+      "chapter_title": "Transitions, Conditionals and Perfect Modals",
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Sentence",
+      "options": [
+        "A) crime",
+        "B) witness",
+        "C) lawyer",
+        "D) court ruling"
+      ],
+      "correct_index": 3,
+      "explanation": "حكم = court ruling"
+    },
+    {
+      "id": "L3-CH10-19",
+      "level": 3,
+      "chapter": 10,
+      "chapter_title": "Transitions, Conditionals and Perfect Modals",
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Deterrent",
+      "options": [
+        "A) something that encourages",
+        "B) a reward",
+        "C) something that discourages",
+        "D) an invitation"
+      ],
+      "correct_index": 2,
+      "explanation": "رادع = something that discourages"
+    },
+    {
+      "id": "L3-CH10-20",
+      "level": 3,
+      "chapter": 10,
+      "chapter_title": "Transitions, Conditionals and Perfect Modals",
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Dispute",
+      "options": [
+        "A) agreement",
+        "B) argument",
+        "C) friendship",
+        "D) celebration"
+      ],
+      "correct_index": 1,
+      "explanation": "خصام = argument"
+    },
+    {
+      "id": "L3-CH10-21",
+      "level": 3,
+      "chapter": 10,
+      "chapter_title": "Transitions, Conditionals and Perfect Modals",
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Commit",
+      "options": [
+        "A) carry out",
+        "B) prevent",
+        "C) report",
+        "D) forgive"
+      ],
+      "correct_index": 0,
+      "explanation": "يقترف = carry out"
+    },
+    {
+      "id": "L3-CH10-22",
+      "level": 3,
+      "chapter": 10,
+      "chapter_title": "Transitions, Conditionals and Perfect Modals",
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Violate",
+      "options": [
+        "A) obey",
+        "B) protect",
+        "C) write",
+        "D) break"
+      ],
+      "correct_index": 3,
+      "explanation": "يخرق = break"
+    },
+    {
+      "id": "L3-CH10-23",
+      "level": 3,
+      "chapter": 10,
+      "chapter_title": "Transitions, Conditionals and Perfect Modals",
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Restore",
+      "options": [
+        "A) destroy",
+        "B) remove",
+        "C) bring back",
+        "D) hide"
+      ],
+      "correct_index": 2,
+      "explanation": "يسترجع = bring back"
+    },
+    {
+      "id": "L3-CH10-24",
+      "level": 3,
+      "chapter": 10,
+      "chapter_title": "Transitions, Conditionals and Perfect Modals",
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Sue",
+      "options": [
+        "A) thank",
+        "B) take to court",
+        "C) visit",
+        "D) hire"
+      ],
+      "correct_index": 1,
+      "explanation": "يحاكم = take to court"
+    },
+    {
+      "id": "L3-CH10-25",
+      "level": 3,
+      "chapter": 10,
+      "chapter_title": "Transitions, Conditionals and Perfect Modals",
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Tribal",
+      "options": [
+        "A) relating to a tribe",
+        "B) relating to a city",
+        "C) relating to an army",
+        "D) relating to a school"
+      ],
+      "correct_index": 0,
+      "explanation": "قبلي = relating to a tribe"
+    },
+    {
+      "level": 3,
+      "chapter": 10,
+      "chapter_title": "Transitions, Conditionals and Perfect Modals",
+      "type": "grammar_bank",
+      "question": "If I ___ taller, I would join the basketball team.",
+      "options": [
+        "A) am",
+        "B) was",
+        "C) were",
+        "D) be"
+      ],
+      "correct_index": 2,
+      "explanation": "في الحالة الثانية الشرطية يُفضّل were مع جميع الضمائر في السياقات الرسمية والاختبارية.",
+      "id": "L3-CH10-26"
+    },
+    {
+      "level": 3,
+      "chapter": 10,
+      "chapter_title": "Transitions, Conditionals and Perfect Modals",
+      "type": "grammar_bank",
+      "question": "She ___ have missed the train; her car is still outside.",
+      "options": [
+        "A) must",
+        "B) should",
+        "C) can't",
+        "D) ought"
+      ],
+      "correct_index": 0,
+      "explanation": "must have + V3 للاستنتاج القوي في الماضي.",
+      "id": "L3-CH10-27"
+    },
+    {
+      "level": 3,
+      "chapter": 10,
+      "chapter_title": "Transitions, Conditionals and Perfect Modals",
+      "type": "grammar_bank",
+      "question": "___ the high cost, the project was approved.",
+      "options": [
+        "A) Although",
+        "B) Despite",
+        "C) However",
+        "D) Nevertheless"
+      ],
+      "correct_index": 1,
+      "explanation": "Despite تُتبع باسم أو عبارة اسمية لإظهار التناقض.",
+      "id": "L3-CH10-28"
+    }
+  ]
+}

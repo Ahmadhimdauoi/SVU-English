@@ -1,0 +1,112 @@
+[
+  {
+    "question": "A lazy person who loves watching TV and eating all the time is a ___.",
+    "options": [
+      "A) witness",
+      "B) couch potato",
+      "C) passenger",
+      "D) detective"
+    ],
+    "correct_index": 1,
+    "explanation": "مصطلح (couch potato) يصف الشخص الكسول الذي يكثر من مشاهدة التلفاز."
+  },
+  {
+    "question": "Which phrase is used to DISAGREE politely?",
+    "options": [
+      "A) I feel the same way.",
+      "B) That's a good point.",
+      "C) I don't feel the same way.",
+      "D) You are right."
+    ],
+    "correct_index": 2,
+    "explanation": "نستخدم (I don't feel the same way.) للتعبير عن عدم الموافقة بأسلوب مهذب."
+  },
+  {
+    "question": "The story was really 'suspenseful'. This means ___.",
+    "options": [
+      "A) boring",
+      "B) it keeps you watching",
+      "C) very old",
+      "D) funny"
+    ],
+    "correct_index": 1,
+    "explanation": "كلمة (suspenseful) تعني مشوقة وتجعلك تتابع المشاهدة باهتمام."
+  },
+  {
+    "question": "Which movie title is capitalized CORRECTLY?",
+    "options": [
+      "A) anna And the king",
+      "B) Anna and the King",
+      "C) Anna And The King",
+      "D) anna and the King"
+    ],
+    "correct_index": 1,
+    "explanation": "نكتب الكلمات المهمة في العناوين بحرف كبير، ولا نكبر الكلمات القصيرة مثل (and, the) إلا في بداية العنوان."
+  },
+  {
+    "question": "When describing TWO opposite adjectives, we connect them with ___.",
+    "options": [
+      "A) a comma only",
+      "B) but",
+      "C) so",
+      "D) because"
+    ],
+    "correct_index": 1,
+    "explanation": "نربط الصفتين المتعاكستين بالمعنى بكلمة (but)، مثل: (evil but loyal)."
+  },
+  {
+    "question": "Which tense is used in the 'historical present' to summarize movie plots?",
+    "options": [
+      "A) Present tense",
+      "B) Past tense",
+      "C) Future tense",
+      "D) Present perfect"
+    ],
+    "correct_index": 0,
+    "explanation": "نستخدم الحاضر القصصي (historical present) لتلخيص أحداث الأفلام والقصص."
+  },
+  {
+    "question": "I ___ (watch) the news at 6:00 last night.",
+    "options": [
+      "A) watched",
+      "B) was watching",
+      "C) am watching",
+      "D) have watched"
+    ],
+    "correct_index": 1,
+    "explanation": "نستخدم الماضي المستمر لوصف فعل كان مستمراً في وقت محدد في الماضي (at 6:00 last night)."
+  },
+  {
+    "question": "I was reading a magazine ___ my friends arrived.",
+    "options": [
+      "A) while",
+      "B) when",
+      "C) because",
+      "D) so"
+    ],
+    "correct_index": 1,
+    "explanation": "تأتي (when) قبل جملة الماضي البسيط (arrived) الذي قاطع الفعل المستمر."
+  },
+  {
+    "question": "The telephone rang ___ we were watching the last scene of the movie.",
+    "options": [
+      "A) when",
+      "B) while",
+      "C) then",
+      "D) but"
+    ],
+    "correct_index": 1,
+    "explanation": "تأتي (while) قبل جملة الماضي المستمر (were watching)."
+  },
+  {
+    "question": "Choose the correct verbs: 'I called you at 11:00. ___ you ___ the newspaper then?'",
+    "options": [
+      "A) Did / read",
+      "B) Were / reading",
+      "C) Are / reading",
+      "D) Was / read"
+    ],
+    "correct_index": 1,
+    "explanation": "السؤال عن نشاط كان مستمراً في نقطة زمنية محددة بالماضي يكون بالماضي المستمر (Were you reading)."
+  }
+]

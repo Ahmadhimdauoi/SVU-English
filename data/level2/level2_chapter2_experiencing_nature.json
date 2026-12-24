@@ -1,0 +1,112 @@
+[
+  {
+    "question": "He is really good at ___ a good cake.",
+    "options": [
+      "A) make",
+      "B) making",
+      "C) to make",
+      "D) makes"
+    ],
+    "correct_index": 1,
+    "explanation": "بعد التعبير (good at) يأتي الفعل دائماً بصيغة (v + ing)."
+  },
+  {
+    "question": "I wish I ___ travel to another country.",
+    "options": [
+      "A) can",
+      "B) could",
+      "C) be able to",
+      "D) will"
+    ],
+    "correct_index": 1,
+    "explanation": "بعد (I wish I) نستخدم (could) متبوعة بالفعل المجرد."
+  },
+  {
+    "question": "In contrast to weather, ___ is the general or average atmospheric conditions of a region.",
+    "options": [
+      "A) climate",
+      "B) humidity",
+      "C) blizzard",
+      "D) drought"
+    ],
+    "correct_index": 0,
+    "explanation": "المناخ (climate) هو الحالة الجوية العامة أو المتوسطة لمنطقة ما على المدى الطويل."
+  },
+  {
+    "question": "A weather researcher is called a ___.",
+    "options": [
+      "A) chemist",
+      "B) biologist",
+      "C) meteorologist",
+      "D) geologist"
+    ],
+    "correct_index": 2,
+    "explanation": "عالم الأرصاد الجوية والباحث في الطقس يُسمى (meteorologist)."
+  },
+  {
+    "question": "Long periods without any rain are called ___.",
+    "options": [
+      "A) floods",
+      "B) droughts",
+      "C) hurricanes",
+      "D) blizzards"
+    ],
+    "correct_index": 1,
+    "explanation": "الجفاف (drought) يعني فترات طويلة بدون مطر."
+  },
+  {
+    "question": "Trees and plants ___ carbon dioxide (CO2).",
+    "options": [
+      "A) cut down",
+      "B) take in",
+      "C) give out",
+      "D) turn off"
+    ],
+    "correct_index": 1,
+    "explanation": "تعبير (take in) يعني يمتص، حيث تمتص الأشجار والنباتات ثاني أكسيد الكربون."
+  },
+  {
+    "question": "Choose the correct sentence:",
+    "options": [
+      "A) That's great restaurant.",
+      "B) That's restaurant great.",
+      "C) That's a great restaurant.",
+      "D) That's an great restaurant."
+    ],
+    "correct_index": 2,
+    "explanation": "تأتي الصفة قبل الاسم المفرد المعدود مع أداة التنكير المناسبة (a great restaurant)."
+  },
+  {
+    "question": "On the left is a man and a woman in a boat. ___ man is fishing.",
+    "options": [
+      "A) A",
+      "B) An",
+      "C) The",
+      "D) Some"
+    ],
+    "correct_index": 2,
+    "explanation": "عند ذكر الاسم للمرة الثانية يصبح معرفاً ومحدداً فنستخدم أداة التعريف (The)."
+  },
+  {
+    "question": "Choose the correct possessive form: '___ house is on a farm in the country.'",
+    "options": [
+      "A) Sarah' parents",
+      "B) Sarah's parents'",
+      "C) Sarahs parents's",
+      "D) Sarah's parent"
+    ],
+    "correct_index": 1,
+    "explanation": "الاسم المفرد يأخذ ('s) واسم الجمع المنتهي بـ (s) يأخذ فاصلة عليا فقط بعد الـ (s)."
+  },
+  {
+    "question": "There is water coming into the boat. There ___ a leak.",
+    "options": [
+      "A) might be",
+      "B) will to be",
+      "C) might to be",
+      "D) cans be"
+    ],
+    "correct_index": 0,
+    "explanation": "بعد الأفعال المساعدة (can / may / might / will) يأتي الفعل المجرد بدون (to)."
+  }
+]

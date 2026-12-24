@@ -1,0 +1,333 @@
+{
+  "level": 3,
+  "chapter": 7,
+  "title": "The Passive Voice",
+  "total_questions": 25,
+  "questions": [
+    {
+      "chapter": 7,
+      "type": "grammar",
+      "question": "What is the form of the passive voice?",
+      "options": [
+        "A) be + verb-ing only",
+        "B) have + V1",
+        "C) be + V3",
+        "D) do + V1"
+      ],
+      "correct_index": 2,
+      "explanation": "صيغة المبني للمجهول هي أحد أشكال be + التصريف الثالث للفعل (V3)."
+    },
+    {
+      "chapter": 7,
+      "type": "grammar",
+      "question": "The sun ___ by nine planets.",
+      "options": [
+        "A) orbits",
+        "B) is orbiting",
+        "C) orbited",
+        "D) is orbited"
+      ],
+      "correct_index": 3,
+      "explanation": "التركيز على المفعول به (الشمس) في الحاضر البسيط المبني للمجهول: is orbited."
+    },
+    {
+      "chapter": 7,
+      "type": "grammar",
+      "question": "Uranus ___ by Sir William Herschel.",
+      "options": [
+        "A) discovered",
+        "B) was discovered",
+        "C) has discover",
+        "D) is discovering"
+      ],
+      "correct_index": 1,
+      "explanation": "في الماضي البسيط المبني للمجهول للمفرد نستخدم was + V3."
+    },
+    {
+      "chapter": 7,
+      "type": "grammar",
+      "question": "Satellites are used ___ explore space.",
+      "options": [
+        "A) for",
+        "B) at",
+        "C) of",
+        "D) to"
+      ],
+      "correct_index": 3,
+      "explanation": "نستخدم be used to + الفعل الأصلي للتعبير عن الغرض."
+    },
+    {
+      "chapter": 7,
+      "type": "grammar",
+      "question": "Satellites are used ___ exploring space.",
+      "options": [
+        "A) for",
+        "B) to",
+        "C) of",
+        "D) at"
+      ],
+      "correct_index": 0,
+      "explanation": "نستخدم be used for + verb-ing للتعبير عن الغرض."
+    },
+    {
+      "chapter": 7,
+      "type": "grammar",
+      "question": "The moon is not ___ of green cheese.",
+      "options": [
+        "A) composes",
+        "B) composing",
+        "C) composed",
+        "D) compose"
+      ],
+      "correct_index": 2,
+      "explanation": "التركيب الصحيح هو be composed of (يتألف من)."
+    },
+    {
+      "chapter": 7,
+      "type": "grammar",
+      "question": "___ Earth, Mercury has no atmosphere.",
+      "options": [
+        "A) Because of",
+        "B) Unlike",
+        "C) So",
+        "D) Because"
+      ],
+      "correct_index": 1,
+      "explanation": "نستخدم Unlike متبوعة بعبارة اسمية لإظهار الاختلاف."
+    },
+    {
+      "chapter": 7,
+      "type": "grammar",
+      "question": "New stars ___ discovered by astronomers.",
+      "options": [
+        "A) has been",
+        "B) are been",
+        "C) have been",
+        "D) have"
+      ],
+      "correct_index": 2,
+      "explanation": "في الحاضر التام المبني للمجهول مع الجمع (stars) نستخدم have been + V3."
+    },
+    {
+      "chapter": 7,
+      "type": "grammar",
+      "question": "Passenger jets ___ being designed.",
+      "options": [
+        "A) are",
+        "B) have",
+        "C) is",
+        "D) were"
+      ],
+      "correct_index": 0,
+      "explanation": "في الحاضر المستمر المبني للمجهول مع الجمع نستخدم are being + V3."
+    },
+    {
+      "chapter": 7,
+      "type": "grammar",
+      "question": "Life on Earth may ___ destroyed.",
+      "options": [
+        "A) is",
+        "B) be",
+        "C) being",
+        "D) been"
+      ],
+      "correct_index": 1,
+      "explanation": "في المبني للمجهول مع الأفعال الناقصة (modals) نستخدم modal + be + V3."
+    },
+    {
+      "chapter": 7,
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Hemisphere",
+      "options": [
+        "A) part of the eye",
+        "B) bone",
+        "C) muscle",
+        "D) half of the brain"
+      ],
+      "correct_index": 3,
+      "explanation": "فص دماغي = half of the brain"
+    },
+    {
+      "chapter": 7,
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Intuition",
+      "options": [
+        "A) proof",
+        "B) memory",
+        "C) gut feeling",
+        "D) calculation"
+      ],
+      "correct_index": 2,
+      "explanation": "حدس = gut feeling"
+    },
+    {
+      "chapter": 7,
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Neuroscientist",
+      "options": [
+        "A) heart surgeon",
+        "B) brain researcher",
+        "C) lawyer",
+        "D) pilot"
+      ],
+      "correct_index": 1,
+      "explanation": "عالم أعصاب = brain researcher"
+    },
+    {
+      "chapter": 7,
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Prose",
+      "options": [
+        "A) ordinary written language",
+        "B) poetry",
+        "C) song",
+        "D) drawing"
+      ],
+      "correct_index": 0,
+      "explanation": "نثر = ordinary written language"
+    },
+    {
+      "chapter": 7,
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Origin",
+      "options": [
+        "A) end",
+        "B) result",
+        "C) copy",
+        "D) source"
+      ],
+      "correct_index": 3,
+      "explanation": "أصل = source"
+    },
+    {
+      "chapter": 7,
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Colleague",
+      "options": [
+        "A) enemy",
+        "B) customer",
+        "C) co-worker",
+        "D) relative"
+      ],
+      "correct_index": 2,
+      "explanation": "زميل = co-worker"
+    },
+    {
+      "chapter": 7,
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Insight",
+      "options": [
+        "A) misunderstanding",
+        "B) deep understanding",
+        "C) blindness",
+        "D) rumor"
+      ],
+      "correct_index": 1,
+      "explanation": "رؤية استبصارية = deep understanding"
+    },
+    {
+      "chapter": 7,
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Insomnia",
+      "options": [
+        "A) sleeplessness",
+        "B) nightmares",
+        "C) snoring",
+        "D) dreaming"
+      ],
+      "correct_index": 0,
+      "explanation": "أرق = sleeplessness"
+    },
+    {
+      "chapter": 7,
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Maturation",
+      "options": [
+        "A) decline",
+        "B) birth",
+        "C) delay",
+        "D) development to full growth"
+      ],
+      "correct_index": 3,
+      "explanation": "نضج = development to full growth"
+    },
+    {
+      "chapter": 7,
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Exposed",
+      "options": [
+        "A) protected",
+        "B) hidden",
+        "C) uncovered",
+        "D) wrapped"
+      ],
+      "correct_index": 2,
+      "explanation": "مكشوف = uncovered"
+    },
+    {
+      "chapter": 7,
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Rotate",
+      "options": [
+        "A) stand still",
+        "B) turn around",
+        "C) fall",
+        "D) stop"
+      ],
+      "correct_index": 1,
+      "explanation": "يدور = turn around"
+    },
+    {
+      "chapter": 7,
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Repressed",
+      "options": [
+        "A) held back",
+        "B) released",
+        "C) encouraged",
+        "D) expressed"
+      ],
+      "correct_index": 0,
+      "explanation": "مكبوح = held back"
+    },
+    {
+      "chapter": 7,
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Consonant",
+      "options": [
+        "A) clashing",
+        "B) noisy",
+        "C) silent",
+        "D) in harmony"
+      ],
+      "correct_index": 3,
+      "explanation": "منسجم = in harmony"
+    },
+    {
+      "chapter": 7,
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Dissonant",
+      "options": [
+        "A) harmonious",
+        "B) pleasant",
+        "C) clashing",
+        "D) quiet"
+      ],
+      "correct_index": 2,
+      "explanation": "نشاز = clashing"
+    },
+    {
+      "chapter": 7,
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Mature",
+      "options": [
+        "A) childish",
+        "B) fully grown",
+        "C) new",
+        "D) weak"
+      ],
+      "correct_index": 1,
+      "explanation": "ناضج = fully grown"
+    }
+  ]
+}

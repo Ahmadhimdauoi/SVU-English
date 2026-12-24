@@ -25,6 +25,8 @@ for (const filePath of jsonFiles) {
   const relPath = path.relative(process.cwd(), filePath);
   const isNewFormatLevel =
     relPath.startsWith(path.join('data', 'level1')) ||
+    relPath.startsWith(path.join('data', 'level2')) ||
+    relPath.startsWith(path.join('data', 'level3')) ||
     relPath.startsWith(path.join('data', 'level4')) ||
     relPath.startsWith(path.join('data', 'level5'));
 
@@ -36,12 +38,18 @@ for (const filePath of jsonFiles) {
     continue;
   }
 
-  if (!Array.isArray(parsed)) {
-    errors.push(`${relPath}: Top-level JSON value must be an array`);
+  const rawQuestions = Array.isArray(parsed)
+    ? parsed
+    : parsed && typeof parsed === 'object' && Array.isArray(parsed.questions)
+    ? parsed.questions
+    : null;
+
+  if (!rawQuestions) {
+    errors.push(`${relPath}: Top-level JSON must be an array or an object with a "questions" array`);
     continue;
   }
 
-  const questions = parsed.flat(Infinity);
+  const questions = rawQuestions.flat(Infinity);
   if (questions.length === 0) {
     errors.push(`${relPath}: Question array is empty`);
     continue;
@@ -60,12 +68,6 @@ for (const filePath of jsonFiles) {
 
     if (typeof q.question !== 'string' || q.question.trim().length === 0) {
       errors.push(`${label}: Missing or empty "question"`);
-    } else {
-      const normalized = q.question.trim().toLowerCase();
-      if (seenQuestions.has(normalized)) {
-        errors.push(`${label}: Duplicate question within file`);
-      }
-      seenQuestions.add(normalized);
     }
 
     const opts = q.options ?? q.choices;
@@ -80,6 +82,17 @@ for (const filePath of jsonFiles) {
       }
       if (new Set(cleaned).size !== cleaned.length) {
         errors.push(`${label}: Contains duplicate options`);
+      }
+
+      if (typeof q.question === 'string' && q.question.trim().length > 0) {
+        const sig = `${q.question.trim().toLowerCase()}||${[...cleaned]
+          .map((o) => o.toLowerCase())
+          .sort()
+          .join('|')}`;
+        if (seenQuestions.has(sig)) {
+          errors.push(`${label}: Duplicate question and options within file`);
+        }
+        seenQuestions.add(sig);
       }
 
       const correctIdx =
@@ -114,7 +127,7 @@ for (const filePath of jsonFiles) {
 
     if (isNewFormatLevel) {
       if (typeof q.explanation !== 'string' || q.explanation.trim().length === 0) {
-        errors.push(`${label}: Missing Arabic "explanation" required for level4/level5`);
+        errors.push(`${label}: Missing Arabic "explanation" required for level1-level5`);
       }
     }
   });

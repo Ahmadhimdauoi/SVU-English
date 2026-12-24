@@ -17,13 +17,23 @@ function cleanOptionText(option: string): string {
   return String(option).replace(OPTION_PREFIX_RE, '').trim();
 }
 
+function extractQuestionsArray(input: any): JSONQuestion[] {
+  if (Array.isArray(input)) {
+    return input.flat(Infinity);
+  }
+  if (input && typeof input === 'object' && Array.isArray(input.questions)) {
+    return input.questions.flat(Infinity);
+  }
+  return [];
+}
+
 export function convertJSONQuestions(
-  json: any[],
+  json: any,
   difficultyLabel: string,
   startId: number = 1,
   topic?: string
 ): Question[] {
-  const flatJson: JSONQuestion[] = json.flat(Infinity);
+  const flatJson: JSONQuestion[] = extractQuestionsArray(json);
   return flatJson.map((q, idx) => {
     const rawOpts = q.options || q.choices || [];
     const opts = rawOpts.map(cleanOptionText);

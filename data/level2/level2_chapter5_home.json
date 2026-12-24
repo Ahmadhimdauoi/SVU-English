@@ -1,0 +1,112 @@
+[
+  {
+    "question": "What does 'landlord' mean?",
+    "options": [
+      "A) A plumber",
+      "B) The owner of a rented property",
+      "C) An unfurnished apartment",
+      "D) A roommate"
+    ],
+    "correct_index": 1,
+    "explanation": "كلمة (landlord) تعني مالك العقار أو المؤجر."
+  },
+  {
+    "question": "The ___ family consists of only parents and their biological or adopted children.",
+    "options": [
+      "A) extended",
+      "B) nuclear",
+      "C) blended",
+      "D) single-parent"
+    ],
+    "correct_index": 1,
+    "explanation": "العائلة النووية/الصغيرة (nuclear family) تتألف من الأبوين والأبناء فقط."
+  },
+  {
+    "question": "A 'decade' is a period of ___.",
+    "options": [
+      "A) ten years",
+      "B) a hundred years",
+      "C) a thousand years",
+      "D) five years"
+    ],
+    "correct_index": 0,
+    "explanation": "العقد (decade) هو فترة عشر سنوات، أما الألفية (millennium) فألف سنة."
+  },
+  {
+    "question": "Which sentence has CORRECT punctuation with a dependent clause?",
+    "options": [
+      "A) When I was five we moved to Caracas.",
+      "B) When I was five, we moved to Caracas.",
+      "C) We moved to Caracas, when I was five.",
+      "D) Because my father had a new job we moved."
+    ],
+    "correct_index": 1,
+    "explanation": "إذا جاءت الجملة غير المستقلة (fragment) في البداية نضع بعدها فاصلة، وإذا جاءت في النهاية فلا نضع فاصلة."
+  },
+  {
+    "question": "For negative past simple verbs, use ___ before the base form of the main verb.",
+    "options": [
+      "A) do not",
+      "B) did not",
+      "C) was not",
+      "D) have not"
+    ],
+    "correct_index": 1,
+    "explanation": "في الماضي البسيط ننفي بـ (did not) متبوعة بالفعل المجرد."
+  },
+  {
+    "question": "Which past simple question is CORRECT?",
+    "options": [
+      "A) Did you played sports?",
+      "B) Did you cooked?",
+      "C) Did you clean your room?",
+      "D) Did you washed your clothes?"
+    ],
+    "correct_index": 2,
+    "explanation": "بعد (Did) في السؤال يأتي الفعل بصيغته المجردة بدون (ed)."
+  },
+  {
+    "question": "Which question asks about the SUBJECT (so it does NOT use 'did')?",
+    "options": [
+      "A) Who did you call?",
+      "B) Who broke my window?",
+      "C) What did you do yesterday?",
+      "D) Where did your relatives stay?"
+    ],
+    "correct_index": 1,
+    "explanation": "عندما تكون (Who) هي الفاعل في السؤال لا نستخدم (did)، بل نضع الفعل مباشرة في الماضي."
+  },
+  {
+    "question": "Which verb has the SAME form in both present and past simple?",
+    "options": [
+      "A) Send",
+      "B) Cost",
+      "C) Buy",
+      "D) Sing"
+    ],
+    "correct_index": 1,
+    "explanation": "الفعل (cost) من المجموعة التي يبقى شكلها ثابتاً في الحاضر والماضي (cost - cost)."
+  },
+  {
+    "question": "What is the past simple of 'spend'?",
+    "options": [
+      "A) spended",
+      "B) spent",
+      "C) spant",
+      "D) spend"
+    ],
+    "correct_index": 1,
+    "explanation": "بعض الأفعال المنتهية بـ (d) تتحول إلى (t) في الماضي مثل (spend -> spent)."
+  },
+  {
+    "question": "The alarm clock ___ (ring), so I got ready quickly and caught the plane.",
+    "options": [
+      "A) ringed",
+      "B) rung",
+      "C) rang",
+      "D) ring"
+    ],
+    "correct_index": 2,
+    "explanation": "الماضي البسيط من الفعل الشاذ (ring) هو (rang)."
+  }
+]

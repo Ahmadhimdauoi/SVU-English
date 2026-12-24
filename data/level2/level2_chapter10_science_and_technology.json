@@ -1,0 +1,112 @@
+[
+  {
+    "question": "There are some 'controversial' issues in science. 'Controversial' means ___.",
+    "options": [
+      "A) simple",
+      "B) full of questions / debate",
+      "C) great",
+      "D) old"
+    ],
+    "correct_index": 1,
+    "explanation": "القضايا الإشكالية/الجدلية (controversial) هي التي تثير الكثير من التساؤلات والنقاش."
+  },
+  {
+    "question": "When you go 'live', your video is ___.",
+    "options": [
+      "A) pre-recorded",
+      "B) not pre-recorded",
+      "C) deleted",
+      "D) digitized"
+    ],
+    "correct_index": 1,
+    "explanation": "البث المباشر (live) يعني أن الفيديو ليس مسجلاً مسبقاً."
+  },
+  {
+    "question": "Google is the most famous 'search engine', which ___.",
+    "options": [
+      "A) helps you upload anything",
+      "B) helps you find what you want",
+      "C) censors the internet",
+      "D) replaces servers"
+    ],
+    "correct_index": 1,
+    "explanation": "محرك البحث (search engine) يساعدك في العثور على ما تبحث عنه."
+  },
+  {
+    "question": "To give a polite opinion or suggestion, use ___ instead of 'must'.",
+    "options": [
+      "A) should / need to / it would be better if",
+      "B) have got to",
+      "C) must not",
+      "D) do not"
+    ],
+    "correct_index": 0,
+    "explanation": "لتقديم رأي أو اقتراح بأسلوب لبق نستخدم (should / need to / why don't / it would be better if) بدلاً من (must)."
+  },
+  {
+    "question": "It would be better if the Internet ___ messages for racist language.",
+    "options": [
+      "A) censor",
+      "B) censored",
+      "C) censoring",
+      "D) will censor"
+    ],
+    "correct_index": 1,
+    "explanation": "بعد تركيب (It would be better if) نستخدم الفعل في صيغة الماضي."
+  },
+  {
+    "question": "Which sentence is in the PASSIVE voice?",
+    "options": [
+      "A) Technology is changing our lives.",
+      "B) Many people own cellular phones.",
+      "C) Documents are sent by fax machines every day.",
+      "D) Fax machines send documents every day."
+    ],
+    "correct_index": 2,
+    "explanation": "الجملة (Documents are sent by fax machines) تركز على المفعول به وتستخدم (are + verb 3)."
+  },
+  {
+    "question": "What is the form of the Simple Past Passive?",
+    "options": [
+      "A) Object + is/am/are + verb 3",
+      "B) Object + was/were + verb 3",
+      "C) Subject + did + verb 1",
+      "D) Object + have/has + verb 3"
+    ],
+    "correct_index": 1,
+    "explanation": "صيغة المبني للمجهول في الماضي البسيط هي (Object + was/were + verb 3)."
+  },
+  {
+    "question": "The electric telegraph ___ (invent) by Samuel Morse in the 1830s.",
+    "options": [
+      "A) invented",
+      "B) was invented",
+      "C) is invented",
+      "D) were invented"
+    ],
+    "correct_index": 1,
+    "explanation": "المفعول به مفرد (telegraph) والزمن في الماضي، لذا نستخدم (was invented)."
+  },
+  {
+    "question": "Today, the Internet ___ (use) to send millions of messages each day.",
+    "options": [
+      "A) uses",
+      "B) was used",
+      "C) is used",
+      "D) are used"
+    ],
+    "correct_index": 2,
+    "explanation": "مع (Today) والفاعل المفرد المبني للمجهول نستخدم الحاضر البسيط المبني للمجهول (is used)."
+  },
+  {
+    "question": "When do we use the passive voice?",
+    "options": [
+      "A) When the doer is unknown, obvious, or less important than the action",
+      "B) Only when the sentence has no object",
+      "C) Only in informal speech",
+      "D) When we want to emphasize the person who did the action"
+    ],
+    "correct_index": 0,
+    "explanation": "نستخدم المبني للمجهول عندما يكون الفاعل غير معروف أو واضحاً أو نريد التركيز على الفعل نفسه."
+  }
+]

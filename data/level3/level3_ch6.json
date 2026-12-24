@@ -1,0 +1,489 @@
+{
+  "level": 3,
+  "chapter": 6,
+  "title": "Comparisons and Contrasts",
+  "total_questions": 37,
+  "questions": [
+    {
+      "chapter": 6,
+      "type": "grammar",
+      "question": "A dorm is ___ than a shared house.",
+      "options": [
+        "A) cheap",
+        "B) cheapest",
+        "C) more cheap",
+        "D) cheaper"
+      ],
+      "correct_index": 3,
+      "explanation": "للصفة القصيرة في المقارنة نضيف er فقط (cheaper than)."
+    },
+    {
+      "chapter": 6,
+      "type": "grammar",
+      "question": "Dorms are ___ than apartments.",
+      "options": [
+        "A) more noisy",
+        "B) noisyer",
+        "C) noisiest",
+        "D) noisier"
+      ],
+      "correct_index": 3,
+      "explanation": "الصفة المنتهية بـ y نحولها إلى ier في المقارنة (noisier)."
+    },
+    {
+      "chapter": 6,
+      "type": "grammar",
+      "question": "What is the comparative of 'good'?",
+      "options": [
+        "A) best",
+        "B) gooder",
+        "C) better",
+        "D) more good"
+      ],
+      "correct_index": 2,
+      "explanation": "الصفة الشاذة good تصبح better في المقارنة."
+    },
+    {
+      "chapter": 6,
+      "type": "grammar",
+      "question": "Living at home is ___ accommodation you can find.",
+      "options": [
+        "A) the cheapest",
+        "B) cheapest",
+        "C) more cheap",
+        "D) cheaper"
+      ],
+      "correct_index": 0,
+      "explanation": "في التفضيل (superlative) للصفة القصيرة نستخدم the + adj + est."
+    },
+    {
+      "chapter": 6,
+      "type": "grammar",
+      "question": "Neither student ___ the book.",
+      "options": [
+        "A) have",
+        "B) having",
+        "C) are",
+        "D) has"
+      ],
+      "correct_index": 3,
+      "explanation": "بعد Neither + اسم مفرد نستخدم فعلاً مفرداً (has)."
+    },
+    {
+      "chapter": 6,
+      "type": "grammar",
+      "question": "Neither the dormitory ___ the shared house allows smoking.",
+      "options": [
+        "A) but",
+        "B) or",
+        "C) and",
+        "D) nor"
+      ],
+      "correct_index": 3,
+      "explanation": "التركيب الصحيح للربط بين شيئين منفيين هو Neither ... nor."
+    },
+    {
+      "chapter": 6,
+      "type": "grammar",
+      "question": "The movie was ___.",
+      "options": [
+        "A) boring",
+        "B) bore",
+        "C) bored",
+        "D) bores"
+      ],
+      "correct_index": 0,
+      "explanation": "الصفات المنتهية بـ ing تصف السبب أو الشيء الذي يثير الشعور (boring)."
+    },
+    {
+      "chapter": 6,
+      "type": "grammar",
+      "question": "Jazz is just as relaxing ___ classical music.",
+      "options": [
+        "A) as",
+        "B) that",
+        "C) than",
+        "D) like"
+      ],
+      "correct_index": 0,
+      "explanation": "للتساوي التام في المقارنة نستخدم as + صفة عادية + as."
+    },
+    {
+      "chapter": 6,
+      "type": "grammar",
+      "question": "We paid so ___ money for the tickets that we decided to stay.",
+      "options": [
+        "A) much",
+        "B) a few",
+        "C) many",
+        "D) few"
+      ],
+      "correct_index": 0,
+      "explanation": "كلمة money غير معدودة فتأخذ so much."
+    },
+    {
+      "chapter": 6,
+      "type": "grammar",
+      "question": "Yesterday there were ___ people there.",
+      "options": [
+        "A) fewer",
+        "B) less",
+        "C) much",
+        "D) little"
+      ],
+      "correct_index": 0,
+      "explanation": "مع الأسماء المعدودة الجمع (people) نستخدم fewer وليس less."
+    },
+    {
+      "chapter": 6,
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Target",
+      "options": [
+        "A) start",
+        "B) mistake",
+        "C) goal",
+        "D) reward"
+      ],
+      "correct_index": 2,
+      "explanation": "هدف = goal"
+    },
+    {
+      "chapter": 6,
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Tunnel",
+      "options": [
+        "A) tall tower",
+        "B) underground passage",
+        "C) wide bridge",
+        "D) deep lake"
+      ],
+      "correct_index": 1,
+      "explanation": "نفق = underground passage"
+    },
+    {
+      "chapter": 6,
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Cave",
+      "options": [
+        "A) cavern",
+        "B) roof",
+        "C) valley",
+        "D) island"
+      ],
+      "correct_index": 0,
+      "explanation": "كهف = cavern"
+    },
+    {
+      "chapter": 6,
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Mosque",
+      "options": [
+        "A) library",
+        "B) hospital",
+        "C) market",
+        "D) Muslim place of worship"
+      ],
+      "correct_index": 3,
+      "explanation": "مسجد = Muslim place of worship"
+    },
+    {
+      "chapter": 6,
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Arabesques",
+      "options": [
+        "A) war songs",
+        "B) ancient laws",
+        "C) decorative patterns",
+        "D) travel maps"
+      ],
+      "correct_index": 2,
+      "explanation": "زخرفة أرابسك = decorative patterns"
+    },
+    {
+      "chapter": 6,
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Mammoths",
+      "options": [
+        "A) birds",
+        "B) giant extinct elephants",
+        "C) fish",
+        "D) insects"
+      ],
+      "correct_index": 1,
+      "explanation": "أفيال الماموث = giant extinct elephants"
+    },
+    {
+      "chapter": 6,
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Destination",
+      "options": [
+        "A) place you are heading to",
+        "B) starting point",
+        "C) souvenir",
+        "D) ticket price"
+      ],
+      "correct_index": 0,
+      "explanation": "وجهة = place you are heading to"
+    },
+    {
+      "chapter": 6,
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Spear",
+      "options": [
+        "A) shield",
+        "B) hat",
+        "C) drum",
+        "D) lance"
+      ],
+      "correct_index": 3,
+      "explanation": "رمح = lance"
+    },
+    {
+      "chapter": 6,
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Cliff",
+      "options": [
+        "A) flat field",
+        "B) small pond",
+        "C) steep rock face",
+        "D) sandy beach"
+      ],
+      "correct_index": 2,
+      "explanation": "جرف صخري = steep rock face"
+    },
+    {
+      "chapter": 6,
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Statue",
+      "options": [
+        "A) painting",
+        "B) sculpture",
+        "C) building",
+        "D) book"
+      ],
+      "correct_index": 1,
+      "explanation": "تمثال = sculpture"
+    },
+    {
+      "chapter": 6,
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Calligraphy",
+      "options": [
+        "A) beautiful handwriting",
+        "B) music",
+        "C) dance",
+        "D) cooking"
+      ],
+      "correct_index": 0,
+      "explanation": "فن الخط = beautiful handwriting"
+    },
+    {
+      "chapter": 6,
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Archaeologist",
+      "options": [
+        "A) weather expert",
+        "B) space scientist",
+        "C) dentist",
+        "D) scientist of ancient remains"
+      ],
+      "correct_index": 3,
+      "explanation": "عالم آثار = scientist of ancient remains"
+    },
+    {
+      "chapter": 6,
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Headdress",
+      "options": [
+        "A) shoe",
+        "B) necklace",
+        "C) head covering",
+        "D) belt"
+      ],
+      "correct_index": 2,
+      "explanation": "غطاء الرأس = head covering"
+    },
+    {
+      "chapter": 6,
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Worship",
+      "options": [
+        "A) ignore",
+        "B) pray to",
+        "C) fight",
+        "D) sell"
+      ],
+      "correct_index": 1,
+      "explanation": "يعبد = pray to"
+    },
+    {
+      "chapter": 6,
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Crawl",
+      "options": [
+        "A) creep",
+        "B) jump",
+        "C) fly",
+        "D) run"
+      ],
+      "correct_index": 0,
+      "explanation": "يزحف = creep"
+    },
+    {
+      "chapter": 6,
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Foretell",
+      "options": [
+        "A) remember",
+        "B) explain",
+        "C) hide",
+        "D) predict"
+      ],
+      "correct_index": 3,
+      "explanation": "يتنبأ = predict"
+    },
+    {
+      "chapter": 6,
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Depict",
+      "options": [
+        "A) destroy",
+        "B) delete",
+        "C) portray",
+        "D) buy"
+      ],
+      "correct_index": 2,
+      "explanation": "يصور = portray"
+    },
+    {
+      "chapter": 6,
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Admire",
+      "options": [
+        "A) hate",
+        "B) respect",
+        "C) ignore",
+        "D) fear"
+      ],
+      "correct_index": 1,
+      "explanation": "يعجب بـ / يحترم = respect"
+    },
+    {
+      "chapter": 6,
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Come upon",
+      "options": [
+        "A) find by chance",
+        "B) search for",
+        "C) throw away",
+        "D) sell"
+      ],
+      "correct_index": 0,
+      "explanation": "يجد بالصدفة = find by chance"
+    },
+    {
+      "chapter": 6,
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Essential",
+      "options": [
+        "A) optional",
+        "B) useless",
+        "C) rare",
+        "D) necessary"
+      ],
+      "correct_index": 3,
+      "explanation": "أساسي = necessary"
+    },
+    {
+      "chapter": 6,
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Paleolithic",
+      "options": [
+        "A) Iron Age",
+        "B) Information Age",
+        "C) Old Stone Age",
+        "D) Industrial Age"
+      ],
+      "correct_index": 2,
+      "explanation": "العصر الحجري القديم = Old Stone Age"
+    },
+    {
+      "chapter": 6,
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Holy",
+      "options": [
+        "A) ordinary",
+        "B) sacred",
+        "C) dirty",
+        "D) ancient"
+      ],
+      "correct_index": 1,
+      "explanation": "مقدس = sacred"
+    },
+    {
+      "chapter": 6,
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Exquisite",
+      "options": [
+        "A) beautiful and fine",
+        "B) rough",
+        "C) cheap",
+        "D) plain"
+      ],
+      "correct_index": 0,
+      "explanation": "رائع ومتقن = beautiful and fine"
+    },
+    {
+      "chapter": 6,
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Significant",
+      "options": [
+        "A) tiny",
+        "B) boring",
+        "C) hidden",
+        "D) important"
+      ],
+      "correct_index": 3,
+      "explanation": "مهم = important"
+    },
+    {
+      "chapter": 6,
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Functional",
+      "options": [
+        "A) broken",
+        "B) decorative only",
+        "C) working well",
+        "D) expensive"
+      ],
+      "correct_index": 2,
+      "explanation": "فعال = working well"
+    },
+    {
+      "chapter": 6,
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Objective",
+      "options": [
+        "A) prejudiced",
+        "B) unbiased",
+        "C) emotional",
+        "D) careless"
+      ],
+      "correct_index": 1,
+      "explanation": "موضوعي = unbiased"
+    },
+    {
+      "chapter": 6,
+      "type": "vocabulary",
+      "question": "Choose the closest synonym: Subjective",
+      "options": [
+        "A) based on personal opinion",
+        "B) based on facts",
+        "C) scientific",
+        "D) neutral"
+      ],
+      "correct_index": 0,
+      "explanation": "ذاتي = based on personal opinion"
+    }
+  ]
+}
